@@ -3,3151 +3,931 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Portal de Registro, Abonos y Seguimiento — The Gideons International Venezuela</title>
-
-  <!-- Google Fonts Oficiales: Montserrat (Gotham), Saira (Stratum 1) y Crimson Pro (Minion Pro) -->
+  <title>Registro, Pagos y CRM — Conferencia Nacional 2028 | The Gideons International Venezuela</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
   <style>
-    /* ==========================================================================
-       SISTEMA DE DISEÑO ENCAPSULADO (.gid28-app) — ELEMENTOR READY
-       Paleta institucional oficial sobre fondo blanco limpio, tipografía oficial
-       y encapsulado total para pegar en un widget HTML de Elementor sin conflictos.
-       ========================================================================== */
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app {
-      /* Paleta Institucional Oficial */
-      --gid28-bg: #FFFFFF;
-      --gid28-bg-alt: #F5F7F8;
-      --gid28-primary: #003946;        /* Deep Dark Teal */
-      --gid28-primary-deep: #002730;
-      --gid28-teal: #146a7d;           /* Medium Teal */
-      --gid28-teal-hover: #0f5666;
-      --gid28-burgundy: #59042a;       /* Burgundy Accent */
-      --gid28-cta: #f89920;            /* Warm Orange CTA */
-      --gid28-cta-hover: #e08614;
-      --gid28-cta-soft: rgba(248, 153, 32, 0.14);
-      --gid28-red: #a70004;            /* Crimson Red */
-      --gid28-red-soft: rgba(167, 0, 4, 0.1);
-      --gid28-warm: #ffcf67;           /* Warm Yellow */
-      --gid28-ink: #1e2d33;
-      --gid28-muted: #82919c;          /* Slate Gray */
-      --gid28-border: #c0cad0;         /* Light Cool Gray */
-      --gid28-border-soft: rgba(192, 202, 208, 0.65);
-      --gid28-border-dark: rgba(255, 255, 255, 0.14);
-
-      /* Tipografía Oficial */
-      --gid28-font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-      --gid28-font-display: 'Saira', 'Montserrat', sans-serif;
-      --gid28-font-serif: 'Crimson Pro', Georgia, serif;
-      --gid28-ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--gid28-ink);
-      background-color: var(--gid28-bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      width: 100%;
-      overflow-x: hidden;
-    }
-
-    .gid28-app *,
-    .gid28-app *::before,
-    .gid28-app *::after {
-      box-sizing: border-box;
-    }
-
-    .gid28-app :where(h1, h2) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      margin: 0;
-      letter-spacing: -0.025em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(h3, h4) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      margin: 0;
-      letter-spacing: -0.015em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(p) {
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      margin: 0;
-      color: var(--gid28-ink);
-    }
-
-    .gid28-app :where(a) {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .gid28-app :where(button) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      cursor: pointer;
-      border: none;
-      background: none;
-    }
-
-    .gid28-app :where(input, select, textarea) {
-      font-family: var(--gid28-font-sans);
-      font-size: 14.5px;
-      line-height: 1.5;
-      color: var(--gid28-ink);
-    }
-
-    .gid28-app :where(svg) {
-      display: block;
-      max-width: 100%;
-    }
-
-    .gid28-app .gid28-container {
-      width: 100%;
-      max-width: 1220px;
-      margin-inline: auto;
-      padding-inline: clamp(1.15rem, 3.5vw, 2.25rem);
-    }
-
-    /* ==========================================================================
-       SISTEMA DE BOTONES Y BADGES
-       ========================================================================== */
-    .gid28-app .gid28-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 24px;
-      border-radius: 999px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      line-height: 1.2;
-      transition: transform 0.22s var(--gid28-ease), background-color 0.22s ease, border-color 0.22s ease, color 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .gid28-app .gid28-btn-sm {
-      padding: 8px 16px;
-      font-size: 12.5px;
-    }
-
-    /* CTA Principal: Naranja #f89920 con texto #003946 en negrita */
-    .gid28-app a.gid28-btn-cta,
-    .gid28-app a.gid28-btn-cta:visited,
-    .gid28-app button.gid28-btn-cta {
-      background-color: var(--gid28-cta);
-      color: #003946 !important;
-      box-shadow: 0 10px 24px -10px rgba(248, 153, 32, 0.52);
-    }
-
-    .gid28-app a.gid28-btn-cta:hover,
-    .gid28-app button.gid28-btn-cta:hover {
-      background-color: var(--gid28-cta-hover);
-      color: #003946 !important;
-      transform: translateY(-2px);
-      box-shadow: 0 14px 28px -10px rgba(224, 134, 20, 0.62);
-    }
-
-    /* Botón Primario Oscuro: #003946 -> #146a7d con texto blanco */
-    .gid28-app a.gid28-btn-primary,
-    .gid28-app a.gid28-btn-primary:visited,
-    .gid28-app button.gid28-btn-primary {
-      background-color: #003946;
-      color: #FFFFFF !important;
-      border: 1.5px solid #003946;
-      box-shadow: 0 10px 22px -12px rgba(0, 57, 70, 0.45);
-    }
-
-    .gid28-app a.gid28-btn-primary:hover,
-    .gid28-app button.gid28-btn-primary:hover {
-      background-color: #146a7d;
-      border-color: #146a7d;
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    .gid28-app .gid28-btn-primary svg {
-      stroke: #FFFFFF !important;
-    }
-
-    /* Botón Outline Claro */
-    .gid28-app a.gid28-btn-outline,
-    .gid28-app button.gid28-btn-outline {
-      background-color: #FFFFFF;
-      color: #003946 !important;
-      border: 1.5px solid var(--gid28-border);
-    }
-
-    .gid28-app a.gid28-btn-outline:hover,
-    .gid28-app button.gid28-btn-outline:hover {
-      border-color: var(--gid28-teal);
-      color: var(--gid28-teal) !important;
-      background-color: var(--gid28-bg-alt);
-      transform: translateY(-1px);
-    }
-
-    /* Botones de Validación CRM */
-    .gid28-app button.gid28-btn-approve {
-      background-color: #146a7d;
-      color: #FFFFFF !important;
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      transition: background-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .gid28-app button.gid28-btn-approve:hover {
-      background-color: #003946;
-      transform: translateY(-1px);
-    }
-
-    .gid28-app button.gid28-btn-reject {
-      background-color: #a70004;
-      color: #FFFFFF !important;
-      padding: 7px 14px;
-      border-radius: 8px;
-      font-size: 12px;
-      font-weight: 700;
-      transition: background-color 0.2s ease, transform 0.2s ease;
-    }
-
-    .gid28-app button.gid28-btn-reject:hover {
-      background-color: #820003;
-      transform: translateY(-1px);
-    }
-
-    /* Badges de Estado */
-    .gid28-app .gid28-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 12px;
-      border-radius: 999px;
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-badge-teal {
-      background-color: #146a7d;
-      color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-badge-orange {
-      background-color: #f89920;
-      color: #003946;
-    }
-
-    .gid28-app .gid28-badge-burgundy {
-      background-color: #59042a;
-      color: #ffcf67;
-    }
-
-    .gid28-app .gid28-badge-red {
-      background-color: #a70004;
-      color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-badge-soft-orange {
-      background-color: rgba(248, 153, 32, 0.16);
-      color: #9e5c06;
-      border: 1px solid rgba(248, 153, 32, 0.4);
-    }
-
-    /* ==========================================================================
-       1. HEADER STICKY BLANCO (#FFFFFF) CON LOGO OFICIAL
-       ========================================================================== */
-    .gid28-app .gid28-header {
-      position: sticky;
-      top: 0;
-      z-index: 900;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid #c0cad0;
-      transition: box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-header.is-scrolled {
-      box-shadow: 0 10px 28px -14px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      min-height: 78px;
-    }
-
-    .gid28-app .gid28-brand {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-logo-svg {
-      height: 44px;
-      width: auto;
-      display: block;
-    }
-
-    .gid28-app .gid28-nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link,
-    .gid28-app .gid28-header a.gid28-nav-link:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: #003946 !important;
-      padding: 6px 0;
-      position: relative;
-      transition: color 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 2.5px;
-      background-color: #f89920;
-      transform: scaleX(0);
-      transform-origin: right;
-      transition: transform 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active {
-      color: #146a7d !important;
-      font-weight: 700;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover::after,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active::after {
-      transform: scaleX(1);
-      transform-origin: left;
-    }
-
-    .gid28-app .gid28-nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-nav-cta {
-      padding: 10px 22px;
-    }
-
-    .gid28-app .gid28-burger {
-      display: none;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #c0cad0;
-      background-color: #F5F7F8;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .gid28-app .gid28-burger span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background-color: #003946;
-      transition: transform 0.25s ease;
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(1) {
-      transform: translateY(3.5px) rotate(45deg);
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(2) {
-      transform: translateY(-3.5px) rotate(-45deg);
-    }
-
-    .gid28-app .gid28-mobile-drawer {
-      display: none;
-      background-color: #FFFFFF;
-      border-top: 1px solid #c0cad0;
-      padding: 18px 24px 24px;
-      box-shadow: 0 18px 34px -16px rgba(0, 57, 70, 0.2);
-    }
-
-    .gid28-app .gid28-mobile-drawer.is-open {
-      display: block;
-    }
-
-    .gid28-app .gid28-mobile-list {
-      list-style: none;
-      margin: 0 0 18px;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-mobile-list a {
-      display: block;
-      padding: 12px 0;
-      font-family: var(--gid28-font-sans);
-      font-size: 14px;
-      font-weight: 700;
-      color: #003946 !important;
-      border-bottom: 1px solid rgba(192, 202, 208, 0.55);
-    }
-
-    .gid28-app .gid28-mobile-list a.is-active {
-      color: #146a7d !important;
-    }
-
-    /* ==========================================================================
-       2. HERO LIMPIO (#003946) SIN ETIQUETA SUPERIOR + 3 PESTAÑAS INTERACTIVAS
-       ========================================================================== */
-    .gid28-app .gid28-hero {
-      position: relative;
-      background: linear-gradient(155deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hero-bg {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background-image:
-        radial-gradient(circle at 22% 24%, rgba(20, 106, 125, 0.48) 0%, transparent 50%),
-        radial-gradient(circle at 80% 22%, rgba(20, 106, 125, 0.3) 0%, transparent 45%),
-        radial-gradient(circle at 50% 95%, rgba(248, 153, 32, 0.14) 0%, transparent 48%),
-        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: auto, auto, auto, 48px 48px, 48px 48px;
-    }
-
-    .gid28-app .gid28-hero-inner {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 88px 24px 86px;
-    }
-
-    .gid28-app h1.gid28-hero-title {
-      font-family: var(--gid28-font-sans);
-      font-weight: 900;
-      font-size: clamp(2.15rem, 4.6vw, 3.35rem);
-      line-height: 1.12;
-      color: #FFFFFF;
-      text-align: center;
-      margin: 0 !important;
-    }
-
-    .gid28-app h1.gid28-hero-title span {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app p.gid28-hero-sub {
-      max-width: 680px;
-      width: 100%;
-      margin: 24px auto 36px auto !important;
-      text-align: center !important;
-      color: rgba(255, 255, 255, 0.9);
-    }
-
-    /* Barra de 3 Pestañas Superpuesta */
-    .gid28-app .gid28-tabs-wrap {
-      position: relative;
-      z-index: 20;
-      margin-top: -38px;
-      margin-bottom: 40px;
-    }
-
-    .gid28-app .gid28-tabs-bar {
-      background-color: #FFFFFF;
-      border: 1px solid #c0cad0;
-      border-radius: 16px;
-      padding: 8px;
-      box-shadow: 0 18px 40px -18px rgba(0, 57, 70, 0.18);
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 8px;
-    }
-
-    .gid28-app .gid28-tab-btn {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 14px 16px;
-      border-radius: 12px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      background-color: transparent;
-      transition: all 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-tab-btn:hover {
-      background-color: var(--gid28-bg-alt);
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-tab-btn.is-active {
-      background-color: #003946;
-      color: #FFFFFF !important;
-      box-shadow: 0 10px 22px -12px rgba(0, 57, 70, 0.55);
-    }
-
-    .gid28-app .gid28-tab-num {
-      width: 24px;
-      height: 24px;
-      border-radius: 50%;
-      background-color: rgba(20, 106, 125, 0.12);
-      color: var(--gid28-teal);
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-tab-btn.is-active .gid28-tab-num {
-      background-color: var(--gid28-cta);
-      color: #003946;
-    }
-
-    .gid28-app .gid28-tab-count {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      min-width: 22px;
-      height: 22px;
-      padding: 0 6px;
-      border-radius: 999px;
-      background-color: #a70004;
-      color: #FFFFFF;
-      font-family: var(--gid28-font-display);
-      font-size: 11px;
-      font-weight: 700;
-    }
-
-    .gid28-app .gid28-tab-count.is-zero {
-      background-color: #146a7d;
-    }
-
-    /* Paneles */
-    .gid28-app .gid28-panel {
-      display: none;
-      padding-bottom: 76px;
-    }
-
-    .gid28-app .gid28-panel.is-active {
-      display: block;
-      animation: gid28PanelFade 0.35s var(--gid28-ease) forwards;
-    }
-
-    @keyframes gid28PanelFade {
-      from {
-        opacity: 0;
-        transform: translateY(10px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    /* ==========================================================================
-       TARJETAS Y CAMPOS COMPARTIDOS
-       ========================================================================== */
-    .gid28-app .gid28-card {
-      background-color: #FFFFFF;
-      border: 1px solid #c0cad0;
-      border-radius: 16px;
-      padding: clamp(1.35rem, 2.8vw, 2rem);
-      box-shadow: 0 12px 30px -20px rgba(0, 57, 70, 0.12);
-    }
-
-    .gid28-app .gid28-card + .gid28-card {
-      margin-top: 22px;
-    }
-
-    .gid28-app .gid28-card-alt {
-      background-color: var(--gid28-bg-alt);
-    }
-
-    .gid28-app .gid28-card-head {
-      display: flex;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 18px;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-eyebrow-pill {
-      padding: 4px 11px;
-      border-radius: 6px;
-      background-color: var(--gid28-burgundy);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-eyebrow-pill.is-teal {
-      background-color: rgba(20, 106, 125, 0.12);
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-card-head h2 {
-      font-size: 18.5px;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-editorial-note {
-      font-family: var(--gid28-font-serif);
-      font-style: italic;
-      font-size: 17px;
-      color: var(--gid28-teal);
-      margin-bottom: 16px;
-    }
-
-    .gid28-app .gid28-form-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 16px;
-    }
-
-    .gid28-app .gid28-field {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .gid28-app .gid28-field.is-full {
-      grid-column: 1 / -1;
-    }
-
-    .gid28-app .gid28-label {
-      font-family: var(--gid28-font-sans);
-      font-size: 12.5px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-req {
-      color: var(--gid28-red);
-    }
-
-    .gid28-app .gid28-input,
-    .gid28-app .gid28-select,
-    .gid28-app .gid28-textarea {
-      width: 100%;
-      padding: 11px 14px;
-      border-radius: 10px;
-      border: 1px solid #c0cad0;
-      background-color: #F5F7F8;
-      color: var(--gid28-ink);
-      transition: border-color 0.2s ease, background-color 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .gid28-app .gid28-textarea {
-      min-height: 82px;
-      resize: vertical;
-    }
-
-    .gid28-app .gid28-input:focus,
-    .gid28-app .gid28-select:focus,
-    .gid28-app .gid28-textarea:focus {
-      outline: none;
-      border-color: var(--gid28-teal);
-      background-color: #FFFFFF;
-      box-shadow: 0 0 0 3px rgba(20, 106, 125, 0.14);
-    }
-
-    .gid28-app .gid28-field.has-error .gid28-input,
-    .gid28-app .gid28-field.has-error .gid28-select {
-      border-color: var(--gid28-red);
-      background-color: #FFF9F9;
-    }
-
-    .gid28-app .gid28-err-msg {
-      display: none;
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--gid28-red);
-    }
-
-    .gid28-app .gid28-field.has-error .gid28-err-msg {
-      display: block;
-    }
-
-    /* ==========================================================================
-       TAB 1 — REGISTRO E INSCRIPCIÓN
-       ========================================================================== */
-    .gid28-app .gid28-reg-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
-    }
-
-    /* Tarjetas Checkboxes de Paquetes y Comidas */
-    .gid28-app .gid28-pkg-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-pkg-card {
-      position: relative;
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      padding: 14px 15px;
-      border-radius: 12px;
-      border: 1.5px solid var(--gid28-border);
-      background-color: var(--gid28-bg-alt);
-      cursor: pointer;
-      transition: all 0.22s ease;
-    }
-
-    .gid28-app .gid28-pkg-card:hover {
-      border-color: var(--gid28-teal);
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-pkg-card.is-checked {
-      background-color: #FFFFFF;
-      border-color: var(--gid28-teal);
-      box-shadow: 0 0 0 3px rgba(20, 106, 125, 0.12);
-    }
-
-    .gid28-app .gid28-pkg-card input[type="checkbox"] {
-      margin-top: 3px;
-      width: 18px;
-      height: 18px;
-      accent-color: #003946;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-pkg-info {
-      flex: 1;
-    }
-
-    .gid28-app .gid28-pkg-title {
-      display: block;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      line-height: 1.3;
-      margin-bottom: 4px;
-    }
-
-    .gid28-app .gid28-pkg-price {
-      display: inline-block;
-      font-family: var(--gid28-font-display);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--gid28-teal);
-    }
-
-    /* Tarjetas Radio de Plan de Pago */
-    .gid28-app .gid28-plans-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-plan-option {
-      position: relative;
-      display: block;
-      cursor: pointer;
-    }
-
-    .gid28-app .gid28-plan-option input {
-      position: absolute;
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-plan-box {
-      border: 1.5px solid var(--gid28-border);
-      border-radius: 12px;
-      padding: 15px 16px;
-      background-color: var(--gid28-bg-alt);
-      height: 100%;
-      transition: all 0.22s ease;
-    }
-
-    .gid28-app .gid28-plan-option input:checked + .gid28-plan-box {
-      background-color: #FFFFFF;
-      border-color: var(--gid28-teal);
-      box-shadow: 0 0 0 3px rgba(20, 106, 125, 0.14);
-    }
-
-    .gid28-app .gid28-plan-top {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
-    }
-
-    .gid28-app .gid28-plan-top h4 {
-      font-size: 14px;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-plan-radio {
-      width: 18px;
-      height: 18px;
-      border-radius: 50%;
-      border: 2px solid var(--gid28-muted);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-plan-option input:checked + .gid28-plan-box .gid28-plan-radio {
-      border-color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-plan-option input:checked + .gid28-plan-box .gid28-plan-radio::after {
-      content: "";
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background-color: var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-plan-calc {
-      margin-top: 8px;
-      display: inline-block;
-      padding: 3px 10px;
-      border-radius: 6px;
-      background-color: rgba(0, 57, 70, 0.08);
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-consent-box {
-      margin-top: 16px;
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 13px 15px;
-      border-radius: 10px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border);
-      cursor: pointer;
-    }
-
-    .gid28-app .gid28-consent-box input {
-      margin-top: 3px;
-      width: 17px;
-      height: 17px;
-      accent-color: #003946;
-      flex-shrink: 0;
-    }
-
-    /* Sticky Summary Card */
-    .gid28-app .gid28-summary-sticky {
-      position: sticky;
-      top: 96px;
-    }
-
-    .gid28-app .gid28-summary-card {
-      background-color: #FFFFFF;
-      border: 1px solid #c0cad0;
-      border-top: 4px solid #003946;
-      border-radius: 16px;
-      padding: 24px;
-      box-shadow: 0 18px 38px -20px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-summary-card h3 {
-      font-size: 18px;
-      color: var(--gid28-primary);
-      margin-bottom: 14px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-sum-list {
-      list-style: none;
-      margin: 0 0 18px;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 10px;
-    }
-
-    .gid28-app .gid28-sum-list li {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 12px;
-      font-size: 13.5px;
-      color: var(--gid28-ink);
-    }
-
-    .gid28-app .gid28-sum-list li strong {
-      font-family: var(--gid28-font-display);
-      font-size: 15px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-sum-total-box {
-      background: linear-gradient(145deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      border-radius: 12px;
-      padding: 18px;
-      margin-bottom: 18px;
-    }
-
-    .gid28-app .gid28-sum-total-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: baseline;
-    }
-
-    .gid28-app .gid28-sum-total-row span {
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: rgba(255, 255, 255, 0.8);
-    }
-
-    .gid28-app .gid28-sum-total-row strong {
-      font-family: var(--gid28-font-display);
-      font-size: 32px;
-      font-weight: 700;
-      color: var(--gid28-warm);
-      line-height: 1;
-    }
-
-    .gid28-app .gid28-sum-plan-note {
-      margin-top: 12px;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.14);
-      font-size: 13px;
-      color: rgba(255, 255, 255, 0.9);
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .gid28-app .gid28-sum-plan-note strong {
-      font-family: var(--gid28-font-display);
-      color: var(--gid28-cta);
-      font-size: 14.5px;
-    }
-
-    /* Confirmación Post-Registro / Post-Abono */
-    .gid28-app .gid28-confirm-box {
-      display: none;
-      background-color: #FFFFFF;
-      border: 2px solid var(--gid28-teal);
-      border-radius: 16px;
-      padding: 28px;
-      text-align: center;
-      box-shadow: 0 18px 38px -20px rgba(20, 106, 125, 0.25);
-    }
-
-    .gid28-app .gid28-confirm-box.is-visible {
-      display: block;
-    }
-
-    .gid28-app .gid28-confirm-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 50%;
-      background-color: rgba(20, 106, 125, 0.12);
-      color: var(--gid28-teal);
-      display: grid;
-      place-items: center;
-      margin: 0 auto 14px;
-      font-size: 24px;
-      font-weight: 800;
-    }
-
-    .gid28-app .gid28-code-pill {
-      display: inline-block;
-      margin: 12px 0 18px;
-      padding: 8px 20px;
-      border-radius: 10px;
-      background-color: var(--gid28-bg-alt);
-      border: 1.5px dashed var(--gid28-teal);
-      font-family: var(--gid28-font-display);
-      font-size: 18px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      color: var(--gid28-primary);
-    }
-
-    /* ==========================================================================
-       TAB 2 — REPORTAR PAGO / ABONO
-       ========================================================================== */
-    .gid28-app .gid28-pay-layout {
-      display: grid;
-      grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr);
-      gap: 28px;
-      align-items: start;
-    }
-
-    .gid28-app .gid28-demo-chips {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 8px;
-      margin-top: 8px;
-    }
-
-    .gid28-app .gid28-chip-btn {
-      padding: 5px 12px;
-      border-radius: 999px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gid28-primary);
-      transition: all 0.2s ease;
-    }
-
-    .gid28-app .gid28-chip-btn:hover {
-      border-color: var(--gid28-teal);
-      background-color: rgba(20, 106, 125, 0.1);
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-member-banner {
-      display: none;
-      margin-top: 12px;
-      padding: 14px 16px;
-      border-radius: 12px;
-      background-color: rgba(20, 106, 125, 0.08);
-      border: 1px solid rgba(20, 106, 125, 0.3);
-      color: var(--gid28-primary);
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .gid28-app .gid28-member-banner.is-visible {
-      display: flex;
-    }
-
-    .gid28-app .gid28-member-banner.is-warning {
-      background-color: var(--gid28-red-soft);
-      border-color: rgba(167, 0, 4, 0.35);
-    }
-
-    /* Dropzone de Comprobante */
-    .gid28-app .gid28-dropzone {
-      border: 2px dashed #c0cad0;
-      border-radius: 12px;
-      padding: 22px 16px;
-      text-align: center;
-      background-color: var(--gid28-bg-alt);
-      transition: border-color 0.2s ease, background-color 0.2s ease;
-      cursor: pointer;
-    }
-
-    .gid28-app .gid28-dropzone.is-dragover,
-    .gid28-app .gid28-dropzone:hover {
-      border-color: var(--gid28-teal);
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-dropzone.has-file {
-      border-color: var(--gid28-teal);
-      background-color: rgba(20, 106, 125, 0.06);
-    }
-
-    .gid28-app .gid28-file-picked {
-      margin-top: 8px;
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--gid28-teal);
-    }
-
-    /* Tarjeta de Cuentas Autorizadas */
-    .gid28-app .gid28-bank-card {
-      background: linear-gradient(155deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      border-radius: 16px;
-      padding: 26px;
-      border: 1px solid rgba(255, 207, 103, 0.25);
-    }
-
-    .gid28-app .gid28-bank-card h3 {
-      color: #FFFFFF;
-      font-size: 18px;
-      margin-bottom: 6px;
-    }
-
-    .gid28-app .gid28-bank-card p {
-      color: rgba(255, 255, 255, 0.84);
-      margin-bottom: 18px !important;
-      font-size: 14px;
-    }
-
-    .gid28-app .gid28-bank-item {
-      background-color: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-left: 3px solid var(--gid28-cta);
-      border-radius: 10px;
-      padding: 13px 15px;
-      margin-bottom: 12px;
-    }
-
-    .gid28-app .gid28-bank-item h4 {
-      font-family: var(--gid28-font-display);
-      color: var(--gid28-warm);
-      font-size: 13px;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      margin-bottom: 6px;
-    }
-
-    .gid28-app .gid28-bank-item div {
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.9);
-      line-height: 1.55;
-    }
-
-    /* ==========================================================================
-       TAB 3 — ESTADO DE CUENTA Y MINI-CRM
-       ========================================================================== */
-    .gid28-app .gid28-switcher-wrap {
-      display: flex;
-      justify-content: center;
-      margin-bottom: 28px;
-    }
-
-    .gid28-app .gid28-segmented {
-      display: inline-flex;
-      flex-wrap: wrap;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid #c0cad0;
-      border-radius: 999px;
-      padding: 5px;
-      gap: 4px;
-    }
-
-    .gid28-app .gid28-seg-btn {
-      padding: 10px 22px;
-      border-radius: 999px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      transition: all 0.22s ease;
-    }
-
-    .gid28-app .gid28-seg-btn.is-active {
-      background-color: #003946;
-      color: #FFFFFF !important;
-      box-shadow: 0 8px 18px -10px rgba(0, 57, 70, 0.5);
-    }
-
-    .gid28-app .gid28-subview {
-      display: none;
-    }
-
-    .gid28-app .gid28-subview.is-active {
-      display: block;
-    }
-
-    /* Vista Miembro */
-    .gid28-app .gid28-search-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
-
-    .gid28-app .gid28-search-row .gid28-input {
-      flex: 1 1 240px;
-    }
-
-    .gid28-app .gid28-profile-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 16px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--gid28-border-soft);
-      margin-bottom: 20px;
-    }
-
-    .gid28-app .gid28-progress-wrap {
-      margin-bottom: 22px;
-    }
-
-    .gid28-app .gid28-progress-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 8px;
-      font-family: var(--gid28-font-display);
-      font-size: 14px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-progress-track {
-      width: 100%;
-      height: 12px;
-      border-radius: 999px;
-      background-color: #e2e7ea;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-progress-fill {
-      height: 100%;
-      border-radius: 999px;
-      background: linear-gradient(90deg, #146a7d 0%, #f89920 100%);
-      width: 0%;
-      transition: width 0.6s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-metrics-3 {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 14px;
-      margin-bottom: 24px;
-    }
-
-    .gid28-app .gid28-metric-box {
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 12px;
-      padding: 16px 18px;
-    }
-
-    .gid28-app .gid28-metric-box span {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gid28-muted);
-      margin-bottom: 4px;
-    }
-
-    .gid28-app .gid28-metric-box strong {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 26px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-    }
-
-    /* Vista Tesorería / Mini-CRM */
-    .gid28-app .gid28-kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 16px;
-      margin-bottom: 24px;
-    }
-
-    .gid28-app .gid28-kpi-card {
-      background-color: #FFFFFF;
-      border: 1px solid #c0cad0;
-      border-top: 3px solid var(--gid28-teal);
-      border-radius: 14px;
-      padding: 18px 20px;
-      box-shadow: 0 10px 24px -18px rgba(0, 57, 70, 0.14);
-    }
-
-    .gid28-app .gid28-kpi-card.is-cta {
-      border-top-color: var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-kpi-card.is-burgundy {
-      border-top-color: var(--gid28-burgundy);
-    }
-
-    .gid28-app .gid28-kpi-card span {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.08em;
-      color: var(--gid28-muted);
-      margin-bottom: 6px;
-    }
-
-    .gid28-app .gid28-kpi-card strong {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 28px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      line-height: 1.1;
-    }
-
-    .gid28-app .gid28-kpi-card small {
-      display: block;
-      margin-top: 4px;
-      font-family: var(--gid28-font-sans);
-      font-size: 12px;
-      color: var(--gid28-muted);
-    }
-
-    .gid28-app .gid28-crm-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 16px;
-    }
-
-    .gid28-app .gid28-crm-selects {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-    }
-
-    .gid28-app .gid28-crm-selects .gid28-select {
-      width: auto;
-      min-width: 185px;
-      padding: 8px 12px;
-    }
-
-    /* Tablas responsivas */
-    .gid28-app .gid28-table-wrap {
-      width: 100%;
-      overflow-x: auto;
-      border: 1px solid #c0cad0;
-      border-radius: 12px;
-    }
-
-    .gid28-app .gid28-table {
-      width: 100%;
-      border-collapse: collapse;
-      min-width: 700px;
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-table th {
-      background-color: var(--gid28-bg-alt);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--gid28-primary);
-      text-align: left;
-      padding: 12px 14px;
-      border-bottom: 1px solid #c0cad0;
-    }
-
-    .gid28-app .gid28-table td {
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      line-height: 1.5;
-      color: var(--gid28-ink);
-      padding: 13px 14px;
-      border-bottom: 1px solid var(--gid28-border-soft);
-      vertical-align: middle;
-    }
-
-    .gid28-app .gid28-table tr:last-child td {
-      border-bottom: none;
-    }
-
-    .gid28-app .gid28-table code {
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 600;
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-mini-bar {
-      width: 96px;
-      height: 7px;
-      border-radius: 999px;
-      background-color: #e2e7ea;
-      overflow: hidden;
-      margin-top: 5px;
-    }
-
-    .gid28-app .gid28-mini-fill {
-      height: 100%;
-      background: linear-gradient(90deg, #146a7d 0%, #f89920 100%);
-      border-radius: 999px;
-    }
-
-    .gid28-app .gid28-pending-card {
-      border: 1.5px solid rgba(248, 153, 32, 0.55);
-      background-color: #FFFDF8;
-    }
-
-    .gid28-app .gid28-action-pair {
-      display: inline-flex;
-      gap: 6px;
-      flex-wrap: nowrap;
-    }
-
-    .gid28-app .gid28-receipt-link {
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 600;
-      color: var(--gid28-teal);
-      text-decoration: underline;
-      cursor: pointer;
-    }
-
-    /* ==========================================================================
-       FOOTER INSTITUCIONAL (#003946) CON LOGO EN CONTENEDOR BLANCO REDONDEADO
-       ========================================================================== */
-    .gid28-app .gid28-footer {
-      background-color: #003946;
-      color: rgba(255, 255, 255, 0.85);
-      padding: 48px 0 28px;
-      border-top: 3px solid var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-footer-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-      padding-bottom: 26px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    }
-
-    .gid28-app .gid28-footer-logo-pill {
-      background: #FFFFFF;
-      padding: 10px 18px;
-      border-radius: 10px;
-      display: inline-flex;
-      align-items: center;
-      box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.35);
-    }
-
-    .gid28-app .gid28-footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-footer-links a,
-    .gid28-app .gid28-footer-links a:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: rgba(255, 255, 255, 0.85) !important;
-      transition: color 0.2s ease;
-    }
-
-    .gid28-app .gid28-footer-links a:hover {
-      color: var(--gid28-warm) !important;
-    }
-
-    .gid28-app .gid28-footer-bottom {
-      padding-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 10px;
-      font-size: 12.5px;
-      color: var(--gid28-border);
-    }
-
-    /* ==========================================================================
-       TOAST DE NOTIFICACIÓN (SIMULACIÓN n8n / WHATSAPP / RECIBOS)
-       ========================================================================== */
-    .gid28-app .gid28-toast {
-      position: fixed;
-      right: 22px;
-      bottom: 22px;
-      z-index: 9999;
-      max-width: 410px;
-      background-color: #003946;
-      color: #FFFFFF;
-      border: 1px solid rgba(255, 207, 103, 0.45);
-      border-left: 4px solid #f89920;
-      border-radius: 12px;
-      padding: 14px 18px;
-      box-shadow: 0 20px 44px rgba(0, 39, 48, 0.45);
-      display: flex;
-      align-items: flex-start;
-      gap: 12px;
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(16px);
-      transition: opacity 0.28s var(--gid28-ease), transform 0.28s var(--gid28-ease), visibility 0.28s;
-    }
-
-    .gid28-app .gid28-toast.is-open {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    .gid28-app .gid28-toast-title {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 700;
-      color: #ffcf67;
-      margin-bottom: 3px;
-    }
-
-    .gid28-app .gid28-toast p {
-      color: rgba(255, 255, 255, 0.9) !important;
-      font-size: 13px !important;
-      line-height: 1.45 !important;
-    }
-
-    /* ==========================================================================
-       RESPONSIVE BREAKPOINTS
-       ========================================================================== */
-    @media (max-width: 1060px) {
-      .gid28-app .gid28-nav-links,
-      .gid28-app .gid28-nav-cta {
-        display: none;
-      }
-      .gid28-app .gid28-burger {
-        display: inline-flex;
-      }
-      .gid28-app .gid28-reg-layout,
-      .gid28-app .gid28-pay-layout {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-summary-sticky {
-        position: static;
-      }
-      .gid28-app .gid28-kpi-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 780px) {
-      .gid28-app .gid28-tabs-bar {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-form-grid,
-      .gid28-app .gid28-pkg-grid,
-      .gid28-app .gid28-plans-grid,
-      .gid28-app .gid28-metrics-3 {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-hero-inner {
-        padding: 68px 20px 72px;
-      }
-    }
-
-    @media (max-width: 520px) {
-      .gid28-app .gid28-kpi-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-logo-svg {
-        height: 38px;
-      }
-      .gid28-app .gid28-toast {
-        left: 14px;
-        right: 14px;
-        bottom: 14px;
-      }
-    }
-  </style>
+.gid28-tabs-bar {
+  background: var(--gid-bg-alt);
+  border-bottom: 1px solid var(--gid-border);
+  padding: 16px 24px;
+}
+.gid28-tabs {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.gid28-tab-btn {
+  background: #FFFFFF;
+  border: 1.5px solid var(--gid-border);
+  color: var(--gid-dark);
+  font-family: var(--gid-font-sans);
+  font-weight: 700;
+  font-size: 13.5px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  transition: all 0.2s ease;
+}
+.gid28-tab-btn.active {
+  background: var(--gid-dark);
+  border-color: var(--gid-dark);
+  color: #FFFFFF;
+}
+.gid28-pending-pill {
+  background: var(--gid-red);
+  color: #FFFFFF;
+  font-family: var(--gid-font-display);
+  font-size: 11.5px;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+.gid28-tab-panel { display: none; }
+.gid28-tab-panel.active { display: block; }
+
+.gid28-form-layout {
+  display: grid;
+  grid-template-columns: 1.35fr 0.9fr;
+  gap: 28px;
+  align-items: start;
+}
+.gid28-panel-box {
+  background: #FFFFFF;
+  border: 1px solid var(--gid-border);
+  border-radius: 14px;
+  padding: 26px;
+}
+.gid28-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+.gid28-field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.gid28-field.full { grid-column: 1 / -1; }
+.gid28-field label {
+  font-size: 13px;
+  font-weight: 700;
+  color: var(--gid-dark);
+}
+.gid28-field input,
+.gid28-field select {
+  padding: 10px 13px;
+  border: 1.5px solid var(--gid-border);
+  border-radius: 9px;
+  font-family: var(--gid-font-sans);
+  font-size: 14px;
+  color: var(--gid-dark);
+  background: #FFFFFF;
+  outline: none;
+}
+.gid28-field input:focus,
+.gid28-field select:focus { border-color: var(--gid-teal); }
+
+.gid28-check-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 8px;
+}
+.gid28-check-card {
+  border: 1.5px solid var(--gid-border);
+  border-radius: 10px;
+  padding: 12px 14px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  background: #FFFFFF;
+}
+.gid28-check-card:hover { border-color: var(--gid-teal); }
+.gid28-check-card input { margin-top: 4px; accent-color: var(--gid-teal); }
+
+.gid28-summary-sticky {
+  position: sticky;
+  top: 90px;
+  background: var(--gid-dark);
+  color: #FFFFFF;
+  border-radius: 16px;
+  padding: 26px;
+}
+.gid28-sum-row {
+  display: flex;
+  justify-content: space-between;
+  padding: 8px 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  font-size: 14px;
+}
+.gid28-sum-total {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  padding-top: 16px;
+  margin-top: 8px;
+  font-family: var(--gid-font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gid-yellow);
+}
+.gid28-plan-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 10px;
+  padding: 14px;
+  margin: 16px 0 20px;
+  font-size: 13.5px;
+}
+.gid28-quick-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 18px;
+}
+.gid28-chip {
+  background: var(--gid-bg-alt);
+  border: 1px solid var(--gid-border);
+  border-radius: 999px;
+  padding: 6px 14px;
+  font-size: 12.5px;
+  font-weight: 700;
+  color: var(--gid-dark);
+  cursor: pointer;
+}
+.gid28-chip:hover { border-color: var(--gid-teal); color: var(--gid-teal); }
+
+.gid28-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 26px;
+}
+.gid28-kpi {
+  background: #FFFFFF;
+  border: 1px solid var(--gid-border);
+  border-top: 4px solid var(--gid-teal);
+  border-radius: 12px;
+  padding: 18px;
+}
+.gid28-kpi.orange { border-top-color: var(--gid-orange); }
+.gid28-kpi.red { border-top-color: var(--gid-red); }
+.gid28-kpi.dark { border-top-color: var(--gid-dark); }
+.gid28-kpi-val {
+  font-family: var(--gid-font-display);
+  font-size: 28px;
+  font-weight: 700;
+  color: var(--gid-dark);
+}
+.gid28-kpi-lbl { font-size: 12.5px; color: var(--gid-muted); font-weight: 600; }
+
+.gid28-progress-track {
+  width: 100%;
+  height: 12px;
+  border-radius: 999px;
+  background: #E2EAEE;
+  overflow: hidden;
+  margin: 12px 0;
+}
+.gid28-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--gid-teal), var(--gid-orange));
+  transition: width 0.3s ease;
+}
+.gid28-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--gid-border);
+  border-radius: 12px;
+  background: #FFFFFF;
+}
+.gid28-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 13.5px;
+}
+.gid28-table th {
+  background: var(--gid-bg-alt);
+  color: var(--gid-dark);
+  text-align: left;
+  padding: 12px 14px;
+  font-weight: 800;
+  border-bottom: 1px solid var(--gid-border);
+  white-space: nowrap;
+}
+.gid28-table td {
+  padding: 12px 14px;
+  border-bottom: 1px solid #EDF2F4;
+  vertical-align: middle;
+}
+.gid28-mini-btn {
+  padding: 6px 12px;
+  border-radius: 7px;
+  font-size: 12px;
+  font-weight: 700;
+  border: none;
+  cursor: pointer;
+}
+.gid28-mini-approve { background: var(--gid-success); color: #FFFFFF; }
+.gid28-mini-reject { background: var(--gid-red); color: #FFFFFF; }
+.gid28-mini-remind { background: var(--gid-orange); color: var(--gid-dark); }
+
+.gid28-mode-switch {
+  display: inline-flex;
+  background: var(--gid-bg-alt);
+  border: 1px solid var(--gid-border);
+  border-radius: 10px;
+  padding: 4px;
+  margin-bottom: 24px;
+}
+.gid28-mode-btn {
+  padding: 9px 18px;
+  border: none;
+  background: transparent;
+  border-radius: 7px;
+  font-family: var(--gid-font-sans);
+  font-size: 13.5px;
+  font-weight: 700;
+  color: var(--gid-dark);
+  cursor: pointer;
+}
+.gid28-mode-btn.active {
+  background: var(--gid-dark);
+  color: #FFFFFF;
+}
+@media (max-width: 920px) {
+  .gid28-form-layout { grid-template-columns: 1fr; }
+  .gid28-form-grid, .gid28-check-grid { grid-template-columns: 1fr; }
+  .gid28-kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .gid28-summary-sticky { position: static; }
+}
+</style>
 </head>
-<body>
-
-  <div class="gid28-app" id="gid28App">
-
-    <!-- ======================================================================
-         1. HEADER STICKY BLANCO (#FFFFFF) CON LOGO OFICIAL
-         NOTA ELEMENTOR: Si conservas el menú nativo de WordPress, elimina
-         este bloque <header>...</header> al pegar en Elementor.
-         ====================================================================== -->
-    <header class="gid28-header" id="gid28Header">
-      <div class="gid28-container gid28-nav-inner">
-        <a href="/" class="gid28-brand" aria-label="The Gideons International Venezuela">
-          <!-- Reemplazar por <img src="Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-          <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-            <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-            <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-            <!-- Llama naranja-rojo -->
-            <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-            <!-- Cántaro blanco clásico de Gedeón con dos asas -->
-            <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-            <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <!-- Tipografía oficial apilada -->
-            <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-            <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-          </svg>
-        </a>
-
-        <nav class="gid28-nav-links" aria-label="Navegación principal">
-          <a href="/" class="gid28-nav-link">Inicio</a>
-          <a href="#portal" class="gid28-nav-link is-active">Registro y Pagos</a>
-          <a href="/ubicacion/" class="gid28-nav-link">Ubicación</a>
-          <a href="/aspectos-destacados/" class="gid28-nav-link">Aspectos Destacados</a>
-          <a href="/jovenes/" class="gid28-nav-link">Jóvenes</a>
-          <a href="/recursos/" class="gid28-nav-link">Recursos</a>
-        </nav>
-
-        <div class="gid28-nav-actions">
-          <button type="button" class="gid28-btn gid28-btn-cta gid28-nav-cta" data-jump-tab="tab-registro">Inscribirse</button>
-          <button type="button" class="gid28-burger" id="gid28Burger" aria-label="Abrir menú de navegación" aria-expanded="false">
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="gid28-mobile-drawer" id="gid28MobileDrawer" aria-hidden="true">
-        <ul class="gid28-mobile-list">
-          <li><a href="/">Inicio</a></li>
-          <li><a href="#portal" class="is-active" data-jump-tab="tab-registro">Registro y Pagos</a></li>
-          <li><a href="/ubicacion/">Ubicación</a></li>
-          <li><a href="/aspectos-destacados/">Aspectos Destacados</a></li>
-          <li><a href="/jovenes/">Jóvenes</a></li>
-          <li><a href="/recursos/">Recursos</a></li>
+<body>  <header class="gid28-header">
+    <div class="gid28-header-inner">
+      <a href="index.html" class="gid28-logo" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <button class="gid28-menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menú ☰</button>
+      <nav aria-label="Navegación principal">
+        <ul class="gid28-nav" id="mainNav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ubicacion.html">Ubicación</a></li>
+          <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+          <li><a href="jovenes.html">Jóvenes</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="registro.html" class="gid28-btn-cta">Inscribirse</a></li>
         </ul>
-        <button type="button" class="gid28-btn gid28-btn-cta" style="width:100%;" data-jump-tab="tab-registro">Inscribirse</button>
-      </div>
-    </header>
-
-    <!-- ======================================================================
-         2. HERO LIMPIO (#003946) SIN ETIQUETA SUPERIOR
-         ====================================================================== -->
-    <section class="gid28-hero" id="portal">
-      <div class="gid28-hero-bg" aria-hidden="true"></div>
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="gid28-hero" style="padding: 84px 24px 72px;">
       <div class="gid28-hero-inner">
-        <h1 class="gid28-hero-title">Portal de Registro, <span>Abonos y Seguimiento</span></h1>
-        <p class="gid28-hero-sub">
-          Registra tu participación en la Conferencia Nacional, elige un plan de cuotas flexible a tu ritmo, reporta tus abonos con comprobante y consulta tu estado de cuenta actualizado en tiempo real.
+        <h1>Portal de <span>Registro y Pagos</span></h1>
+        <p class="gid28-hero-desc" style="margin-bottom: 0;">
+          Prototipo interactivo del sistema de inscripción, seguimiento por cuotas (mensuales, quincenales o abonos libres) y conciliación en tiempo real para el Comité Nacional.
         </p>
       </div>
     </section>
 
-    <!-- ======================================================================
-         BARRA DE 3 PESTAÑAS INTERACTIVAS
-         ====================================================================== -->
-    <div class="gid28-tabs-wrap">
-      <div class="gid28-container">
-        <div class="gid28-tabs-bar" role="tablist" aria-label="Módulos del portal">
-          <button type="button" class="gid28-tab-btn is-active" data-tab="tab-registro" role="tab" aria-selected="true">
-            <span class="gid28-tab-num">1</span>
-            <span>Registro e Inscripción</span>
-          </button>
-          <button type="button" class="gid28-tab-btn" data-tab="tab-pagos" role="tab" aria-selected="false">
-            <span class="gid28-tab-num">2</span>
-            <span>Reportar Pago / Abono</span>
-          </button>
-          <button type="button" class="gid28-tab-btn" data-tab="tab-crm" role="tab" aria-selected="false">
-            <span class="gid28-tab-num">3</span>
-            <span>Estado de Cuenta y CRM</span>
-            <span class="gid28-tab-count" id="gid28PendingTabBadge" title="Abonos pendientes de validación">2</span>
-          </button>
-        </div>
+    <div class="gid28-tabs-bar">
+      <div class="gid28-tabs" role="tablist">
+        <button class="gid28-tab-btn active" data-tab="tab-registro" type="button">1. Registro e Inscripción</button>
+        <button class="gid28-tab-btn" data-tab="tab-abono" type="button">2. Reportar Pago / Abono</button>
+        <button class="gid28-tab-btn" data-tab="tab-crm" type="button">
+          3. Estado de Cuenta y Mini-CRM
+          <span class="gid28-pending-pill" id="pendingBadge">0</span>
+        </button>
       </div>
     </div>
 
-    <main class="gid28-container">
+    <section class="gid28-section">
+      <div class="gid28-container">
 
-      <!-- ====================================================================
-           TAB 1 — REGISTRO E INSCRIPCIÓN
-           ==================================================================== -->
-      <section class="gid28-panel is-active" id="tab-registro" role="tabpanel">
-        <div class="gid28-reg-layout">
+        <!-- TAB 1: REGISTRO -->
+        <div class="gid28-tab-panel active" id="tab-registro">
+          <div class="gid28-form-layout">
+            <form class="gid28-panel-box" id="regForm">
+              <div class="gid28-eyebrow">Ficha de Miembro</div>
+              <h2 style="font-size: 22px; font-weight: 800; color: var(--gid-dark); margin-bottom: 18px;">Datos Personales y Paquete</h2>
 
-          <!-- Columna Izquierda: Formulario -->
-          <div>
-            <form id="gid28RegForm" novalidate>
-              <!-- Bloque 1: Datos Personales y Campamento -->
-              <div class="gid28-card">
-                <div class="gid28-card-head">
-                  <span class="gid28-eyebrow-pill">Paso 1</span>
-                  <h2>Información del Miembro y Campamento</h2>
+              <div class="gid28-form-grid">
+                <div class="gid28-field">
+                  <label for="regNombre">Nombre y Apellido *</label>
+                  <input type="text" id="regNombre" required placeholder="Ej. Carlos Mendoza">
                 </div>
-                <p class="gid28-editorial-note">Tu cédula o ID será la llave única para vincular todos tus abonos en el CRM.</p>
+                <div class="gid28-field">
+                  <label for="regCedula">Cédula / ID de Miembro *</label>
+                  <input type="text" id="regCedula" required placeholder="Ej. V-14567890">
+                </div>
+                <div class="gid28-field">
+                  <label for="regCampamento">Campamento *</label>
+                  <select id="regCampamento" required>
+                    <option value="Caracas Este">Caracas Este</option>
+                    <option value="Maturín">Maturín</option>
+                    <option value="Valencia">Valencia</option>
+                    <option value="Maracaibo">Maracaibo</option>
+                    <option value="Barquisimeto">Barquisimeto</option>
+                    <option value="Puerto La Cruz">Puerto La Cruz</option>
+                    <option value="Mérida">Mérida</option>
+                  </select>
+                </div>
+                <div class="gid28-field">
+                  <label for="regTipo">Tipo de Asistente *</label>
+                  <select id="regTipo" required>
+                    <option value="Gedeón">Gedeón</option>
+                    <option value="Auxiliar">Auxiliar</option>
+                    <option value="Matrimonio (Gedeón + Auxiliar)">Matrimonio (Gedeón + Auxiliar)</option>
+                  </select>
+                </div>
+                <div class="gid28-field">
+                  <label for="regTelefono">WhatsApp / Teléfono *</label>
+                  <input type="tel" id="regTelefono" required placeholder="0414-0000000">
+                </div>
+                <div class="gid28-field">
+                  <label for="regCorreo">Correo Electrónico *</label>
+                  <input type="email" id="regCorreo" required placeholder="correo@ejemplo.com">
+                </div>
 
-                <div class="gid28-form-grid">
-                  <div class="gid28-field" id="fRegNombre">
-                    <label class="gid28-label" for="regNombre">Nombre Completo <span class="gid28-req">*</span></label>
-                    <input type="text" id="regNombre" class="gid28-input" placeholder="Ej. Rafael Antonio Morales" required>
-                    <span class="gid28-err-msg">Ingresa tu nombre completo.</span>
-                  </div>
-
-                  <div class="gid28-field" id="fRegCedula">
-                    <label class="gid28-label" for="regCedula">Cédula / ID de Miembro <span class="gid28-req">*</span></label>
-                    <input type="text" id="regCedula" class="gid28-input" placeholder="Ej. V-16420890" required>
-                    <span class="gid28-err-msg" id="errRegCedula">Ingresa una cédula o ID válido.</span>
-                  </div>
-
-                  <div class="gid28-field" id="fRegCorreo">
-                    <label class="gid28-label" for="regCorreo">Correo Electrónico <span class="gid28-req">*</span></label>
-                    <input type="email" id="regCorreo" class="gid28-input" placeholder="correo@ejemplo.com" required>
-                    <span class="gid28-err-msg">Ingresa un correo electrónico válido.</span>
-                  </div>
-
-                  <div class="gid28-field" id="fRegTelefono">
-                    <label class="gid28-label" for="regTelefono">Teléfono WhatsApp <span class="gid28-req">*</span></label>
-                    <input type="tel" id="regTelefono" class="gid28-input" placeholder="Ej. 0414-000-0000" required>
-                    <span class="gid28-err-msg">Ingresa tu número de WhatsApp.</span>
-                  </div>
-
-                  <div class="gid28-field" id="fRegCampamento">
-                    <label class="gid28-label" for="regCampamento">Campamento <span class="gid28-req">*</span></label>
-                    <select id="regCampamento" class="gid28-select" required>
-                      <option value="">Seleccione su campamento...</option>
-                      <option value="Maturín">Maturín</option>
-                      <option value="Caracas Este">Caracas Este</option>
-                      <option value="Caracas Oeste">Caracas Oeste</option>
-                      <option value="Valencia">Valencia</option>
-                      <option value="Maracaibo">Maracaibo</option>
-                      <option value="Barquisimeto">Barquisimeto</option>
-                      <option value="Puerto La Cruz">Puerto La Cruz</option>
-                      <option value="Mérida">Mérida</option>
-                    </select>
-                    <span class="gid28-err-msg">Selecciona tu campamento.</span>
-                  </div>
-
-                  <div class="gid28-field">
-                    <label class="gid28-label" for="regTipo">Tipo de Miembro <span class="gid28-req">*</span></label>
-                    <select id="regTipo" class="gid28-select">
-                      <option value="Gedeón">Gedeón</option>
-                      <option value="Auxiliar">Auxiliar</option>
-                      <option value="Joven">Joven</option>
-                      <option value="Invitado Especial">Invitado Especial</option>
-                    </select>
+                <div class="gid28-field full">
+                  <label>Selecciona Matrícula y Actividades</label>
+                  <div class="gid28-check-grid">
+                    <label class="gid28-check-card">
+                      <input type="checkbox" class="pkg-opt" value="60" data-name="Matrícula General" checked disabled>
+                      <div><strong>Matrícula General</strong><br><span style="color: var(--gid-teal); font-weight: 700;">$60</span></div>
+                    </label>
+                    <label class="gid28-check-card">
+                      <input type="checkbox" class="pkg-opt" value="45" data-name="Banquete Nacional" checked>
+                      <div><strong>Banquete Nacional</strong><br><span style="color: var(--gid-teal); font-weight: 700;">+$45</span></div>
+                    </label>
+                    <label class="gid28-check-card">
+                      <input type="checkbox" class="pkg-opt" value="30" data-name="Almuerzo de Auxiliares">
+                      <div><strong>Almuerzo Auxiliares / Gedeones</strong><br><span style="color: var(--gid-teal); font-weight: 700;">+$30</span></div>
+                    </label>
+                    <label class="gid28-check-card">
+                      <input type="checkbox" class="pkg-opt" value="55" data-name="Paquete Juvenil (1 joven)">
+                      <div><strong>Paquete Juvenil (Salidas + Comidas)</strong><br><span style="color: var(--gid-teal); font-weight: 700;">+$55</span></div>
+                    </label>
                   </div>
                 </div>
-              </div>
 
-              <!-- Bloque 2: Selección de Paquete y Comidas -->
-              <div class="gid28-card">
-                <div class="gid28-card-head">
-                  <span class="gid28-eyebrow-pill is-teal">Paso 2</span>
-                  <h2>Paquete de Conferencia y Comidas</h2>
-                </div>
-                <p style="margin-bottom:16px;color:var(--gid28-muted);">Marca los conceptos que deseas incluir. El resumen financiero y el cálculo de cuotas se actualizan al instante.</p>
-
-                <div class="gid28-pkg-grid" id="gid28PkgGrid">
-                  <!-- Renderizado dinámicamente desde catalogPackages -->
+                <div class="gid28-field full">
+                  <label for="regPlan">Modalidad de Pago Preferida</label>
+                  <select id="regPlan">
+                    <option value="mensual">6 Cuotas Mensuales</option>
+                    <option value="quincenal">12 Cuotas Quincenales</option>
+                    <option value="libre">Abonos Libres (a tu ritmo)</option>
+                    <option value="contado">Pago Único de Contado</option>
+                  </select>
                 </div>
               </div>
 
-              <!-- Bloque 3: Plan de Pago Flexible -->
-              <div class="gid28-card">
-                <div class="gid28-card-head">
-                  <span class="gid28-eyebrow-pill">Paso 3</span>
-                  <h2>Modalidad de Pago Flexible</h2>
-                </div>
-                <p style="margin-bottom:16px;color:var(--gid28-muted);">Elige cómo prefieres cancelar tu inscripción. Cada abono quedará registrado en tu historial sin sobrescribir pagos anteriores.</p>
-
-                <div class="gid28-plans-grid">
-                  <label class="gid28-plan-option">
-                    <input type="radio" name="regPlan" value="Pago de Contado" data-installments="1">
-                    <div class="gid28-plan-box">
-                      <div class="gid28-plan-top">
-                        <h4>Pago de Contado</h4>
-                        <span class="gid28-plan-radio"></span>
-                      </div>
-                      <p style="font-size:13.5px;color:var(--gid28-muted);">Cancela el monto total en 1 solo pago.</p>
-                      <span class="gid28-plan-calc" id="calcContado">1 pago de $45.00</span>
-                    </div>
-                  </label>
-
-                  <label class="gid28-plan-option">
-                    <input type="radio" name="regPlan" value="Cuotas Mensuales" data-installments="6" checked>
-                    <div class="gid28-plan-box">
-                      <div class="gid28-plan-top">
-                        <h4>Cuotas Mensuales</h4>
-                        <span class="gid28-plan-radio"></span>
-                      </div>
-                      <p style="font-size:13.5px;color:var(--gid28-muted);">Divide tu total en 6 cuotas mensuales.</p>
-                      <span class="gid28-plan-calc" id="calcMensual">6 cuotas de $7.50/mes</span>
-                    </div>
-                  </label>
-
-                  <label class="gid28-plan-option">
-                    <input type="radio" name="regPlan" value="Cuotas Quincenales" data-installments="12">
-                    <div class="gid28-plan-box">
-                      <div class="gid28-plan-top">
-                        <h4>Cuotas Quincenales</h4>
-                        <span class="gid28-plan-radio"></span>
-                      </div>
-                      <p style="font-size:13.5px;color:var(--gid28-muted);">Divide tu total en 12 cuotas quincenales.</p>
-                      <span class="gid28-plan-calc" id="calcQuincenal">12 cuotas de $3.75/qna</span>
-                    </div>
-                  </label>
-
-                  <label class="gid28-plan-option">
-                    <input type="radio" name="regPlan" value="Abonos Libres" data-installments="0">
-                    <div class="gid28-plan-box">
-                      <div class="gid28-plan-top">
-                        <h4>Abonos Libres</h4>
-                        <span class="gid28-plan-radio"></span>
-                      </div>
-                      <p style="font-size:13.5px;color:var(--gid28-muted);">Realiza abonos a tu ritmo según disponibilidad.</p>
-                      <span class="gid28-plan-calc">Monto libre por abono</span>
-                    </div>
-                  </label>
-                </div>
-
-                <label class="gid28-consent-box">
-                  <input type="checkbox" id="chkRecordatorios" checked>
-                  <span style="font-size:13.5px;color:var(--gid28-ink);">
-                    <strong>Autorizo recibir recordatorios de saldo</strong> vía WhatsApp y correo electrónico según la modalidad elegida.
-                  </span>
-                </label>
+              <div style="margin-top: 22px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center;">
+                <button type="submit" class="gid28-btn-cta">Confirmar Registro y Crear Ficha</button>
+                <span style="font-size: 12.5px; color: var(--gid-muted);">Genera un código único <strong>GID-2028-XXXX</strong> al instante.</span>
               </div>
             </form>
-          </div>
 
-          <!-- Columna Derecha: Sticky Live Summary & Installment Calculator -->
-          <aside class="gid28-summary-sticky">
-            <div class="gid28-summary-card" id="gid28SummaryCard">
-              <h3>Resumen Financiero</h3>
-              <ul class="gid28-sum-list" id="gid28SummaryList"></ul>
-
-              <div class="gid28-sum-total-box">
-                <div class="gid28-sum-total-row">
-                  <span>Total a Pagar</span>
-                  <strong id="gid28SumTotal">$45.00</strong>
-                </div>
-                <div class="gid28-sum-plan-note">
-                  <span id="gid28SumPlanName">Cuotas Mensuales</span>
-                  <strong id="gid28SumInstallment">6× $7.50</strong>
-                </div>
+            <aside class="gid28-summary-sticky">
+              <div class="gid28-eyebrow" style="color: var(--gid-yellow);">Calculadora en Vivo</div>
+              <h3 style="font-size: 20px; font-weight: 800; margin-bottom: 14px;">Resumen de Inscripción</h3>
+              <div id="sumItems"></div>
+              <div class="gid28-sum-total">
+                <span style="font-size: 14px; color: rgba(255,255,255,0.8); font-family: var(--gid-font-sans);">TOTAL ESTIMADO</span>
+                <span id="sumTotal">$105.00</span>
               </div>
-
-              <button type="submit" form="gid28RegForm" class="gid28-btn gid28-btn-cta" style="width:100%;">
-                <span>Confirmar Registro y Crear Ficha</span>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#003946" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </button>
-              <p style="margin-top:12px;text-align:center;font-size:12.5px;color:var(--gid28-muted);">
-                Al confirmar, tu ficha se registra automáticamente en el CRM con seguimiento de cuotas.
+              <div class="gid28-plan-box" id="sumPlanText">
+                Plan seleccionado: <strong>6 cuotas mensuales de $17.50</strong>
+              </div>
+              <p style="font-size: 12.5px; color: rgba(255,255,255,0.75);">
+                Cada abono que reportes luego se concilia en el CRM y te envía tu recibo actualizado por correo/WhatsApp vía n8n.
               </p>
-            </div>
-
-            <!-- Tarjeta de Confirmación Post-Registro -->
-            <div class="gid28-confirm-box" id="gid28RegConfirm" role="status" aria-live="polite">
-              <div class="gid28-confirm-icon">✓</div>
-              <h3 style="font-size:20px;color:#003946;">¡Ficha Creada en el CRM!</h3>
-              <p id="gid28ConfirmText" style="margin-top:6px;font-size:14px;color:var(--gid28-muted);">Registro completado exitosamente.</p>
-              <div class="gid28-code-pill" id="gid28ConfirmCode">GID-2028-0000</div>
-              <div style="display:flex;flex-direction:column;gap:10px;">
-                <button type="button" class="gid28-btn gid28-btn-cta" id="btnGoFirstPay" style="width:100%;">Reportar primer abono ahora</button>
-                <button type="button" class="gid28-btn gid28-btn-primary" id="btnGoMyCrm" style="width:100%;">Ver mi Estado de Cuenta</button>
-                <button type="button" class="gid28-btn gid28-btn-outline gid28-btn-sm" id="btnNewReg" style="width:100%;">Registrar otro miembro</button>
-              </div>
-            </div>
-          </aside>
-
+            </aside>
+          </div>
         </div>
-      </section>
 
-      <!-- ====================================================================
-           TAB 2 — REPORTAR PAGO / ABONO
-           ==================================================================== -->
-      <section class="gid28-panel" id="tab-pagos" role="tabpanel">
-        <div class="gid28-pay-layout">
+        <!-- TAB 2: REPORTAR ABONO -->
+        <div class="gid28-tab-panel" id="tab-abono">
+          <div class="gid28-form-layout">
+            <form class="gid28-panel-box" id="payForm">
+              <div class="gid28-eyebrow">Libro de Abonos</div>
+              <h2 style="font-size: 22px; font-weight: 800; color: var(--gid-dark); margin-bottom: 8px;">Reportar Nuevo Pago o Cuota</h2>
+              <p style="color: var(--gid-muted); font-size: 14px; margin-bottom: 14px;">Haz clic en un miembro precargado para probar rápido o ingresa la cédula que acabas de registrar:</p>
 
-          <!-- Formulario de Reporte de Abono -->
-          <div class="gid28-card">
-            <div class="gid28-card-head">
-              <span class="gid28-eyebrow-pill is-teal">Libro de Abonos</span>
-              <h2>Reportar Pago o Abono Parcial</h2>
-            </div>
+              <div class="gid28-quick-chips" id="quickMemberChips"></div>
 
-            <form id="gid28PayForm" novalidate>
               <div class="gid28-form-grid">
-                <div class="gid28-field is-full" id="fPayCedula">
-                  <label class="gid28-label" for="payCedula">Cédula o ID del Miembro <span class="gid28-req">*</span></label>
-                  <input type="text" id="payCedula" class="gid28-input" placeholder="Ej. V-14520310" required>
-                  <span class="gid28-err-msg">Ingresa una cédula registrada para asociar este abono.</span>
-
-                  <div class="gid28-demo-chips" id="payDemoChips"></div>
-
-                  <div class="gid28-member-banner" id="payMemberBanner" role="status" aria-live="polite">
-                    <div>
-                      <strong id="payBannerName" style="font-size:14.5px;color:#003946;">—</strong>
-                      <div id="payBannerMeta" style="font-size:12.5px;color:#52636E;">—</div>
-                    </div>
-                    <span class="gid28-badge gid28-badge-orange" id="payBannerSaldo">Saldo: $0.00</span>
-                  </div>
-                </div>
-
                 <div class="gid28-field">
-                  <label class="gid28-label" for="payMetodo">Método de Pago <span class="gid28-req">*</span></label>
-                  <select id="payMetodo" class="gid28-select">
-                    <option value="Pago Móvil">Pago Móvil</option>
-                    <option value="Transferencia Bancaria">Transferencia Bancaria</option>
+                  <label for="payCedula">Cédula del Miembro *</label>
+                  <input type="text" id="payCedula" required placeholder="Ej. V-12345678">
+                </div>
+                <div class="gid28-field">
+                  <label for="payMonto">Monto del Abono (USD equiv.) *</label>
+                  <input type="number" id="payMonto" min="1" step="0.01" required placeholder="25.00">
+                </div>
+                <div class="gid28-field">
+                  <label for="payMetodo">Método de Pago *</label>
+                  <select id="payMetodo">
+                    <option value="Pago Móvil (Bs a tasa BCV)">Pago Móvil (Bs a tasa BCV)</option>
                     <option value="Zelle">Zelle</option>
+                    <option value="Transferencia Bancaria">Transferencia Bancaria</option>
                     <option value="Efectivo en Campamento">Efectivo en Campamento</option>
                   </select>
                 </div>
-
-                <div class="gid28-field" id="fPayMonto">
-                  <label class="gid28-label" for="payMonto">Monto del Abono (USD $) <span class="gid28-req">*</span></label>
-                  <input type="number" id="payMonto" class="gid28-input" min="1" step="0.01" placeholder="Ej. 25.00" required>
-                  <span class="gid28-err-msg">Ingresa un monto válido mayor a $0.</span>
-                </div>
-
-                <div class="gid28-field" id="fPayRef">
-                  <label class="gid28-label" for="payRef">Número de Referencia <span class="gid28-req">*</span></label>
-                  <input type="text" id="payRef" class="gid28-input" placeholder="Ej. 00849211" required>
-                  <span class="gid28-err-msg">Ingresa el número de referencia bancaria.</span>
-                </div>
-
                 <div class="gid28-field">
-                  <label class="gid28-label" for="payFecha">Fecha del Pago <span class="gid28-req">*</span></label>
-                  <input type="date" id="payFecha" class="gid28-input" required>
+                  <label for="payRef">Número de Referencia *</label>
+                  <input type="text" id="payRef" required placeholder="Ej. 884512">
                 </div>
-
-                <div class="gid28-field is-full">
-                  <label class="gid28-label">Comprobante de Pago (Imagen o PDF)</label>
-                  <div class="gid28-dropzone" id="gid28Dropzone" tabindex="0" role="button" aria-label="Adjuntar comprobante de pago">
-                    <input type="file" id="payFileInput" accept="image/*,.pdf" style="display:none;">
-                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#146a7d" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" style="margin:0 auto 8px;" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
-                    <p style="font-size:14px;"><strong>Haz clic para adjuntar</strong> o arrastra tu captura aquí (JPG, PNG o PDF)</p>
-                    <div class="gid28-file-picked" id="payFileName"></div>
-                  </div>
-                  <div style="margin-top:8px;text-align:right;">
-                    <button type="button" class="gid28-chip-btn" id="btnMockFile">+ Adjuntar comprobante de prueba</button>
-                  </div>
-                </div>
-
-                <div class="gid28-field is-full">
-                  <label class="gid28-label" for="payNotas">Notas Opcionales</label>
-                  <textarea id="payNotas" class="gid28-textarea" placeholder="Ej. Corresponde a la cuota mensual #2 o abono familiar..."></textarea>
+                <div class="gid28-field full">
+                  <label for="payFile">Adjuntar Comprobante (Captura / PDF)</label>
+                  <input type="file" id="payFile" accept="image/*,.pdf">
                 </div>
               </div>
 
-              <div style="margin-top:20px;">
-                <button type="submit" class="gid28-btn gid28-btn-cta" style="width:100%;">
-                  <span>Enviar Reporte de Abono</span>
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#003946" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </button>
+              <div style="margin-top: 22px;">
+                <button type="submit" class="gid28-btn-cta">Enviar Abono a Validación</button>
               </div>
             </form>
 
-            <!-- Confirmación Post-Abono -->
-            <div class="gid28-confirm-box" id="gid28PayConfirm" style="margin-top:20px;border-color:#f89920;" role="status" aria-live="polite">
-              <div class="gid28-confirm-icon" style="background:rgba(248,153,32,0.16);color:#003946;">✓</div>
-              <h3 style="font-size:19px;color:#003946;">Reporte de Abono Recibido</h3>
-              <p id="gid28PayConfirmMsg" style="margin:8px 0 18px;font-size:14px;color:var(--gid28-muted);">Tu abono fue registrado como Pendiente. Tesorería lo validará para descontarlo de tu saldo.</p>
-              <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:10px;">
-                <button type="button" class="gid28-btn gid28-btn-primary" id="btnGoValidate">Validar en Tesorería (Demo CRM)</button>
-                <button type="button" class="gid28-btn gid28-btn-outline" id="btnAnotherPay">Reportar otro abono</button>
+            <aside class="gid28-panel-box" style="background: var(--gid-bg-alt);">
+              <div class="gid28-eyebrow">Verificación Rápida</div>
+              <h3 style="color: var(--gid-dark); margin-bottom: 12px;">Estado Actual del Miembro</h3>
+              <div id="payLookupBox" style="font-size: 14px; color: var(--gid-muted);">
+                Ingresa o selecciona una cédula para consultar su saldo pendiente antes de reportar el abono.
               </div>
-            </div>
-          </div>
-
-          <!-- Guía de Cuentas Bancarias -->
-          <aside class="gid28-bank-card">
-            <h3>Cuentas Autorizadas</h3>
-            <p>Datos referenciales para tus aportes y cuotas. Cada abono se suma a tu historial sin sobrescribir pagos previos.</p>
-
-            <div class="gid28-bank-item">
-              <h4>Pago Móvil (Bs. a tasa BCV)</h4>
-              <div>
-                <strong>Banco:</strong> Mercantil (0105) / Bancamiga<br>
-                <strong>RIF:</strong> J-00000000-0<br>
-                <strong>Teléfono:</strong> 0414-000-0000
-              </div>
-            </div>
-
-            <div class="gid28-bank-item">
-              <h4>Transferencia Bancaria</h4>
-              <div>
-                <strong>Titular:</strong> The Gideons International VE<br>
-                <strong>Cuenta:</strong> 0105-0000-00-0000000000
-              </div>
-            </div>
-
-            <div class="gid28-bank-item">
-              <h4>Zelle (USD)</h4>
-              <div>
-                <strong>Correo:</strong> tesoreria@gideonsve.org<br>
-                <strong>Memo:</strong> Indicar Cédula y Campamento
-              </div>
-            </div>
-
-            <div style="margin-top:16px;padding-top:14px;border-top:1px solid rgba(255,255,255,0.14);font-size:13px;color:rgba(255,255,255,0.82);">
-              <strong>Control Transparente:</strong> Solo los abonos aprobados por Tesorería modifican el saldo pendiente oficial.
-            </div>
-          </aside>
-
-        </div>
-      </section>
-
-      <!-- ====================================================================
-           TAB 3 — ESTADO DE CUENTA Y CRM
-           ==================================================================== -->
-      <section class="gid28-panel" id="tab-crm" role="tabpanel">
-
-        <!-- Sub-toggle: Vista Miembro vs Vista Tesorería / Comité -->
-        <div class="gid28-switcher-wrap">
-          <div class="gid28-segmented" role="tablist" aria-label="Alternar entre Vista Miembro y Vista Tesorería">
-            <button type="button" class="gid28-seg-btn is-active" data-subview="view-member" role="tab" aria-selected="true">Vista Miembro</button>
-            <button type="button" class="gid28-seg-btn" data-subview="view-treasury" role="tab" aria-selected="false">Vista Tesorería / Comité (Mini-CRM)</button>
+            </aside>
           </div>
         </div>
 
-        <!-- SUBVISTA 1: VISTA MIEMBRO -->
-        <div class="gid28-subview is-active" id="view-member">
-          <div class="gid28-card gid28-card-alt" style="margin-bottom:24px;">
-            <div class="gid28-card-head" style="margin-bottom:14px;">
-              <span class="gid28-eyebrow-pill is-teal">Autoservicio</span>
-              <h2>Consulta tu Estado de Cuenta</h2>
+        <!-- TAB 3: ESTADO DE CUENTA Y MINI-CRM -->
+        <div class="gid28-tab-panel" id="tab-crm">
+          <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 10px;">
+            <div class="gid28-mode-switch">
+              <button class="gid28-mode-btn active" id="modeMemberBtn" type="button">Vista Miembro (Mi Saldo)</button>
+              <button class="gid28-mode-btn" id="modeAdminBtn" type="button">Vista Tesorería / Comité (Mini-CRM)</button>
             </div>
-            <div class="gid28-search-row">
-              <input type="text" id="memberLookupInput" class="gid28-input" style="background-color:#FFFFFF;" placeholder="Busca por Cédula (V-14520310) o Código (GID-2028-...)" value="V-14520310">
-              <button type="button" class="gid28-btn gid28-btn-primary" id="btnMemberLookup">Consultar Saldo</button>
-            </div>
-            <div class="gid28-demo-chips" id="lookupDemoChips" style="margin-top:12px;"></div>
+            <button type="button" class="gid28-btn-outline" id="resetDemoBtn">Restablecer Datos Demo</button>
           </div>
 
-          <div class="gid28-card" id="memberAccountCard"></div>
-        </div>
-
-        <!-- SUBVISTA 2: VISTA TESORERÍA / COMITÉ (MINI-CRM) -->
-        <div class="gid28-subview" id="view-treasury">
-          <!-- 4 KPIs en Saira Bold -->
-          <div class="gid28-kpi-grid">
-            <div class="gid28-kpi-card">
-              <span>Total Inscritos</span>
-              <strong id="kpiMembers">0</strong>
-              <small>Fichas activas en CRM</small>
-            </div>
-            <div class="gid28-kpi-card">
-              <span>Recaudado (Aprobado)</span>
-              <strong id="kpiApproved" style="color:#146a7d;">$0.00</strong>
-              <small>Validado por Tesorería</small>
-            </div>
-            <div class="gid28-kpi-card is-cta">
-              <span>Abonos Pendientes</span>
-              <strong id="kpiPending" style="color:#a70004;">0 ($0.00)</strong>
-              <small>En bandeja de revisión</small>
-            </div>
-            <div class="gid28-kpi-card is-burgundy">
-              <span>Miembros Solventes</span>
-              <strong id="kpiSolventPct">0%</strong>
-              <small id="kpiSolventDetail">0 de 0 miembros</small>
-            </div>
-          </div>
-
-          <!-- Bandeja de Validación de Abonos Pendientes -->
-          <div class="gid28-card gid28-pending-card" style="margin-bottom:24px;">
-            <div class="gid28-card-head">
-              <span class="gid28-eyebrow-pill" style="background:#a70004;color:#FFFFFF;">Por Validar</span>
-              <h2>Bandeja de Validación de Abonos Pendientes</h2>
-            </div>
-            <div class="gid28-table-wrap">
-              <table class="gid28-table" aria-label="Bandeja de abonos pendientes">
-                <thead>
-                  <tr>
-                    <th>Fecha</th>
-                    <th>Miembro / Cédula</th>
-                    <th>Método y Referencia</th>
-                    <th>Comprobante</th>
-                    <th>Monto</th>
-                    <th>Acción Tesorería</th>
-                  </tr>
-                </thead>
-                <tbody id="crmPendingBody"></tbody>
-              </table>
-            </div>
-          </div>
-
-          <!-- Directorio CRM de Miembros -->
-          <div class="gid28-card">
-            <div class="gid28-crm-filters">
-              <div>
-                <h2 style="font-size:18.5px;">Directorio CRM de Miembros</h2>
-                <p style="font-size:13.5px;color:var(--gid28-muted);">Seguimiento de cuotas por campamento y envío de recordatorios automáticos.</p>
+          <!-- VISTA MIEMBRO -->
+          <div id="viewMember">
+            <div class="gid28-panel-box" style="margin-bottom: 24px;">
+              <div class="gid28-eyebrow">Consulta Individual</div>
+              <h3 style="color: var(--gid-dark); margin-bottom: 12px;">Consulta tu Estado de Cuenta</h3>
+              <div class="gid28-quick-chips" id="memberLookupChips"></div>
+              <div style="display: flex; flex-wrap: wrap; gap: 10px; max-width: 520px;">
+                <input type="text" id="lookupCedula" placeholder="Ingresa tu Cédula (ej. V-12345678)" style="flex: 1; padding: 10px 14px; border: 1.5px solid var(--gid-border); border-radius: 9px;">
+                <button type="button" class="gid28-btn-dark" id="btnLookup">Consultar</button>
               </div>
-              <div class="gid28-crm-selects">
-                <select id="crmFilterCamp" class="gid28-select" aria-label="Filtrar por campamento">
-                  <option value="all">Todos los Campamentos</option>
-                  <option value="Maturín">Maturín</option>
-                  <option value="Caracas Este">Caracas Este</option>
-                  <option value="Caracas Oeste">Caracas Oeste</option>
-                  <option value="Valencia">Valencia</option>
-                  <option value="Maracaibo">Maracaibo</option>
-                  <option value="Barquisimeto">Barquisimeto</option>
-                  <option value="Puerto La Cruz">Puerto La Cruz</option>
-                  <option value="Mérida">Mérida</option>
-                </select>
-                <select id="crmFilterStatus" class="gid28-select" aria-label="Filtrar por estado">
-                  <option value="all">Todos los Estados</option>
-                  <option value="Solvente">Solvente</option>
-                  <option value="En Cuotas">En Cuotas</option>
-                  <option value="Inscrito">Inscrito</option>
-                </select>
+            </div>
+            <div id="memberStatementResult"></div>
+          </div>
+
+          <!-- VISTA TESORERIA / MINI-CRM -->
+          <div id="viewAdmin" style="display: none;">
+            <div class="gid28-kpi-grid" id="crmKpis"></div>
+
+            <div style="margin-bottom: 30px;">
+              <div class="gid28-eyebrow">Bandeja de Conciliación</div>
+              <h3 style="color: var(--gid-dark); margin-bottom: 12px;">Abonos Pendientes por Validar</h3>
+              <div class="gid28-table-wrap">
+                <table class="gid28-table">
+                  <thead>
+                    <tr>
+                      <th>Fecha</th>
+                      <th>Miembro / Cédula</th>
+                      <th>Método y Referencia</th>
+                      <th>Monto</th>
+                      <th>Acción Tesorería</th>
+                    </tr>
+                  </thead>
+                  <tbody id="pendingPaymentsBody"></tbody>
+                </table>
               </div>
             </div>
 
-            <div class="gid28-table-wrap">
-              <table class="gid28-table" aria-label="Directorio CRM de Miembros">
-                <thead>
-                  <tr>
-                    <th>Miembro</th>
-                    <th>Campamento / Plan</th>
-                    <th>Total / Abonado</th>
-                    <th>Saldo Pendiente</th>
-                    <th>Estado</th>
-                    <th>Seguimiento</th>
-                  </tr>
-                </thead>
-                <tbody id="crmMembersBody"></tbody>
-              </table>
+            <div>
+              <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px;">
+                <div>
+                  <div class="gid28-eyebrow">Directorio CRM</div>
+                  <h3 style="color: var(--gid-dark);">Seguimiento por Miembro y Campamento</h3>
+                </div>
+                <div style="display: flex; flex-wrap: wrap; gap: 10px;">
+                  <select id="filterCamp" style="padding: 8px 12px; border: 1px solid var(--gid-border); border-radius: 8px;">
+                    <option value="all">Todos los Campamentos</option>
+                    <option value="Caracas Este">Caracas Este</option>
+                    <option value="Maturín">Maturín</option>
+                    <option value="Valencia">Valencia</option>
+                    <option value="Maracaibo">Maracaibo</option>
+                    <option value="Barquisimeto">Barquisimeto</option>
+                    <option value="Puerto La Cruz">Puerto La Cruz</option>
+                    <option value="Mérida">Mérida</option>
+                  </select>
+                  <select id="filterStatus" style="padding: 8px 12px; border: 1px solid var(--gid-border); border-radius: 8px;">
+                    <option value="all">Todos los Estados</option>
+                    <option value="Solvente">Solvente</option>
+                    <option value="En Cuotas">En Cuotas</option>
+                    <option value="Inscrito">Inscrito (Sin abonos)</option>
+                  </select>
+                </div>
+              </div>
+              <div class="gid28-table-wrap">
+                <table class="gid28-table">
+                  <thead>
+                    <tr>
+                      <th>Código / Miembro</th>
+                      <th>Campamento</th>
+                      <th>Plan</th>
+                      <th>Total</th>
+                      <th>Abonado</th>
+                      <th>Pendiente</th>
+                      <th>Estado</th>
+                      <th>Seguimiento</th>
+                    </tr>
+                  </thead>
+                  <tbody id="crmMembersBody"></tbody>
+                </table>
+              </div>
             </div>
           </div>
-        </div>
 
-      </section>
-    </main>
-
-    <!-- ======================================================================
-         FOOTER INSTITUCIONAL (#003946) CON LOGO EN CONTENEDOR BLANCO REDONDEADO
-         ====================================================================== -->
-    <footer class="gid28-footer">
-      <div class="gid28-container">
-        <div class="gid28-footer-top">
-          <a href="/" class="gid28-footer-logo-pill" aria-label="The Gideons International Venezuela">
-            <!-- Reemplazar por <img src="Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-            <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-              <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-              <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-              <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-              <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-              <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-              <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-              <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-            </svg>
-          </a>
-
-          <ul class="gid28-footer-links">
-            <li><a href="/">Inicio</a></li>
-            <li><a href="#portal" data-jump-tab="tab-registro">Registro y Pagos</a></li>
-            <li><a href="/ubicacion/">Ubicación</a></li>
-            <li><a href="/aspectos-destacados/">Aspectos Destacados</a></li>
-            <li><a href="/jovenes/">Jóvenes</a></li>
-            <li><a href="/recursos/">Recursos</a></li>
-          </ul>
-        </div>
-
-        <div class="gid28-footer-bottom">
-          <span>© The Gideons International Venezuela. Todos los derechos reservados.</span>
-          <span>Portal Institucional de Registro, Abonos y Seguimiento</span>
         </div>
       </div>
-    </footer>
-
-    <!-- Toast de Notificación (Simulación n8n / WhatsApp / Recibos) -->
-    <div class="gid28-toast" id="gid28Toast" role="status" aria-live="polite">
-      <span style="color:#f89920;margin-top:2px;flex-shrink:0;" aria-hidden="true">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
-      </span>
-      <div>
-        <div class="gid28-toast-title" id="gid28ToastTitle">Notificación</div>
-        <p id="gid28ToastMsg">Acción completada.</p>
-      </div>
+    </section>
+  </main>
+  <footer class="gid28-footer">
+    <div class="gid28-footer-inner">
+      <a href="index.html" class="gid28-footer-logo-wrap" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <ul class="gid28-footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+        <li><a href="jovenes.html">Jóvenes</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="registro.html">Registro y Pagos</a></li>
+      </ul>
     </div>
+    <div class="gid28-footer-bottom">
+      <span>© 2028 The Gideons International — Venezuela. Todos los derechos reservados.</span>
+      <span>Caracas, Venezuela · Conferencia Nacional</span>
+    </div>
+  </footer>
 
-  </div>
+  <div class="gid28-toast" id="gidToast" role="status" aria-live="polite"></div>
 
-  <!-- ========================================================================
-       JAVASCRIPT VANILLA EN IIFE (SIN MÓDULOS ES, AISLAMIENTO SEGURO)
-       ======================================================================== -->
   <script>
-    (function () {
-      'use strict';
-
-      /**
-       * Ejecuta cada módulo aislado para evitar errores en cascada dentro de WordPress.
-       */
-      function safe(fn, name) {
-        try {
-          fn();
-        } catch (err) {
-          if (window.console && console.warn) {
-            console.warn('[GID28 Registro] Error en ' + name + ':', err);
-          }
-        }
+    (function() {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
       }
-
-      /* ----------------------------------------------------------------------
-         CATÁLOGO DE PAQUETES Y ESTADO DEMO CON 4 MIEMBROS PRECARGADOS
-         ---------------------------------------------------------------------- */
-      var catalogPackages = [
-        { id: 'matricula', name: 'Matrícula General Conferencia', price: 45, checked: true },
-        { id: 'alm-vie', name: 'Almuerzo Inicial Viernes', price: 15, checked: false },
-        { id: 'banq-past', name: 'Banquete de Pastores Viernes', price: 20, checked: false },
-        { id: 'alm-sab', name: 'Almuerzo Sábado', price: 15, checked: false },
-        { id: 'cena-conf', name: 'Cena de Confraternidad Sábado', price: 25, checked: false },
-        { id: 'juvenil', name: 'Actividad Juvenil / Salidas', price: 20, checked: false }
-      ];
-
-      var appState = {
-        lastRegisteredId: 'V-14520310',
-        selectedLookup: 'V-14520310',
-        nextPaymentSeq: 206,
-        members: [
-          {
-            id: 'V-14520310',
-            code: 'GID-2028-1042',
-            name: 'Carlos Mendoza',
-            email: 'carlos.mendoza@ejemplo.com',
-            phone: '0414-821-4402',
-            camp: 'Maturín',
-            type: 'Gedeón',
-            plan: 'Cuotas Mensuales',
-            total: 100,
-            reminders: true,
-            payments: [
-              { id: 'PAY-201', date: '2026-10-12', method: 'Pago Móvil', ref: '00841293', amount: 45, proof: 'comprobante_pm_oct.jpg', notes: 'Cuota inicial', status: 'Aprobado' },
-              { id: 'PAY-202', date: '2026-11-24', method: 'Zelle', ref: 'ZLL-993812', amount: 30, proof: 'captura_zelle_nov.png', notes: 'Abono mensual #2', status: 'Pendiente' }
-            ]
-          },
-          {
-            id: 'V-18904215',
-            code: 'GID-2028-1019',
-            name: 'Luis Rodríguez',
-            email: 'luis.rodriguez@ejemplo.com',
-            phone: '0412-509-1180',
-            camp: 'Caracas Este',
-            type: 'Gedeón',
-            plan: 'Pago de Contado',
-            total: 85,
-            reminders: true,
-            payments: [
-              { id: 'PAY-203', date: '2026-10-08', method: 'Transferencia Bancaria', ref: 'TRF-551029', amount: 85, proof: 'transf_completa.pdf', notes: 'Pago total', status: 'Aprobado' }
-            ]
-          },
-          {
-            id: 'V-11203944',
-            code: 'GID-2028-1088',
-            name: 'Pedro González',
-            email: 'pedro.gonzalez@ejemplo.com',
-            phone: '0424-310-7741',
-            camp: 'Valencia',
-            type: 'Gedeón',
-            plan: 'Cuotas Quincenales',
-            total: 120,
-            reminders: true,
-            payments: [
-              { id: 'PAY-204', date: '2026-11-01', method: 'Pago Móvil', ref: 'PM-772190', amount: 40, proof: 'pm_valencia_01.jpg', notes: 'Primer abono', status: 'Aprobado' },
-              { id: 'PAY-205', date: '2026-11-25', method: 'Transferencia Bancaria', ref: 'TRF-884120', amount: 35, proof: 'transf_valencia_02.pdf', notes: 'Segundo abono', status: 'Pendiente' }
-            ]
-          },
-          {
-            id: 'V-20451890',
-            code: 'GID-2028-1105',
-            name: 'José Gregorio Silva',
-            email: 'jg.silva@ejemplo.com',
-            phone: '0416-774-2091',
-            camp: 'Barquisimeto',
-            type: 'Gedeón',
-            plan: 'Abonos Libres',
-            total: 60,
-            reminders: true,
-            payments: []
-          }
-        ]
+      window.showToast = function(msg) {
+        const t = document.getElementById('gidToast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(window._gidToastTimer);
+        window._gidToastTimer = setTimeout(() => t.classList.remove('show'), 3600);
       };
-
-      function fmtMoney(n) {
-        return '$' + (Number(n) || 0).toFixed(2);
-      }
-
-      function normalizeStr(s) {
-        return (s || '').trim().toUpperCase();
-      }
-
-      function findMemberByQuery(query) {
-        var norm = normalizeStr(query);
-        if (!norm) return null;
-        for (var i = 0; i < appState.members.length; i++) {
-          var m = appState.members[i];
-          if (normalizeStr(m.id) === norm || normalizeStr(m.code) === norm) {
-            return m;
-          }
-        }
-        return null;
-      }
-
-      function getMemberFinance(m) {
-        var approved = 0;
-        var pending = 0;
-        for (var i = 0; i < m.payments.length; i++) {
-          var p = m.payments[i];
-          if (p.status === 'Aprobado') approved += Number(p.amount) || 0;
-          if (p.status === 'Pendiente') pending += Number(p.amount) || 0;
-        }
-        var balance = Math.max(0, m.total - approved);
-        var pct = m.total > 0 ? Math.min(100, Math.round((approved / m.total) * 100)) : 0;
-        var status = 'Inscrito';
-        if (balance === 0 && m.total > 0) status = 'Solvente';
-        else if (approved > 0 || pending > 0) status = 'En Cuotas';
-
-        return { approved: approved, pending: pending, balance: balance, pct: pct, status: status };
-      }
-
-      function getStatusBadge(status) {
-        if (status === 'Solvente' || status === 'Aprobado') {
-          return '<span class="gid28-badge gid28-badge-teal">● ' + status + '</span>';
-        }
-        if (status === 'En Cuotas' || status === 'Pendiente') {
-          return '<span class="gid28-badge gid28-badge-orange">● ' + status + '</span>';
-        }
-        if (status === 'Rechazado') {
-          return '<span class="gid28-badge gid28-badge-red">● ' + status + '</span>';
-        }
-        return '<span class="gid28-badge gid28-badge-burgundy">● ' + status + '</span>';
-      }
-
-      function updatePendingBadge() {
-        var count = 0;
-        for (var i = 0; i < appState.members.length; i++) {
-          var pays = appState.members[i].payments;
-          for (var j = 0; j < pays.length; j++) {
-            if (pays[j].status === 'Pendiente') count++;
-          }
-        }
-        var badge = document.getElementById('gid28PendingTabBadge');
-        if (badge) {
-          badge.textContent = String(count);
-          badge.classList.toggle('is-zero', count === 0);
-        }
-      }
-
-      var toastTimer = null;
-      function showToast(title, msg) {
-        var toast = document.getElementById('gid28Toast');
-        var tTitle = document.getElementById('gid28ToastTitle');
-        var tMsg = document.getElementById('gid28ToastMsg');
-        if (!toast || !tTitle || !tMsg) return;
-        tTitle.textContent = title;
-        tMsg.textContent = msg;
-        toast.classList.add('is-open');
-        if (toastTimer) clearTimeout(toastTimer);
-        toastTimer = setTimeout(function () {
-          toast.classList.remove('is-open');
-        }, 4600);
-      }
-
-      /* ----------------------------------------------------------------------
-         1. HEADER STICKY & NAVEGACIÓN DE PESTAÑAS
-         ---------------------------------------------------------------------- */
-      function switchTab(tabId) {
-        var tabBtns = document.querySelectorAll('.gid28-tab-btn');
-        var panels = document.querySelectorAll('.gid28-panel');
-        for (var i = 0; i < tabBtns.length; i++) {
-          var active = tabBtns[i].getAttribute('data-tab') === tabId;
-          tabBtns[i].classList.toggle('is-active', active);
-          tabBtns[i].setAttribute('aria-selected', String(active));
-        }
-        for (var j = 0; j < panels.length; j++) {
-          panels[j].classList.toggle('is-active', panels[j].id === tabId);
-        }
-
-        if (tabId === 'tab-pagos') {
-          renderDemoChips();
-          updatePayMemberBanner();
-        }
-        if (tabId === 'tab-crm') {
-          renderDemoChips();
-          renderMemberAccount(appState.selectedLookup);
-          renderTreasuryCRM();
-        }
-      }
-
-      function switchCrmSubview(subviewId) {
-        var segBtns = document.querySelectorAll('.gid28-seg-btn');
-        var views = document.querySelectorAll('.gid28-subview');
-        for (var i = 0; i < segBtns.length; i++) {
-          var active = segBtns[i].getAttribute('data-subview') === subviewId;
-          segBtns[i].classList.toggle('is-active', active);
-          segBtns[i].setAttribute('aria-selected', String(active));
-        }
-        for (var j = 0; j < views.length; j++) {
-          views[j].classList.toggle('is-active', views[j].id === subviewId);
-        }
-        if (subviewId === 'view-treasury') {
-          renderTreasuryCRM();
-        } else {
-          renderMemberAccount(appState.selectedLookup);
-        }
-      }
-
-      function initNavigation() {
-        var header = document.getElementById('gid28Header');
-        var burger = document.getElementById('gid28Burger');
-        var drawer = document.getElementById('gid28MobileDrawer');
-
-        if (header) {
-          window.addEventListener('scroll', function () {
-            header.classList.toggle('is-scrolled', window.scrollY > 18);
-          }, { passive: true });
-        }
-
-        if (burger && drawer) {
-          burger.addEventListener('click', function () {
-            var isOpen = drawer.classList.toggle('is-open');
-            burger.classList.toggle('is-open', isOpen);
-            burger.setAttribute('aria-expanded', String(isOpen));
-            drawer.setAttribute('aria-hidden', String(!isOpen));
-          });
-        }
-
-        var tabBtns = document.querySelectorAll('.gid28-tab-btn');
-        for (var i = 0; i < tabBtns.length; i++) {
-          tabBtns[i].addEventListener('click', function () {
-            switchTab(this.getAttribute('data-tab'));
-          });
-        }
-
-        var jumpBtns = document.querySelectorAll('[data-jump-tab]');
-        for (var j = 0; j < jumpBtns.length; j++) {
-          jumpBtns[j].addEventListener('click', function (e) {
-            e.preventDefault();
-            var target = this.getAttribute('data-jump-tab');
-            switchTab(target);
-            if (drawer && burger) {
-              drawer.classList.remove('is-open');
-              burger.classList.remove('is-open');
-            }
-            var tabsBar = document.querySelector('.gid28-tabs-wrap');
-            if (tabsBar) tabsBar.scrollIntoView({ behavior: 'smooth', block: 'start' });
-          });
-        }
-
-        var segBtns = document.querySelectorAll('.gid28-seg-btn');
-        for (var k = 0; k < segBtns.length; k++) {
-          segBtns[k].addEventListener('click', function () {
-            switchCrmSubview(this.getAttribute('data-subview'));
-          });
-        }
-      }
-
-      /* ----------------------------------------------------------------------
-         2. TAB 1 — REGISTRO E INSCRIPCIÓN
-         ---------------------------------------------------------------------- */
-      function initRegistration() {
-        var pkgGrid = document.getElementById('gid28PkgGrid');
-        if (!pkgGrid) return;
-
-        var html = '';
-        for (var i = 0; i < catalogPackages.length; i++) {
-          var pkg = catalogPackages[i];
-          html +=
-            '<label class="gid28-pkg-card' + (pkg.checked ? ' is-checked' : '') + '" data-pkg-card="' + pkg.id + '">' +
-              '<input type="checkbox" name="regPkg" value="' + pkg.id + '"' + (pkg.checked ? ' checked' : '') + '>' +
-              '<span class="gid28-pkg-info">' +
-                '<span class="gid28-pkg-title">' + pkg.name + '</span>' +
-                '<span class="gid28-pkg-price">' + fmtMoney(pkg.price) + ' USD</span>' +
-              '</span>' +
-            '</label>';
-        }
-        pkgGrid.innerHTML = html;
-
-        function recalcSummary() {
-          var sumList = document.getElementById('gid28SummaryList');
-          var sumTotalEl = document.getElementById('gid28SumTotal');
-          var sumPlanName = document.getElementById('gid28SumPlanName');
-          var sumInstEl = document.getElementById('gid28SumInstallment');
-
-          var total = 0;
-          var rowsHtml = '';
-
-          for (var idx = 0; idx < catalogPackages.length; idx++) {
-            var item = catalogPackages[idx];
-            var cb = pkgGrid.querySelector('input[value="' + item.id + '"]');
-            var card = pkgGrid.querySelector('[data-pkg-card="' + item.id + '"]');
-            var isChecked = cb ? cb.checked : false;
-            if (card) card.classList.toggle('is-checked', isChecked);
-            if (isChecked) {
-              total += item.price;
-              rowsHtml += '<li><span>' + item.name + '</span><strong>' + fmtMoney(item.price) + '</strong></li>';
-            }
-          }
-
-          if (!rowsHtml) {
-            rowsHtml = '<li><span style="color:var(--gid28-red);">Selecciona al menos 1 concepto</span><strong>$0.00</strong></li>';
-          }
-
-          if (sumList) sumList.innerHTML = rowsHtml;
-          if (sumTotalEl) sumTotalEl.textContent = fmtMoney(total);
-
-          var cCont = document.getElementById('calcContado');
-          var cMen = document.getElementById('calcMensual');
-          var cQui = document.getElementById('calcQuincenal');
-          if (cCont) cCont.textContent = '1 pago de ' + fmtMoney(total);
-          if (cMen) cMen.textContent = '6 cuotas de ' + fmtMoney(total / 6) + '/mes';
-          if (cQui) cQui.textContent = '12 cuotas de ' + fmtMoney(total / 12) + '/qna';
-
-          var chosen = document.querySelector('input[name="regPlan"]:checked');
-          var planLabel = chosen ? chosen.value : 'Cuotas Mensuales';
-          var instCount = chosen ? parseInt(chosen.getAttribute('data-installments'), 10) : 6;
-          if (sumPlanName) sumPlanName.textContent = planLabel;
-          if (sumInstEl) {
-            if (instCount === 1) sumInstEl.textContent = fmtMoney(total) + ' único';
-            else if (instCount > 1) sumInstEl.textContent = instCount + '× ' + fmtMoney(total / instCount);
-            else sumInstEl.textContent = 'A tu ritmo';
-          }
-
-          return { total: total, plan: planLabel };
-        }
-
-        pkgGrid.addEventListener('change', recalcSummary);
-        var planRadios = document.querySelectorAll('input[name="regPlan"]');
-        for (var r = 0; r < planRadios.length; r++) {
-          planRadios[r].addEventListener('change', recalcSummary);
-        }
-        recalcSummary();
-
-        var form = document.getElementById('gid28RegForm');
-        var sumCard = document.getElementById('gid28SummaryCard');
-        var confirmBox = document.getElementById('gid28RegConfirm');
-
-        if (form) {
-          form.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var nom = document.getElementById('regNombre');
-            var ced = document.getElementById('regCedula');
-            var cor = document.getElementById('regCorreo');
-            var tel = document.getElementById('regTelefono');
-            var camp = document.getElementById('regCampamento');
-            var tipo = document.getElementById('regTipo');
-            var chkRem = document.getElementById('chkRecordatorios');
-            var errCed = document.getElementById('errRegCedula');
-
-            var valid = true;
-            function checkField(wrapId, cond) {
-              var w = document.getElementById(wrapId);
-              if (!w) return;
-              w.classList.toggle('has-error', !cond);
-              if (!cond) valid = false;
-            }
-
-            checkField('fRegNombre', nom.value.trim().length >= 3);
-            checkField('fRegCorreo', /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(cor.value.trim()));
-            checkField('fRegTelefono', tel.value.trim().length >= 7);
-            checkField('fRegCampamento', camp.value.trim() !== '');
-
-            var normCed = normalizeStr(ced.value);
-            var duplicate = findMemberByQuery(normCed);
-            if (normCed.length < 4) {
-              if (errCed) errCed.textContent = 'Ingresa una cédula o ID válido.';
-              checkField('fRegCedula', false);
-            } else if (duplicate) {
-              if (errCed) errCed.textContent = 'Esta cédula ya está registrada (' + duplicate.code + ').';
-              checkField('fRegCedula', false);
-              showToast('Cédula ya registrada', duplicate.name + ' ya posee ficha activa (' + duplicate.code + '). Puedes reportar un abono directamente.');
-              return;
-            } else {
-              checkField('fRegCedula', true);
-            }
-
-            var calc = recalcSummary();
-            if (!valid) {
-              showToast('Campos requeridos', 'Completa los datos marcados en rojo para continuar.');
-              return;
-            }
-            if (calc.total <= 0) {
-              showToast('Selecciona un concepto', 'Debes seleccionar al menos la Matrícula General o una actividad.');
-              return;
-            }
-
-            var code = 'GID-2028-' + String(Math.floor(1200 + Math.random() * 8700));
-            appState.members.unshift({
-              id: normCed,
-              code: code,
-              name: nom.value.trim(),
-              email: cor.value.trim(),
-              phone: tel.value.trim(),
-              camp: camp.value,
-              type: tipo.value,
-              plan: calc.plan,
-              total: calc.total,
-              reminders: chkRem ? chkRem.checked : true,
-              payments: []
-            });
-
-            appState.lastRegisteredId = normCed;
-            appState.selectedLookup = normCed;
-
-            document.getElementById('gid28ConfirmCode').textContent = code;
-            document.getElementById('gid28ConfirmText').textContent =
-              nom.value.trim() + ' (' + camp.value + ') registrado con un total de ' + fmtMoney(calc.total) + ' bajo ' + calc.plan + '.';
-
-            if (sumCard) sumCard.style.display = 'none';
-            if (confirmBox) confirmBox.classList.add('is-visible');
-
-            renderDemoChips();
-            updatePendingBadge();
-            showToast('Ficha creada en el CRM', 'Código ' + code + ' generado y correo de bienvenida simulado.');
-          });
-        }
-
-        var btnFirstPay = document.getElementById('btnGoFirstPay');
-        var btnMyCrm = document.getElementById('btnGoMyCrm');
-        var btnNewReg = document.getElementById('btnNewReg');
-
-        if (btnFirstPay) {
-          btnFirstPay.addEventListener('click', function () {
-            var payCed = document.getElementById('payCedula');
-            if (payCed) payCed.value = appState.lastRegisteredId;
-            switchTab('tab-pagos');
-          });
-        }
-        if (btnMyCrm) {
-          btnMyCrm.addEventListener('click', function () {
-            appState.selectedLookup = appState.lastRegisteredId;
-            var lookIn = document.getElementById('memberLookupInput');
-            if (lookIn) lookIn.value = appState.lastRegisteredId;
-            switchTab('tab-crm');
-            switchCrmSubview('view-member');
-          });
-        }
-        if (btnNewReg) {
-          btnNewReg.addEventListener('click', function () {
-            if (form) form.reset();
-            var matCb = pkgGrid.querySelector('input[value="matricula"]');
-            if (matCb) matCb.checked = true;
-            recalcSummary();
-            if (sumCard) sumCard.style.display = 'block';
-            if (confirmBox) confirmBox.classList.remove('is-visible');
-          });
-        }
-      }
-
-      /* ----------------------------------------------------------------------
-         3. TAB 2 — REPORTAR PAGO / ABONO
-         ---------------------------------------------------------------------- */
-      function renderDemoChips() {
-        var containers = [
-          { el: document.getElementById('payDemoChips'), mode: 'pay', label: 'Probar con miembro:' },
-          { el: document.getElementById('lookupDemoChips'), mode: 'lookup', label: 'Consulta rápida:' }
-        ];
-
-        for (var c = 0; c < containers.length; c++) {
-          var box = containers[c].el;
-          if (!box) continue;
-          var html = '<span style="font-size:12px;color:var(--gid28-muted);font-weight:700;">' + containers[c].label + '</span>';
-          var max = Math.min(appState.members.length, 5);
-          for (var i = 0; i < max; i++) {
-            var m = appState.members[i];
-            html += '<button type="button" class="gid28-chip-btn" data-chip-mode="' + containers[c].mode + '" data-chip-id="' + m.id + '">' + m.id + ' · ' + m.name.split(' ')[0] + '</button>';
-          }
-          box.innerHTML = html;
-        }
-      }
-
-      function updatePayMemberBanner() {
-        var input = document.getElementById('payCedula');
-        var banner = document.getElementById('payMemberBanner');
-        var bName = document.getElementById('payBannerName');
-        var bMeta = document.getElementById('payBannerMeta');
-        var bSaldo = document.getElementById('payBannerSaldo');
-        if (!input || !banner) return;
-
-        var val = input.value.trim();
-        if (!val) {
-          banner.classList.remove('is-visible');
-          return;
-        }
-
-        var member = findMemberByQuery(val);
-        banner.classList.add('is-visible');
-        if (member) {
-          var fin = getMemberFinance(member);
-          banner.classList.remove('is-warning');
-          bName.textContent = member.name + ' (' + member.code + ')';
-          bMeta.textContent = 'Campamento ' + member.camp + ' · Plan: ' + member.plan;
-          bSaldo.textContent = 'Saldo Pendiente: ' + fmtMoney(fin.balance);
-          bSaldo.className = 'gid28-badge ' + (fin.balance === 0 ? 'gid28-badge-teal' : 'gid28-badge-orange');
-        } else {
-          banner.classList.add('is-warning');
-          bName.textContent = 'Cédula no encontrada en el CRM';
-          bMeta.textContent = 'Registra primero al miembro en la Pestaña 1 o selecciona un ejemplo rápido.';
-          bSaldo.textContent = 'No registrado';
-          bSaldo.className = 'gid28-badge gid28-badge-red';
-        }
-      }
-
-      function initPayments() {
-        var payCed = document.getElementById('payCedula');
-        var payFecha = document.getElementById('payFecha');
-        var dropzone = document.getElementById('gid28Dropzone');
-        var fileInput = document.getElementById('payFileInput');
-        var fileNameEl = document.getElementById('payFileName');
-        var btnMockFile = document.getElementById('btnMockFile');
-        var payForm = document.getElementById('gid28PayForm');
-        var payConfirm = document.getElementById('gid28PayConfirm');
-
-        var attachedFile = '';
-
-        if (payFecha) {
-          var now = new Date();
-          payFecha.value = now.getFullYear() + '-' + String(now.getMonth() + 1).padStart(2, '0') + '-' + String(now.getDate()).padStart(2, '0');
-        }
-
-        if (payCed) {
-          payCed.addEventListener('input', updatePayMemberBanner);
-        }
-
-        document.addEventListener('click', function (e) {
-          var chip = e.target.closest('[data-chip-id]');
-          if (!chip) return;
-          var id = chip.getAttribute('data-chip-id');
-          var mode = chip.getAttribute('data-chip-mode');
-          if (mode === 'pay' && payCed) {
-            payCed.value = id;
-            updatePayMemberBanner();
-          } else if (mode === 'lookup') {
-            var lookIn = document.getElementById('memberLookupInput');
-            if (lookIn) lookIn.value = id;
-            appState.selectedLookup = id;
-            renderMemberAccount(id);
-          }
-        });
-
-        function setFileUI(name) {
-          attachedFile = name;
-          if (fileNameEl) fileNameEl.textContent = name ? '✓ Comprobante adjunto: ' + name : '';
-          if (dropzone) dropzone.classList.toggle('has-file', !!name);
-        }
-
-        if (dropzone && fileInput) {
-          dropzone.addEventListener('click', function () { fileInput.click(); });
-          dropzone.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter' || e.key === ' ') {
-              e.preventDefault();
-              fileInput.click();
-            }
-          });
-          fileInput.addEventListener('change', function () {
-            if (fileInput.files && fileInput.files[0]) setFileUI(fileInput.files[0].name);
-          });
-          dropzone.addEventListener('dragover', function (e) {
-            e.preventDefault();
-            dropzone.classList.add('is-dragover');
-          });
-          dropzone.addEventListener('dragleave', function () {
-            dropzone.classList.remove('is-dragover');
-          });
-          dropzone.addEventListener('drop', function (e) {
-            e.preventDefault();
-            dropzone.classList.remove('is-dragover');
-            if (e.dataTransfer && e.dataTransfer.files && e.dataTransfer.files[0]) {
-              setFileUI(e.dataTransfer.files[0].name);
-            }
-          });
-        }
-
-        if (btnMockFile) {
-          btnMockFile.addEventListener('click', function () {
-            setFileUI('comprobante_abono_' + appState.nextPaymentSeq + '.jpg');
-          });
-        }
-
-        if (payForm) {
-          payForm.addEventListener('submit', function (e) {
-            e.preventDefault();
-            var member = findMemberByQuery(payCed.value);
-            var montoEl = document.getElementById('payMonto');
-            var refEl = document.getElementById('payRef');
-            var metodoEl = document.getElementById('payMetodo');
-            var notasEl = document.getElementById('payNotas');
-
-            var monto = parseFloat(montoEl.value);
-            var valid = true;
-
-            document.getElementById('fPayCedula').classList.toggle('has-error', !member);
-            if (!member) valid = false;
-
-            document.getElementById('fPayMonto').classList.toggle('has-error', !(monto > 0));
-            if (!(monto > 0)) valid = false;
-
-            document.getElementById('fPayRef').classList.toggle('has-error', refEl.value.trim().length < 3);
-            if (refEl.value.trim().length < 3) valid = false;
-
-            if (!valid) {
-              showToast('Revisa el formulario', 'Verifica la cédula registrada, el monto y el número de referencia.');
-              return;
-            }
-
-            var payId = 'PAY-' + (appState.nextPaymentSeq++);
-            member.payments.unshift({
-              id: payId,
-              date: payFecha.value || '2026-11-27',
-              method: metodoEl.value,
-              ref: refEl.value.trim(),
-              amount: monto,
-              proof: attachedFile || 'comprobante_adjunto.jpg',
-              notes: notasEl ? notasEl.value.trim() : '',
-              status: 'Pendiente'
-            });
-
-            appState.selectedLookup = member.id;
-            updatePendingBadge();
-            updatePayMemberBanner();
-
-            document.getElementById('gid28PayConfirmMsg').textContent =
-              'Se registró el abono de ' + fmtMoney(monto) + ' (Ref. ' + refEl.value.trim() + ') para ' + member.name + ' con estado Pendiente. Tesorería lo validará para actualizar el saldo.';
-            payConfirm.classList.add('is-visible');
-            payForm.style.display = 'none';
-
-            showToast('Abono enviado a Tesorería', 'Nuevo registro agregado al Libro de Abonos en estado Pendiente.');
-          });
-        }
-
-        var btnGoVal = document.getElementById('btnGoValidate');
-        var btnAnother = document.getElementById('btnAnotherPay');
-        if (btnGoVal) {
-          btnGoVal.addEventListener('click', function () {
-            switchTab('tab-crm');
-            switchCrmSubview('view-treasury');
-          });
-        }
-        if (btnAnother) {
-          btnAnother.addEventListener('click', function () {
-            if (payForm) {
-              payForm.reset();
-              payForm.style.display = 'block';
-            }
-            setFileUI('');
-            if (payConfirm) payConfirm.classList.remove('is-visible');
-            updatePayMemberBanner();
-          });
-        }
-      }
-
-      /* ----------------------------------------------------------------------
-         4. TAB 3 — ESTADO DE CUENTA (MIEMBRO) Y MINI-CRM (TESORERÍA)
-         ---------------------------------------------------------------------- */
-      function renderMemberAccount(query) {
-        var container = document.getElementById('memberAccountCard');
-        if (!container) return;
-
-        var m = findMemberByQuery(query);
-        if (!m) {
-          container.innerHTML =
-            '<div style="text-align:center;padding:28px 16px;">' +
-              '<h3 style="font-size:18px;margin-bottom:8px;">No encontramos una ficha con ese dato</h3>' +
-              '<p style="color:var(--gid28-muted);">Verifica la cédula o el código GID-2028-XXXX, o elige uno de los ejemplos de demostración.</p>' +
-            '</div>';
-          return;
-        }
-
-        var fin = getMemberFinance(m);
-        var pendingTag = fin.pending > 0
-          ? ' <span class="gid28-badge gid28-badge-soft-orange" style="margin-left:8px;">' + fmtMoney(fin.pending) + ' en revisión</span>'
-          : '';
-
-        var rows = '';
-        if (!m.payments.length) {
-          rows = '<tr><td colspan="5" style="text-align:center;color:var(--gid28-muted);padding:24px;">Aún no has reportado abonos para esta ficha.</td></tr>';
-        } else {
-          for (var i = 0; i < m.payments.length; i++) {
-            var p = m.payments[i];
-            rows +=
-              '<tr>' +
-                '<td>' + p.date + '</td>' +
-                '<td>' + p.method + '</td>' +
-                '<td><code>' + p.ref + '</code></td>' +
-                '<td><strong style="font-family:var(--gid28-font-display);font-size:15px;">' + fmtMoney(p.amount) + '</strong></td>' +
-                '<td>' + getStatusBadge(p.status) + '</td>' +
-              '</tr>';
-          }
-        }
-
-        container.innerHTML =
-          '<div class="gid28-profile-top">' +
-            '<div>' +
-              '<div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;margin-bottom:6px;">' +
-                '<h3 style="font-size:22px;color:#003946;">' + m.name + '</h3>' +
-                getStatusBadge(fin.status) +
-              '</div>' +
-              '<p style="font-size:13.5px;color:var(--gid28-muted);">' +
-                '<strong style="color:#003946;">' + m.id + '</strong> · Código: <strong style="color:#146a7d;font-family:var(--gid28-font-display);">' + m.code + '</strong> · Campamento <strong style="color:#003946;">' + m.camp + '</strong> · Plan: <strong style="color:#003946;">' + m.plan + '</strong>' +
-              '</p>' +
-            '</div>' +
-            '<button type="button" class="gid28-btn gid28-btn-cta gid28-btn-sm" data-quick-pay="' + m.id + '">+ Reportar Abono</button>' +
-          '</div>' +
-
-          '<div class="gid28-progress-wrap">' +
-            '<div class="gid28-progress-head">' +
-              '<span>Avance de Cancelación' + pendingTag + '</span>' +
-              '<span>' + fin.pct + '% pagado</span>' +
-            '</div>' +
-            '<div class="gid28-progress-track">' +
-              '<div class="gid28-progress-fill" style="width:' + fin.pct + '%;"></div>' +
-            '</div>' +
-          '</div>' +
-
-          '<div class="gid28-metrics-3">' +
-            '<div class="gid28-metric-box"><span>Total Comprometido</span><strong>' + fmtMoney(m.total) + '</strong></div>' +
-            '<div class="gid28-metric-box"><span>Total Aprobado</span><strong style="color:#146a7d;">' + fmtMoney(fin.approved) + '</strong></div>' +
-            '<div class="gid28-metric-box"><span>Saldo Pendiente</span><strong style="color:' + (fin.balance > 0 ? '#a70004' : '#146a7d') + ';">' + fmtMoney(fin.balance) + '</strong></div>' +
-          '</div>' +
-
-          '<h4 style="font-size:15px;margin-bottom:12px;color:#003946;">Historial Personal de Abonos</h4>' +
-          '<div class="gid28-table-wrap">' +
-            '<table class="gid28-table" aria-label="Historial personal de abonos">' +
-              '<thead><tr><th>Fecha</th><th>Método</th><th>Referencia</th><th>Monto</th><th>Estado</th></tr></thead>' +
-              '<tbody>' + rows + '</tbody>' +
-            '</table>' +
-          '</div>';
-      }
-
-      function renderTreasuryCRM() {
-        var filterCamp = (document.getElementById('crmFilterCamp') || {}).value || 'all';
-        var filterStatus = (document.getElementById('crmFilterStatus') || {}).value || 'all';
-
-        var totalMembers = appState.members.length;
-        var sumApproved = 0;
-        var sumPendingAmount = 0;
-        var countPending = 0;
-        var solventCount = 0;
-
-        var pendingRows = '';
-        var memberRows = '';
-
-        for (var i = 0; i < appState.members.length; i++) {
-          var m = appState.members[i];
-          var fin = getMemberFinance(m);
-          sumApproved += fin.approved;
-          if (fin.status === 'Solvente') solventCount++;
-
-          for (var pIdx = 0; pIdx < m.payments.length; pIdx++) {
-            var p = m.payments[pIdx];
-            if (p.status === 'Pendiente') {
-              countPending++;
-              sumPendingAmount += Number(p.amount) || 0;
-              pendingRows +=
-                '<tr>' +
-                  '<td>' + p.date + '</td>' +
-                  '<td><strong>' + m.name + '</strong><br><span style="font-size:12px;color:var(--gid28-muted);">' + m.id + ' · ' + m.camp + '</span></td>' +
-                  '<td>' + p.method + '<br><code>' + p.ref + '</code></td>' +
-                  '<td><button type="button" class="gid28-receipt-link" data-view-proof="' + p.proof + '">Ver ' + p.proof + '</button></td>' +
-                  '<td><strong style="font-family:var(--gid28-font-display);font-size:16px;color:#003946;">' + fmtMoney(p.amount) + '</strong></td>' +
-                  '<td>' +
-                    '<div class="gid28-action-pair">' +
-                      '<button type="button" class="gid28-btn-approve" data-val-action="Aprobado" data-member-id="' + m.id + '" data-pay-id="' + p.id + '">Aprobar</button>' +
-                      '<button type="button" class="gid28-btn-reject" data-val-action="Rechazado" data-member-id="' + m.id + '" data-pay-id="' + p.id + '">Rechazar</button>' +
-                    '</div>' +
-                  '</td>' +
-                '</tr>';
-            }
-          }
-
-          var matchCamp = filterCamp === 'all' || m.camp === filterCamp;
-          var matchStatus = filterStatus === 'all' || fin.status === filterStatus;
-          if (matchCamp && matchStatus) {
-            memberRows +=
-              '<tr>' +
-                '<td><strong>' + m.name + '</strong><br><span style="font-size:12px;color:var(--gid28-muted);">' + m.id + ' · ' + m.code + '</span></td>' +
-                '<td>' + m.camp + '<br><span style="font-size:12px;color:var(--gid28-muted);">' + m.plan + '</span></td>' +
-                '<td>' +
-                  '<strong style="font-family:var(--gid28-font-display);font-size:14px;">' + fmtMoney(fin.approved) + ' / ' + fmtMoney(m.total) + '</strong> <span style="font-size:12px;color:var(--gid28-muted);">(' + fin.pct + '%)</span>' +
-                  '<div class="gid28-mini-bar"><div class="gid28-mini-fill" style="width:' + fin.pct + '%;"></div></div>' +
-                '</td>' +
-                '<td><strong style="font-family:var(--gid28-font-display);font-size:15px;color:' + (fin.balance > 0 ? '#a70004' : '#146a7d') + ';">' + fmtMoney(fin.balance) + '</strong></td>' +
-                '<td>' + getStatusBadge(fin.status) + '</td>' +
-                '<td>' +
-                  '<button type="button" class="gid28-btn gid28-btn-outline gid28-btn-sm" data-remind-member="' + m.id + '">Enviar Recordatorio</button>' +
-                '</td>' +
-              '</tr>';
-          }
-        }
-
-        var solventPct = totalMembers > 0 ? Math.round((solventCount / totalMembers) * 100) : 0;
-
-        document.getElementById('kpiMembers').textContent = String(totalMembers);
-        document.getElementById('kpiApproved').textContent = fmtMoney(sumApproved);
-        document.getElementById('kpiPending').textContent = countPending + ' (' + fmtMoney(sumPendingAmount) + ')';
-        document.getElementById('kpiSolventPct').textContent = solventPct + '%';
-        document.getElementById('kpiSolventDetail').textContent = solventCount + ' de ' + totalMembers + ' miembros';
-
-        updatePendingBadge();
-
-        var pBody = document.getElementById('crmPendingBody');
-        if (pBody) {
-          pBody.innerHTML = pendingRows || '<tr><td colspan="6" style="text-align:center;color:#146a7d;font-weight:700;padding:22px;">✓ Todos los abonos han sido conciliados. No hay pendientes.</td></tr>';
-        }
-
-        var mBody = document.getElementById('crmMembersBody');
-        if (mBody) {
-          mBody.innerHTML = memberRows || '<tr><td colspan="6" style="text-align:center;color:var(--gid28-muted);padding:22px;">No hay miembros que coincidan con el filtro seleccionado.</td></tr>';
-        }
-      }
-
-      function initCRMInteractions() {
-        var btnLookup = document.getElementById('btnMemberLookup');
-        var lookInput = document.getElementById('memberLookupInput');
-
-        if (btnLookup && lookInput) {
-          btnLookup.addEventListener('click', function () {
-            appState.selectedLookup = lookInput.value.trim();
-            renderMemberAccount(appState.selectedLookup);
-          });
-          lookInput.addEventListener('keydown', function (e) {
-            if (e.key === 'Enter') {
-              e.preventDefault();
-              appState.selectedLookup = lookInput.value.trim();
-              renderMemberAccount(appState.selectedLookup);
-            }
-          });
-        }
-
-        var fCamp = document.getElementById('crmFilterCamp');
-        var fStat = document.getElementById('crmFilterStatus');
-        if (fCamp) fCamp.addEventListener('change', renderTreasuryCRM);
-        if (fStat) fStat.addEventListener('change', renderTreasuryCRM);
-
-        document.addEventListener('click', function (e) {
-          var valBtn = e.target.closest('[data-val-action]');
-          if (valBtn) {
-            var action = valBtn.getAttribute('data-val-action');
-            var mId = valBtn.getAttribute('data-member-id');
-            var pId = valBtn.getAttribute('data-pay-id');
-            var member = findMemberByQuery(mId);
-            if (!member) return;
-
-            for (var i = 0; i < member.payments.length; i++) {
-              if (member.payments[i].id === pId) {
-                member.payments[i].status = action;
-                var fin = getMemberFinance(member);
-                renderTreasuryCRM();
-                renderMemberAccount(appState.selectedLookup);
-
-                if (action === 'Aprobado') {
-                  showToast(
-                    'Abono Aprobado · Recibo n8n / WhatsApp Enviado',
-                    'Notificado a ' + member.name + ': abono de ' + fmtMoney(member.payments[i].amount) + ' aprobado. Nuevo saldo pendiente: ' + fmtMoney(fin.balance) + '.'
-                  );
-                } else {
-                  showToast(
-                    'Abono Rechazado',
-                    'Se notificó a ' + member.name + ' para verificar la referencia ' + member.payments[i].ref + '.'
-                  );
-                }
-                break;
-              }
-            }
-            return;
-          }
-
-          var remBtn = e.target.closest('[data-remind-member]');
-          if (remBtn) {
-            var mRem = findMemberByQuery(remBtn.getAttribute('data-remind-member'));
-            if (mRem) {
-              var fRem = getMemberFinance(mRem);
-              showToast(
-                'Recordatorio disparado (n8n / WhatsApp)',
-                'Enviado a ' + mRem.name + ' (' + mRem.phone + ') — Plan ' + mRem.plan + '. Saldo pendiente: ' + fmtMoney(fRem.balance) + '.'
-              );
-            }
-            return;
-          }
-
-          var proofBtn = e.target.closest('[data-view-proof]');
-          if (proofBtn) {
-            showToast(
-              'Vista previa de comprobante (Google Drive)',
-              'Archivo vinculado: ' + proofBtn.getAttribute('data-view-proof') + ' — listo para abrir desde Google Drive en producción.'
-            );
-            return;
-          }
-
-          var qPay = e.target.closest('[data-quick-pay]');
-          if (qPay) {
-            var qId = qPay.getAttribute('data-quick-pay');
-            var payCed = document.getElementById('payCedula');
-            if (payCed) payCed.value = qId;
-            switchTab('tab-pagos');
-          }
-        });
-      }
-
-      function boot() {
-        safe(initNavigation, 'initNavigation');
-        safe(initRegistration, 'initRegistration');
-        safe(initPayments, 'initPayments');
-        safe(initCRMInteractions, 'initCRMInteractions');
-        safe(renderDemoChips, 'renderDemoChips');
-        safe(updatePendingBadge, 'updatePendingBadge');
-        safe(function () { renderMemberAccount(appState.selectedLookup); }, 'renderMemberAccount');
-        safe(renderTreasuryCRM, 'renderTreasuryCRM');
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
     })();
   </script>
+  
+  <script>
+    (function() {
+      const initialMembers = [
+        { code: 'GID-2028-1001', nombre: 'Roberto Salazar', cedula: 'V-12345678', campamento: 'Caracas Este', tipo: 'Gedeón', telefono: '0414-2104455', plan: 'mensual', total: 105 },
+        { code: 'GID-2028-1002', nombre: 'María Elena Rojas', cedula: 'V-15890321', campamento: 'Maturín', tipo: 'Auxiliar', telefono: '0424-9881122', plan: 'quincenal', total: 135 },
+        { code: 'GID-2028-1003', nombre: 'José Gregorio Pérez', cedula: 'V-10445900', campamento: 'Valencia', tipo: 'Matrimonio (Gedeón + Auxiliar)', telefono: '0412-6653310', plan: 'contado', total: 160 },
+        { code: 'GID-2028-1004', nombre: 'Andrés Villasmil', cedula: 'V-18223411', campamento: 'Maracaibo', tipo: 'Gedeón', telefono: '0414-6019988', plan: 'libre', total: 105 }
+      ];
+
+      const initialPayments = [
+        { id: 1, cedula: 'V-12345678', fecha: '2026-10-15', metodo: 'Pago Móvil (Bs a tasa BCV)', ref: '458901', monto: 50, estado: 'Aprobado' },
+        { id: 2, cedula: 'V-12345678', fecha: '2026-11-26', metodo: 'Zelle', ref: 'ZL-9981', monto: 25, estado: 'Pendiente' },
+        { id: 3, cedula: 'V-15890321', fecha: '2026-11-05', metodo: 'Pago Móvil (Bs a tasa BCV)', ref: '774120', monto: 45, estado: 'Aprobado' },
+        { id: 4, cedula: 'V-10445900', fecha: '2026-10-20', metodo: 'Zelle', ref: 'ZL-4410', monto: 160, estado: 'Aprobado' },
+        { id: 5, cedula: 'V-18223411', fecha: '2026-11-27', metodo: 'Transferencia Bancaria', ref: 'TR-3302', monto: 35, estado: 'Pendiente' }
+      ];
+
+      let members = JSON.parse(JSON.stringify(initialMembers));
+      let payments = JSON.parse(JSON.stringify(initialPayments));
+      let nextPayId = 6;
+
+      // Tabs
+      const tabBtns = document.querySelectorAll('.gid28-tab-btn');
+      const tabPanels = document.querySelectorAll('.gid28-tab-panel');
+      function switchTab(id) {
+        tabBtns.forEach(b => b.classList.toggle('active', b.dataset.tab === id));
+        tabPanels.forEach(p => p.classList.toggle('active', p.id === id));
+        renderAll();
+      }
+      tabBtns.forEach(b => b.addEventListener('click', () => switchTab(b.dataset.tab)));
+
+      // Calculator in Tab 1
+      const pkgOpts = document.querySelectorAll('.pkg-opt');
+      const regPlan = document.getElementById('regPlan');
+      function updateCalculator() {
+        let total = 0;
+        let rows = '';
+        pkgOpts.forEach(opt => {
+          if (opt.checked) {
+            const v = Number(opt.value);
+            total += v;
+            rows += '<div class="gid28-sum-row"><span>' + opt.dataset.name + '</span><strong>$' + v.toFixed(2) + '</strong></div>';
+          }
+        });
+        document.getElementById('sumItems').innerHTML = rows;
+        document.getElementById('sumTotal').textContent = '$' + total.toFixed(2);
+        const p = regPlan.value;
+        let txt = '';
+        if (p === 'mensual') txt = 'Plan seleccionado: <strong>6 cuotas mensuales de $' + (total / 6).toFixed(2) + '</strong>';
+        else if (p === 'quincenal') txt = 'Plan seleccionado: <strong>12 cuotas quincenales de $' + (total / 12).toFixed(2) + '</strong>';
+        else if (p === 'libre') txt = 'Plan seleccionado: <strong>Abonos libres</strong> hasta completar $' + total.toFixed(2);
+        else txt = 'Plan seleccionado: <strong>Pago único de contado por $' + total.toFixed(2) + '</strong>';
+        document.getElementById('sumPlanText').innerHTML = txt;
+        return total;
+      }
+      pkgOpts.forEach(o => o.addEventListener('change', updateCalculator));
+      regPlan.addEventListener('change', updateCalculator);
+      updateCalculator();
+
+      // Submit Registration
+      document.getElementById('regForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cedula = document.getElementById('regCedula').value.trim().toUpperCase();
+        if (members.some(m => m.cedula === cedula)) {
+          window.showToast('Ya existe una ficha registrada con la cédula ' + cedula);
+          return;
+        }
+        const total = updateCalculator();
+        const code = 'GID-2028-' + (1001 + members.length);
+        members.unshift({
+          code,
+          nombre: document.getElementById('regNombre').value.trim(),
+          cedula,
+          campamento: document.getElementById('regCampamento').value,
+          tipo: document.getElementById('regTipo').value,
+          telefono: document.getElementById('regTelefono').value.trim(),
+          plan: regPlan.value,
+          total
+        });
+        document.getElementById('regForm').reset();
+        pkgOpts[0].checked = true;
+        pkgOpts[1].checked = true;
+        updateCalculator();
+        document.getElementById('payCedula').value = cedula;
+        document.getElementById('lookupCedula').value = cedula;
+        window.showToast('Ficha ' + code + ' creada en el CRM. ¡Listo para reportar tu primer abono!');
+        switchTab('tab-abono');
+      });
+
+      // Helpers for member finances
+      function getMemberStats(m) {
+        const mPays = payments.filter(p => p.cedula === m.cedula);
+        const approved = mPays.filter(p => p.estado === 'Aprobado').reduce((s, p) => s + p.monto, 0);
+        const pending = mPays.filter(p => p.estado === 'Pendiente').reduce((s, p) => s + p.monto, 0);
+        const balance = Math.max(0, m.total - approved);
+        const estado = balance === 0 ? 'Solvente' : (approved > 0 ? 'En Cuotas' : 'Inscrito');
+        const pct = m.total > 0 ? Math.min(100, Math.round((approved / m.total) * 100)) : 0;
+        return { mPays, approved, pending, balance, estado, pct };
+      }
+
+      // Pay lookup
+      const payCedulaInput = document.getElementById('payCedula');
+      function renderPayLookup() {
+        const c = payCedulaInput.value.trim().toUpperCase();
+        const box = document.getElementById('payLookupBox');
+        const m = members.find(x => x.cedula === c);
+        if (!m) {
+          box.innerHTML = 'Ingresa o selecciona una cédula registrada para ver su saldo antes de reportar el abono.';
+          return;
+        }
+        const st = getMemberStats(m);
+        box.innerHTML =
+          '<div style="font-weight:800;color:var(--gid-dark);font-size:16px;">' + m.nombre + '</div>' +
+          '<div style="font-size:12.5px;margin-bottom:12px;">' + m.code + ' · ' + m.campamento + '</div>' +
+          '<div class="gid28-progress-track"><div class="gid28-progress-fill" style="width:' + st.pct + '%"></div></div>' +
+          '<div style="display:flex;justify-content:space-between;margin-top:8px;"><span>Total:</span><strong>$' + m.total.toFixed(2) + '</strong></div>' +
+          '<div style="display:flex;justify-content:space-between;"><span>Abonado Aprobado:</span><strong style="color:var(--gid-success);">$' + st.approved.toFixed(2) + '</strong></div>' +
+          '<div style="display:flex;justify-content:space-between;"><span>Saldo Pendiente:</span><strong style="color:var(--gid-burgundy);">$' + st.balance.toFixed(2) + '</strong></div>';
+      }
+      payCedulaInput.addEventListener('input', renderPayLookup);
+
+      // Submit Payment
+      document.getElementById('payForm').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const cedula = payCedulaInput.value.trim().toUpperCase();
+        const m = members.find(x => x.cedula === cedula);
+        if (!m) {
+          window.showToast('Cédula no encontrada. Registra al miembro primero en la Pestaña 1.');
+          return;
+        }
+        const monto = Number(document.getElementById('payMonto').value);
+        payments.unshift({
+          id: nextPayId++,
+          cedula,
+          fecha: new Date().toISOString().slice(0, 10),
+          metodo: document.getElementById('payMetodo').value,
+          ref: document.getElementById('payRef').value.trim(),
+          monto,
+          estado: 'Pendiente'
+        });
+        document.getElementById('payMonto').value = '';
+        document.getElementById('payRef').value = '';
+        document.getElementById('payFile').value = '';
+        document.getElementById('lookupCedula').value = cedula;
+        window.showToast('Abono de $' + monto.toFixed(2) + ' enviado como PENDIENTE a la bandeja de Tesorería.');
+        renderAll();
+      });
+
+      // Member Statement
+      function renderStatement(ced) {
+        const c = (ced || document.getElementById('lookupCedula').value || '').trim().toUpperCase();
+        const box = document.getElementById('memberStatementResult');
+        const m = members.find(x => x.cedula === c) || members[0];
+        if (!m) { box.innerHTML = ''; return; }
+        const st = getMemberStats(m);
+        const badgeCls = st.estado === 'Solvente' ? 'gid28-badge-success' : (st.estado === 'En Cuotas' ? 'gid28-badge-orange' : 'gid28-badge');
+        const rows = st.mPays.length ? st.mPays.map(p => {
+          const pc = p.estado === 'Aprobado' ? 'gid28-badge-success' : (p.estado === 'Pendiente' ? 'gid28-badge-orange' : 'gid28-badge-danger');
+          return '<tr><td>' + p.fecha + '</td><td>' + p.metodo + '</td><td>' + p.ref + '</td><td><strong>$' + p.monto.toFixed(2) + '</strong></td><td><span class="gid28-badge ' + pc + '">' + p.estado + '</span></td></tr>';
+        }).join('') : '<tr><td colspan="5" style="text-align:center;color:var(--gid-muted);">Aún no hay abonos registrados.</td></tr>';
+
+        box.innerHTML =
+          '<div class="gid28-panel-box">' +
+            '<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;">' +
+              '<div><span class="gid28-badge ' + badgeCls + '">' + st.estado + '</span><h3 style="margin-top:6px;color:var(--gid-dark);">' + m.nombre + ' (' + m.cedula + ')</h3><p style="font-size:13.5px;color:var(--gid-muted);">' + m.code + ' · Campamento ' + m.campamento + ' · Plan ' + m.plan.toUpperCase() + '</p></div>' +
+              '<div style="font-family:var(--gid-font-display);font-size:28px;font-weight:700;color:var(--gid-dark);">' + st.pct + '% Pagado</div>' +
+            '</div>' +
+            '<div class="gid28-progress-track"><div class="gid28-progress-fill" style="width:' + st.pct + '%"></div></div>' +
+            '<div class="gid28-kpi-grid" style="margin-top:18px;margin-bottom:20px;">' +
+              '<div class="gid28-kpi dark"><div class="gid28-kpi-val">$' + m.total.toFixed(2) + '</div><div class="gid28-kpi-lbl">Total Paquete</div></div>' +
+              '<div class="gid28-kpi"><div class="gid28-kpi-val">$' + st.approved.toFixed(2) + '</div><div class="gid28-kpi-lbl">Abonado Aprobado</div></div>' +
+              '<div class="gid28-kpi orange"><div class="gid28-kpi-val">$' + st.pending.toFixed(2) + '</div><div class="gid28-kpi-lbl">En Revisión</div></div>' +
+              '<div class="gid28-kpi red"><div class="gid28-kpi-val">$' + st.balance.toFixed(2) + '</div><div class="gid28-kpi-lbl">Saldo Pendiente</div></div>' +
+            '</div>' +
+            '<h4 style="color:var(--gid-dark);margin-bottom:10px;">Historial de Abonos</h4>' +
+            '<div class="gid28-table-wrap"><table class="gid28-table"><thead><tr><th>Fecha</th><th>Método</th><th>Referencia</th><th>Monto</th><th>Estado</th></tr></thead><tbody>' + rows + '</tbody></table></div>' +
+          '</div>';
+      }
+      document.getElementById('btnLookup').addEventListener('click', () => renderStatement());
+
+      // Admin Mode toggle
+      const modeMemberBtn = document.getElementById('modeMemberBtn');
+      const modeAdminBtn = document.getElementById('modeAdminBtn');
+      const viewMember = document.getElementById('viewMember');
+      const viewAdmin = document.getElementById('viewAdmin');
+      modeMemberBtn.addEventListener('click', () => {
+        modeMemberBtn.classList.add('active');
+        modeAdminBtn.classList.remove('active');
+        viewMember.style.display = 'block';
+        viewAdmin.style.display = 'none';
+      });
+      modeAdminBtn.addEventListener('click', () => {
+        modeAdminBtn.classList.add('active');
+        modeMemberBtn.classList.remove('active');
+        viewMember.style.display = 'none';
+        viewAdmin.style.display = 'block';
+        renderAdmin();
+      });
+
+      // Render Admin CRM
+      function renderAdmin() {
+        const totalExpected = members.reduce((s, m) => s + m.total, 0);
+        const totalApproved = payments.filter(p => p.estado === 'Aprobado').reduce((s, p) => s + p.monto, 0);
+        const pendingList = payments.filter(p => p.estado === 'Pendiente');
+        const totalPendingVal = pendingList.reduce((s, p) => s + p.monto, 0);
+        const totalBalance = Math.max(0, totalExpected - totalApproved);
+
+        document.getElementById('crmKpis').innerHTML =
+          '<div class="gid28-kpi dark"><div class="gid28-kpi-val">' + members.length + '</div><div class="gid28-kpi-lbl">Miembros Inscritos</div></div>' +
+          '<div class="gid28-kpi"><div class="gid28-kpi-val">$' + totalApproved.toFixed(0) + '</div><div class="gid28-kpi-lbl">Recaudado Aprobado</div></div>' +
+          '<div class="gid28-kpi orange"><div class="gid28-kpi-val">$' + totalPendingVal.toFixed(0) + ' (' + pendingList.length + ')</div><div class="gid28-kpi-lbl">Pagos por Validar</div></div>' +
+          '<div class="gid28-kpi red"><div class="gid28-kpi-val">$' + totalBalance.toFixed(0) + '</div><div class="gid28-kpi-lbl">Saldo Pendiente Total</div></div>';
+
+        const pBody = document.getElementById('pendingPaymentsBody');
+        if (!pendingList.length) {
+          pBody.innerHTML = '<tr><td colspan="5" style="text-align:center;color:var(--gid-success);font-weight:700;">¡Todo conciliado! No hay pagos pendientes por validar.</td></tr>';
+        } else {
+          pBody.innerHTML = pendingList.map(p => {
+            const m = members.find(x => x.cedula === p.cedula) || { nombre: 'Miembro' };
+            return '<tr>' +
+              '<td>' + p.fecha + '</td>' +
+              '<td><strong>' + m.nombre + '</strong><br><span style="font-size:12px;color:var(--gid-muted);">' + p.cedula + '</span></td>' +
+              '<td>' + p.metodo + '<br><span style="font-size:12px;color:var(--gid-muted);">Ref: ' + p.ref + '</span></td>' +
+              '<td><strong>$' + p.monto.toFixed(2) + '</strong></td>' +
+              '<td style="display:flex;gap:6px;flex-wrap:wrap;">' +
+                '<button class="gid28-mini-btn gid28-mini-approve" data-approve="' + p.id + '" type="button">Aprobar</button>' +
+                '<button class="gid28-mini-btn gid28-mini-reject" data-reject="' + p.id + '" type="button">Rechazar</button>' +
+              '</td></tr>';
+          }).join('');
+        }
+
+        const fCamp = document.getElementById('filterCamp').value;
+        const fStat = document.getElementById('filterStatus').value;
+        const mBody = document.getElementById('crmMembersBody');
+        const filtered = members.filter(m => {
+          const st = getMemberStats(m);
+          return (fCamp === 'all' || m.campamento === fCamp) && (fStat === 'all' || st.estado === fStat);
+        });
+
+        mBody.innerHTML = filtered.map(m => {
+          const st = getMemberStats(m);
+          const bc = st.estado === 'Solvente' ? 'gid28-badge-success' : (st.estado === 'En Cuotas' ? 'gid28-badge-orange' : 'gid28-badge');
+          return '<tr>' +
+            '<td><strong>' + m.nombre + '</strong><br><span style="font-size:12px;color:var(--gid-muted);">' + m.code + ' · ' + m.cedula + '</span></td>' +
+            '<td>' + m.campamento + '</td>' +
+            '<td style="text-transform:capitalize;">' + m.plan + '</td>' +
+            '<td>$' + m.total.toFixed(2) + '</td>' +
+            '<td style="color:var(--gid-success);font-weight:700;">$' + st.approved.toFixed(2) + '</td>' +
+            '<td style="color:var(--gid-burgundy);font-weight:700;">$' + st.balance.toFixed(2) + '</td>' +
+            '<td><span class="gid28-badge ' + bc + '">' + st.estado + '</span></td>' +
+            '<td>' + (st.balance > 0 ? '<button class="gid28-mini-btn gid28-mini-remind" data-remind="' + m.nombre + '" type="button">Enviar Recordatorio</button>' : '<span style="color:var(--gid-success);font-weight:700;">✓ Al día</span>') + '</td>' +
+          '</tr>';
+        }).join('');
+
+        pBody.querySelectorAll('[data-approve]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const p = payments.find(x => x.id === Number(btn.dataset.approve));
+            if (p) {
+              p.estado = 'Aprobado';
+              window.showToast('Pago aprobado. Recibo actualizado enviado automáticamente vía n8n/WhatsApp.');
+              renderAll();
+            }
+          });
+        });
+        pBody.querySelectorAll('[data-reject]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            const p = payments.find(x => x.id === Number(btn.dataset.reject));
+            if (p) {
+              p.estado = 'Rechazado';
+              window.showToast('Pago marcado como rechazado. Notificación de revisión enviada al miembro.');
+              renderAll();
+            }
+          });
+        });
+        mBody.querySelectorAll('[data-remind]').forEach(btn => {
+          btn.addEventListener('click', () => {
+            window.showToast('Recordatorio cordial de cuota enviado a ' + btn.dataset.remind + ' (Simulación n8n).');
+          });
+        });
+      }
+
+      document.getElementById('filterCamp').addEventListener('change', renderAdmin);
+      document.getElementById('filterStatus').addEventListener('change', renderAdmin);
+
+      // Quick chips
+      function renderChips() {
+        const html = members.map(m => '<button type="button" class="gid28-chip" data-ced="' + m.cedula + '">' + m.nombre + ' (' + m.cedula + ')</button>').join('');
+        const c1 = document.getElementById('quickMemberChips');
+        const c2 = document.getElementById('memberLookupChips');
+        c1.innerHTML = html;
+        c2.innerHTML = html;
+        c1.querySelectorAll('.gid28-chip').forEach(b => b.addEventListener('click', () => {
+          payCedulaInput.value = b.dataset.ced;
+          renderPayLookup();
+        }));
+        c2.querySelectorAll('.gid28-chip').forEach(b => b.addEventListener('click', () => {
+          document.getElementById('lookupCedula').value = b.dataset.ced;
+          renderStatement(b.dataset.ced);
+        }));
+      }
+
+      function renderAll() {
+        const pCount = payments.filter(p => p.estado === 'Pendiente').length;
+        document.getElementById('pendingBadge').textContent = pCount;
+        renderChips();
+        renderPayLookup();
+        renderStatement();
+        renderAdmin();
+      }
+
+      document.getElementById('resetDemoBtn').addEventListener('click', () => {
+        members = JSON.parse(JSON.stringify(initialMembers));
+        payments = JSON.parse(JSON.stringify(initialPayments));
+        nextPayId = 6;
+        window.showToast('Datos de demostración restablecidos.');
+        renderAll();
+      });
+
+      renderAll();
+    })();
+  </script>
+
 </body>
 </html>

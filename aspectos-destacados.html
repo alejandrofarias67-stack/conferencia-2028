@@ -3,1602 +3,328 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Aspectos Destacados — Conferencia Nacional | The Gideons International Venezuela</title>
-
-  <!-- Google Fonts Oficiales: Montserrat (Gotham), Saira (Stratum 1) y Crimson Pro (Minion Pro) -->
+  <title>Aspectos Destacados — Conferencia Nacional 2028 | The Gideons International Venezuela</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
   <style>
-    /* ==========================================================================
-       SISTEMA DE DISEÑO ENCAPSULADO (.gid28-app) — ELEMENTOR READY
-       Paleta institucional oficial sobre fondo blanco limpio, tipografía oficial
-       y logo de The Gideons International.
-       ========================================================================== */
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app {
-      /* Paleta Institucional Oficial (Pantone The Gideons International) */
-      --gid28-bg: #FFFFFF;
-      --gid28-bg-alt: #F5F7F8;
-      --gid28-primary: #003946;        /* Pantone 547 - Petrol Oscuro */
-      --gid28-primary-deep: #002730;
-      --gid28-teal: #146a7d;           /* Pantone 7713 - Teal Secundario */
-      --gid28-burgundy: #59042a;       /* Pantone 505 - Borgoña Editorial */
-      --gid28-cta: #f89920;            /* Pantone 2012 - Naranja CTA */
-      --gid28-cta-hover: #e08615;
-      --gid28-warm: #ffcf67;           /* Dorado Cálido */
-      --gid28-ink: #1C2E35;            /* Cuerpo de texto */
-      --gid28-body-muted: #4b5d67;
-      --gid28-slate: #82919c;          /* Gris Pizarra */
-      --gid28-border: #c0cad0;         /* Bordes Suaves */
-      --gid28-border-soft: rgba(192, 202, 208, 0.65);
-      --gid28-border-dark: rgba(255, 255, 255, 0.14);
-
-      /* Tipografía Corporativa Oficial */
-      --gid28-font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-      --gid28-font-display: 'Saira', 'Montserrat', sans-serif;
-      --gid28-font-serif: 'Crimson Pro', Georgia, serif;
-      --gid28-ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--gid28-ink);
-      background-color: var(--gid28-bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      width: 100%;
-      overflow-x: hidden;
-    }
-
-    .gid28-app *,
-    .gid28-app *::before,
-    .gid28-app *::after {
-      box-sizing: border-box;
-    }
-
-    /* Tipografía base encapsulada */
-    .gid28-app :where(h1, h2) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      margin: 0;
-      letter-spacing: -0.025em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(h3, h4) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      margin: 0;
-      letter-spacing: -0.015em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(p) {
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      margin: 0;
-      color: var(--gid28-body-muted);
-    }
-
-    .gid28-app :where(a) {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .gid28-app :where(button) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      cursor: pointer;
-      border: none;
-      background: none;
-    }
-
-    .gid28-app :where(svg) {
-      display: block;
-      max-width: 100%;
-    }
-
-    .gid28-app .gid28-container {
-      width: 100%;
-      max-width: 1200px;
-      margin-inline: auto;
-      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
-    }
-
-    /* Encabezados y Eyebrows */
-    .gid28-app .gid28-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--gid28-font-display);
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gid28-burgundy);
-      margin-bottom: 12px;
-    }
-
-    .gid28-app .gid28-eyebrow::before {
-      content: "";
-      width: 22px;
-      height: 2px;
-      background-color: currentColor;
-    }
-
-    .gid28-app .gid28-eyebrow-teal {
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-h2 {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      font-size: clamp(1.8rem, 3.2vw, 2.5rem);
-      line-height: 1.15;
-      color: var(--gid28-primary);
-      margin-bottom: 12px;
-    }
-
-    /* Animaciones de entrada seguras (respaldo garantizado de 4s) */
-    .gid28-app .gid28-reveal {
-      opacity: 1;
-      transform: translateY(0);
-      transition: opacity 0.65s var(--gid28-ease), transform 0.65s var(--gid28-ease);
-    }
-
-    .gid28-app.gid28-js-ready .gid28-reveal:not(.is-visible) {
-      opacity: 0;
-      transform: translateY(18px);
-    }
-
-    /* ==========================================================================
-       SISTEMA DE BOTONES CON CONTRASTE BLINDADO
-       ========================================================================== */
-    .gid28-app .gid28-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      line-height: 1.2;
-      transition: transform 0.25s var(--gid28-ease), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
-    }
-
-    /* Botón CTA Principal (#f89920 con texto #003946 en negrita) */
-    .gid28-app a.gid28-btn-cta,
-    .gid28-app a.gid28-btn-cta:visited,
-    .gid28-app button.gid28-btn-cta,
-    .gid28-app .gid28-btn-cta {
-      background-color: var(--gid28-cta);
-      color: #003946 !important;
-      box-shadow: 0 10px 24px -10px rgba(248, 153, 32, 0.54);
-    }
-
-    .gid28-app a.gid28-btn-cta:hover,
-    .gid28-app button.gid28-btn-cta:hover,
-    .gid28-app .gid28-btn-cta:hover {
-      background-color: var(--gid28-cta-hover);
-      color: #003946 !important;
-      transform: translateY(-2px);
-      box-shadow: 0 14px 28px -10px rgba(224, 134, 21, 0.62);
-    }
-
-    /* Botón Outline Blanco (sobre fondos oscuros) */
-    .gid28-app a.gid28-btn-outline-light,
-    .gid28-app a.gid28-btn-outline-light:visited,
-    .gid28-app .gid28-btn-outline-light {
-      background-color: transparent;
-      color: #FFFFFF !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.68);
-    }
-
-    .gid28-app a.gid28-btn-outline-light:hover,
-    .gid28-app .gid28-btn-outline-light:hover {
-      background-color: rgba(20, 106, 125, 0.38);
-      border-color: var(--gid28-warm);
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    /* Botón Petrol Oscuro (#003946) — Texto ESTRICTAMENTE #FFFFFF !important */
-    .gid28-app a.gid28-btn-petrol,
-    .gid28-app a.gid28-btn-petrol:visited,
-    .gid28-app button.gid28-btn-petrol {
-      background-color: #003946;
-      color: #FFFFFF !important;
-      border: 1.5px solid #003946;
-      box-shadow: 0 10px 24px -12px rgba(0, 57, 70, 0.48);
-    }
-
-    .gid28-app a.gid28-btn-petrol:hover,
-    .gid28-app a.gid28-btn-petrol:focus,
-    .gid28-app button.gid28-btn-petrol:hover {
-      background-color: #146a7d;
-      border-color: #146a7d;
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    .gid28-app a.gid28-btn-petrol svg,
-    .gid28-app a.gid28-btn-petrol:hover svg {
-      color: #FFFFFF !important;
-      stroke: #FFFFFF !important;
-    }
-
-    /* ==========================================================================
-       1. HEADER STICKY BLANCO (#FFFFFF) CON LOGO OFICIAL
-       ========================================================================== */
-    .gid28-app .gid28-header {
-      position: sticky;
-      top: 0;
-      z-index: 900;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid #c0cad0;
-      transition: box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-header.is-scrolled {
-      box-shadow: 0 10px 28px -14px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      min-height: 78px;
-    }
-
-    .gid28-app .gid28-brand {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-logo-svg {
-      height: 44px;
-      width: auto;
-      display: block;
-    }
-
-    .gid28-app .gid28-nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link,
-    .gid28-app .gid28-header a.gid28-nav-link:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: #003946 !important;
-      padding: 6px 0;
-      position: relative;
-      transition: color 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 2.5px;
-      background-color: #f89920;
-      transform: scaleX(0);
-      transform-origin: right;
-      transition: transform 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active {
-      color: #146a7d !important;
-      font-weight: 700;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover::after,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active::after {
-      transform: scaleX(1);
-      transform-origin: left;
-    }
-
-    .gid28-app .gid28-nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-nav-cta {
-      padding: 10px 22px;
-    }
-
-    .gid28-app .gid28-burger {
-      display: none;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #c0cad0;
-      background-color: #F5F7F8;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .gid28-app .gid28-burger span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background-color: #003946;
-      transition: transform 0.25s ease;
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(1) {
-      transform: translateY(3.5px) rotate(45deg);
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(2) {
-      transform: translateY(-3.5px) rotate(-45deg);
-    }
-
-    .gid28-app .gid28-mobile-drawer {
-      display: none;
-      background-color: #FFFFFF;
-      border-top: 1px solid #c0cad0;
-      padding: 18px 24px 24px;
-      box-shadow: 0 18px 34px -16px rgba(0, 57, 70, 0.2);
-    }
-
-    .gid28-app .gid28-mobile-drawer.is-open {
-      display: block;
-    }
-
-    .gid28-app .gid28-mobile-list {
-      list-style: none;
-      margin: 0 0 18px;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-mobile-list a {
-      display: block;
-      padding: 12px 0;
-      font-family: var(--gid28-font-sans);
-      font-size: 14px;
-      font-weight: 700;
-      color: #003946 !important;
-      border-bottom: 1px solid rgba(192, 202, 208, 0.55);
-    }
-
-    .gid28-app .gid28-mobile-list a.is-active {
-      color: #146a7d !important;
-    }
-
-    /* ==========================================================================
-       2. HERO CENTRADO EN #003946 — SIN ETIQUETA SUPERIOR
-       ========================================================================== */
-    .gid28-app .gid28-hero {
-      position: relative;
-      background: linear-gradient(155deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hero-bg {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background-image:
-        radial-gradient(circle at 22% 24%, rgba(20, 106, 125, 0.48) 0%, transparent 50%),
-        radial-gradient(circle at 80% 22%, rgba(20, 106, 125, 0.34) 0%, transparent 46%),
-        radial-gradient(circle at 50% 96%, rgba(248, 153, 32, 0.14) 0%, transparent 48%),
-        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-      background-size: auto, auto, auto, 48px 48px, 48px 48px;
-    }
-
-    .gid28-app .gid28-hero-inner {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 120px 24px 96px;
-    }
-
-    .gid28-app h1.gid28-hero-title {
-      font-family: var(--gid28-font-sans);
-      font-weight: 900;
-      font-size: clamp(2.35rem, 5.2vw, 3.85rem);
-      line-height: 1.12;
-      color: #FFFFFF;
-      text-align: center;
-      margin: 0 !important;
-    }
-
-    .gid28-app h1.gid28-hero-title span {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app p.gid28-hero-sub {
-      max-width: 660px;
-      width: 100%;
-      text-align: center !important;
-      color: rgba(255, 255, 255, 0.9);
-      margin: 32px auto 40px auto !important;
-    }
-
-    .gid28-app .gid28-hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
-    }
-
-    /* ==========================================================================
-       3. BARRA DE FILTROS INTERACTIVOS PEGAJOSA SOBRE #FFFFFF
-       ========================================================================== */
-    .gid28-app .gid28-filter-band {
-      position: sticky;
-      top: 78px;
-      z-index: 800;
-      background-color: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(10px);
-      border-bottom: 1px solid var(--gid28-border-soft);
-      padding: 16px 0;
-    }
-
-    .gid28-app .gid28-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .gid28-app .gid28-filter-btn {
-      padding: 9px 20px;
-      border-radius: 999px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border);
-      color: var(--gid28-primary);
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      transition: all 0.24s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-filter-btn:hover {
-      border-color: var(--gid28-teal);
-      color: var(--gid28-teal);
-      transform: translateY(-1px);
-    }
-
-    .gid28-app .gid28-filter-btn.is-active {
-      background-color: #003946;
-      border-color: #003946;
-      color: #FFFFFF !important;
-      box-shadow: 0 10px 22px -12px rgba(0, 57, 70, 0.55);
-    }
-
-    /* ==========================================================================
-       4. 5 BLOQUES EDITORIALES ALTERNADOS (#FFFFFF y #F5F7F8)
-       ========================================================================== */
-    .gid28-app .gid28-pillar-band {
-      padding: clamp(3.5rem, 6vw, 5.25rem) 0;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid var(--gid28-border-soft);
-      transition: opacity 0.35s ease;
-    }
-
-    .gid28-app .gid28-pillar-band.is-alt {
-      background-color: #F5F7F8;
-    }
-
-    .gid28-app .gid28-pillar-band.is-hidden {
-      display: none;
-    }
-
-    .gid28-app .gid28-pillar-band.is-entering {
-      animation: gid28FadeIn 0.38s var(--gid28-ease) forwards;
-    }
-
-    @keyframes gid28FadeIn {
-      from {
-        opacity: 0;
-        transform: translateY(12px);
-      }
-      to {
-        opacity: 1;
-        transform: translateY(0);
-      }
-    }
-
-    .gid28-app .gid28-pillar-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.12fr) minmax(0, 0.88fr);
-      gap: clamp(2rem, 5vw, 4.25rem);
-      align-items: center;
-    }
-
-    .gid28-app .gid28-pillar-band.is-reversed .gid28-pillar-grid {
-      grid-template-columns: minmax(0, 0.88fr) minmax(0, 1.12fr);
-    }
-
-    .gid28-app .gid28-pillar-band.is-reversed .gid28-pillar-visual {
-      order: -1;
-    }
-
-    .gid28-app .gid28-pillar-num-row {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .gid28-app .gid28-pillar-num {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      padding: 4px 12px;
-      border-radius: 6px;
-      background-color: #003946;
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-    }
-
-    .gid28-app .gid28-pillar-content .gid28-eyebrow {
-      margin-bottom: 0;
-      color: var(--gid28-burgundy);
-    }
-
-    .gid28-app .gid28-pillar-content h3 {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      font-size: clamp(1.65rem, 2.8vw, 2.25rem);
-      line-height: 1.16;
-      color: var(--gid28-primary);
-      margin: 8px 0 16px;
-    }
-
-    .gid28-app .gid28-pillar-content p + p {
-      margin-top: 14px;
-    }
-
-    .gid28-app .gid28-tags-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-top: 22px;
-      padding-top: 18px;
-      border-top: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 6px 14px;
-      border-radius: 999px;
-      background-color: rgba(20, 106, 125, 0.1);
-      border: 1px solid rgba(20, 106, 125, 0.25);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-tag::before {
-      content: "";
-      width: 6px;
-      height: 6px;
-      border-radius: 50%;
-      background-color: var(--gid28-cta);
-    }
-
-    /* Marco Visual 16:10 con ilustración SVG oficial */
-    .gid28-app .gid28-visual-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 18px;
-      padding: 14px;
-      box-shadow: 0 20px 44px -22px rgba(0, 57, 70, 0.18);
-      transition: transform 0.32s var(--gid28-ease), box-shadow 0.32s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-visual-card:hover {
-      transform: translateY(-4px);
-      box-shadow: 0 26px 50px -22px rgba(0, 57, 70, 0.26);
-    }
-
-    .gid28-app .gid28-visual-frame {
-      position: relative;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      border-radius: 12px;
-      overflow: hidden;
-      background: linear-gradient(145deg, #002730 0%, #003946 56%, #146a7d 100%);
-      border: 1px solid rgba(255, 207, 103, 0.35);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 18px;
-    }
-
-    .gid28-app .gid28-visual-frame::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 82% 18%, rgba(248, 153, 32, 0.22) 0%, transparent 55%);
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-visual-svg-wrap {
-      position: relative;
-      z-index: 2;
-      flex: 1;
-      display: grid;
-      place-items: center;
-    }
-
-    .gid28-app .gid28-visual-svg-wrap svg {
-      width: 100%;
-      max-width: 240px;
-      height: auto;
-    }
-
-    .gid28-app .gid28-visual-footer {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: rgba(255, 255, 255, 0.85);
-    }
-
-    .gid28-app .gid28-visual-footer span.gid28-warm-txt {
-      color: var(--gid28-warm);
-    }
-
-    /* ==========================================================================
-       5. BANDA EDITORIAL DE REFLEXIÓN (#003946 + CRIMSON PRO ITÁLICA)
-       ========================================================================== */
-    .gid28-app .gid28-reflection {
-      position: relative;
-      background: linear-gradient(155deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      padding: clamp(4rem, 7vw, 5.75rem) 0;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-reflection::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background-image:
-        radial-gradient(circle at 50% 50%, rgba(20, 106, 125, 0.36) 0%, transparent 62%),
-        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: auto, 42px 42px, 42px 42px;
-    }
-
-    .gid28-app .gid28-reflection-inner {
-      position: relative;
-      z-index: 2;
-      max-width: 840px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .gid28-app .gid28-warm-rule {
-      width: 68px;
-      height: 2.5px;
-      background-color: var(--gid28-warm);
-      margin: 0 auto;
-    }
-
-    .gid28-app .gid28-reflection-quote {
-      font-family: var(--gid28-font-serif);
-      font-style: italic;
-      font-weight: 400;
-      font-size: clamp(1.55rem, 3vw, 2.3rem);
-      line-height: 1.4;
-      color: #FFFFFF;
-      margin: 28px 0;
-    }
-
-    .gid28-app .gid28-reflection-caption {
-      margin-top: 18px;
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.18em;
-      text-transform: uppercase;
-      color: var(--gid28-warm);
-    }
-
-    /* ==========================================================================
-       6. SECCIÓN "TRES DÍAS CON PROPÓSITO" (SOBRE #F5F7F8)
-       ========================================================================== */
-    .gid28-app .gid28-days-sec {
-      background-color: #F5F7F8;
-      padding: clamp(3.75rem, 6.5vw, 5.5rem) 0;
-      border-bottom: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-days-header {
-      text-align: center;
-      max-width: 660px;
-      margin: 0 auto 44px;
-    }
-
-    .gid28-app .gid28-days-header .gid28-eyebrow::after {
-      content: "";
-      width: 22px;
-      height: 2px;
-      background-color: currentColor;
-    }
-
-    .gid28-app .gid28-days-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 24px;
-    }
-
-    .gid28-app .gid28-day-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-top: 4px solid var(--gid28-teal);
-      border-radius: 16px;
-      padding: 30px 26px;
-      box-shadow: 0 14px 32px -20px rgba(0, 57, 70, 0.14);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 20px;
-      transition: transform 0.28s var(--gid28-ease), border-top-color 0.25s ease, box-shadow 0.28s ease;
-    }
-
-    .gid28-app .gid28-day-card:hover {
-      transform: translateY(-4px);
-      border-top-color: var(--gid28-cta);
-      box-shadow: 0 22px 42px -20px rgba(0, 57, 70, 0.22);
-    }
-
-    .gid28-app .gid28-day-badge {
-      display: inline-flex;
-      align-items: center;
-      padding: 5px 14px;
-      border-radius: 6px;
-      background-color: var(--gid28-burgundy);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      margin-bottom: 14px;
-    }
-
-    .gid28-app .gid28-day-card h3 {
-      font-size: 19px;
-      font-weight: 800;
-      line-height: 1.25;
-      color: var(--gid28-primary);
-      margin-bottom: 10px;
-    }
-
-    .gid28-app .gid28-day-pillars {
-      padding-top: 14px;
-      border-top: 1px solid var(--gid28-border-soft);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.05em;
-      color: var(--gid28-teal);
-    }
-
-    /* ==========================================================================
-       7. CTA FINAL LIMPIO SOBRE #FFFFFF (SIN FECHAS ESPECÍFICAS)
-       ========================================================================== */
-    .gid28-app .gid28-cta-sec {
-      background-color: #FFFFFF;
-      padding: clamp(4rem, 6.5vw, 5.25rem) 0;
-      text-align: center;
-    }
-
-    .gid28-app .gid28-cta-box {
-      max-width: 740px;
-      margin: 0 auto;
-    }
-
-    .gid28-app .gid28-cta-box h2 {
-      font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-      font-weight: 800;
-      line-height: 1.15;
-      color: var(--gid28-primary);
-      margin: 0;
-    }
-
-    .gid28-app .gid28-cta-box p {
-      max-width: 580px;
-      margin: 18px auto 32px auto !important;
-      text-align: center !important;
-    }
-
-    .gid28-app .gid28-cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-    }
-
-    /* ==========================================================================
-       8. FOOTER INSTITUCIONAL (#003946) CON LOGO EN CONTENEDOR BLANCO REDONDEADO
-       ========================================================================== */
-    .gid28-app .gid28-footer {
-      background-color: #003946;
-      color: rgba(255, 255, 255, 0.85);
-      padding: 3.5rem 0 2rem;
-      border-top: 3px solid var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-footer-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 2rem;
-      padding-bottom: 2.25rem;
-      border-bottom: 1px solid var(--gid28-border-dark);
-    }
-
-    .gid28-app .gid28-footer-logo-box {
-      background-color: #FFFFFF;
-      border-radius: 10px;
-      padding: 8px 14px;
-      display: inline-flex;
-      align-items: center;
-      box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.35);
-    }
-
-    .gid28-app .gid28-footer h4 {
-      font-family: var(--gid28-font-display);
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gid28-warm);
-      margin-bottom: 14px;
-    }
-
-    .gid28-app .gid28-footer-links {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 9px;
-    }
-
-    .gid28-app .gid28-footer-links a,
-    .gid28-app .gid28-footer-links a:visited {
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.84) !important;
-      transition: color 0.2s ease;
-    }
-
-    .gid28-app .gid28-footer-links a:hover {
-      color: var(--gid28-warm) !important;
-    }
-
-    .gid28-app .gid28-footer-bottom {
-      padding-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 12.5px;
-      color: var(--gid28-border);
-    }
-
-    /* ==========================================================================
-       RESPONSIVE BREAKPOINTS
-       ========================================================================== */
-    @media (max-width: 1080px) {
-      .gid28-app .gid28-nav-links,
-      .gid28-app .gid28-nav-cta {
-        display: none;
-      }
-      .gid28-app .gid28-burger {
-        display: inline-flex;
-      }
-    }
-
-    @media (max-width: 900px) {
-      .gid28-app .gid28-pillar-grid,
-      .gid28-app .gid28-pillar-band.is-reversed .gid28-pillar-grid,
-      .gid28-app .gid28-days-grid,
-      .gid28-app .gid28-footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-pillar-band.is-reversed .gid28-pillar-visual {
-        order: 0;
-      }
-      .gid28-app .gid28-filter-band {
-        position: static;
-      }
-    }
-
-    @media (max-width: 600px) {
-      .gid28-app .gid28-hero-inner {
-        padding: 96px 20px 80px;
-      }
-      .gid28-app .gid28-hero-actions .gid28-btn,
-      .gid28-app .gid28-cta-actions .gid28-btn {
-        width: 100%;
-      }
-      .gid28-app .gid28-logo-svg {
-        height: 38px;
-      }
-    }
-  </style>
+.gid28-pillar-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  align-items: center;
+  padding: 40px 0;
+  border-bottom: 1px solid #E3EBEF;
+}
+.gid28-pillar-row:last-child { border-bottom: none; }
+.gid28-pillar-row.reverse .gid28-pillar-media { order: 2; }
+.gid28-pillar-media {
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--gid-border);
+}
+.gid28-tag-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 16px;
+}
+.gid28-tag {
+  font-family: var(--gid-font-display);
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: var(--gid-bg-alt);
+  border: 1px solid var(--gid-border);
+  color: var(--gid-dark);
+}
+@media (max-width: 860px) {
+  .gid28-pillar-row { grid-template-columns: 1fr; gap: 22px; }
+  .gid28-pillar-row.reverse .gid28-pillar-media { order: 0; }
+}
+</style>
 </head>
-<body>
-
-  <div class="gid28-app" id="gid28App">
-
-    <!-- ======================================================================
-         1. HEADER STICKY BLANCO (.gid28-header) CON LOGO OFICIAL
-         NOTA ELEMENTOR: Si conservas el menú nativo de tu tema WordPress,
-         puedes omitir este bloque <header>...</header> al pegar en Elementor.
-         ====================================================================== -->
-    <header class="gid28-header" id="gid28Header">
-      <div class="gid28-container gid28-nav-inner">
-        <a href="/index.html" class="gid28-brand" aria-label="The Gideons International Venezuela">
-          <!-- Reemplazar SVG por <img src="URL/Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-          <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-            <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-            <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-            <!-- Llama naranja-roja -->
-            <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-            <!-- Cántaro blanco clásico de Gedeón con dos asas -->
-            <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-            <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <!-- Tipografía oficial apilada -->
-            <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-            <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-          </svg>
-        </a>
-
-        <nav class="gid28-nav-links" aria-label="Navegación principal">
-          <a href="/index.html" class="gid28-nav-link">Inicio</a>
-          <a href="/registro/" class="gid28-nav-link">Registro</a>
-          <a href="/ubicacion/" class="gid28-nav-link">Ubicación</a>
-          <a href="#" class="gid28-nav-link is-active">Aspectos Destacados</a>
-          <a href="/jovenes/" class="gid28-nav-link">Jóvenes</a>
-          <a href="/recursos/" class="gid28-nav-link">Recursos</a>
-        </nav>
-
-        <div class="gid28-nav-actions">
-          <a href="/registro/" class="gid28-btn gid28-btn-cta gid28-nav-cta">Inscribirse</a>
-          <button type="button" class="gid28-burger" id="gid28Burger" aria-label="Abrir menú de navegación" aria-expanded="false">
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="gid28-mobile-drawer" id="gid28MobileDrawer" aria-hidden="true">
-        <ul class="gid28-mobile-list">
-          <li><a href="/index.html">Inicio</a></li>
-          <li><a href="/registro/">Registro</a></li>
-          <li><a href="/ubicacion/">Ubicación</a></li>
-          <li><a href="#" class="is-active">Aspectos Destacados</a></li>
-          <li><a href="/jovenes/">Jóvenes</a></li>
-          <li><a href="/recursos/">Recursos</a></li>
+<body>  <header class="gid28-header">
+    <div class="gid28-header-inner">
+      <a href="index.html" class="gid28-logo" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <button class="gid28-menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menú ☰</button>
+      <nav aria-label="Navegación principal">
+        <ul class="gid28-nav" id="mainNav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ubicacion.html">Ubicación</a></li>
+          <li><a href="aspectos-destacados.html" class="active">Aspectos Destacados</a></li>
+          <li><a href="jovenes.html">Jóvenes</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="registro.html" class="gid28-btn-cta">Inscribirse</a></li>
         </ul>
-        <a href="/registro/" class="gid28-btn gid28-btn-cta" style="width:100%;">Inscribirse</a>
-      </div>
-    </header>
-
-    <!-- ======================================================================
-         2. HERO CENTRADO EN #003946 — SIN ETIQUETA SUPERIOR
-         ====================================================================== -->
+      </nav>
+    </div>
+  </header>
+  <main>
     <section class="gid28-hero">
-      <div class="gid28-hero-bg" aria-hidden="true"></div>
       <div class="gid28-hero-inner">
-        <h1 class="gid28-hero-title gid28-reveal">Aspectos <span>Destacados</span></h1>
-        <p class="gid28-hero-sub gid28-reveal">
-          La Conferencia Nacional es un tiempo diseñado para renovar nuestra fe, fortalecer la hermandad y equiparnos para llevar la Palabra de Dios con excelencia en cada comunidad.
+        <h1>Aspectos <span>Destacados</span></h1>
+        <p class="gid28-hero-desc">
+          Descubre los momentos espirituales, formativos y fraternales que darán vida a nuestra Conferencia Nacional en Caracas.
         </p>
-        <div class="gid28-hero-actions gid28-reveal">
-          <a href="#pilares" class="gid28-btn gid28-btn-cta">Explorar Pilares</a>
-          <a href="/registro/" class="gid28-btn gid28-btn-outline-light">Ir al Registro</a>
+        <div class="gid28-hero-actions">
+          <a href="#pilares" class="gid28-btn-cta">Explorar Pilares</a>
+          <a href="registro.html" class="gid28-btn-outline-light">Inscribirme Ahora</a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         3. BARRA DE FILTROS INTERACTIVOS PEGAJOSA SOBRE #FFFFFF
-         ====================================================================== -->
-    <div class="gid28-filter-band" id="pilares">
-      <div class="gid28-container">
-        <div class="gid28-filter-bar" role="tablist" aria-label="Filtrar los 5 pilares">
-          <button type="button" class="gid28-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
-          <button type="button" class="gid28-filter-btn" data-filter="companerismo" role="tab" aria-selected="false">Compañerismo</button>
-          <button type="button" class="gid28-filter-btn" data-filter="inspiracion" role="tab" aria-selected="false">Inspiración</button>
-          <button type="button" class="gid28-filter-btn" data-filter="capacitacion" role="tab" aria-selected="false">Capacitación</button>
-          <button type="button" class="gid28-filter-btn" data-filter="musica" role="tab" aria-selected="false">Música Especial</button>
-          <button type="button" class="gid28-filter-btn" data-filter="oracion" role="tab" aria-selected="false">Oración</button>
+    <div class="gid28-toolbar-wrap">
+      <div class="gid28-toolbar">
+        <div class="gid28-filters" role="tablist">
+          <button class="gid28-filter-btn active" data-pfilter="all" type="button">Todos</button>
+          <button class="gid28-filter-btn" data-pfilter="companerismo" type="button">Compañerismo</button>
+          <button class="gid28-filter-btn" data-pfilter="inspiracion" type="button">Inspiración</button>
+          <button class="gid28-filter-btn" data-pfilter="capacitacion" type="button">Capacitación</button>
+          <button class="gid28-filter-btn" data-pfilter="musica" type="button">Música Especial</button>
+          <button class="gid28-filter-btn" data-pfilter="oracion" type="button">Oración</button>
         </div>
       </div>
     </div>
 
-    <!-- ======================================================================
-         4. 5 BLOQUES EDITORIALES ALTERNADOS (#FFFFFF y #F5F7F8)
-         ====================================================================== -->
-    <div id="gid28PillarsContainer">
-
-      <!-- 01. COMPAÑERISMO (Fondo #FFFFFF | Texto Izquierda / Visual Derecha) -->
-      <section class="gid28-pillar-band" data-pillar="companerismo">
-        <div class="gid28-container">
-          <div class="gid28-pillar-grid">
-            <div class="gid28-pillar-content gid28-reveal">
-              <div class="gid28-pillar-num-row">
-                <span class="gid28-pillar-num">01</span>
-                <span class="gid28-eyebrow">Unidad Fraternal</span>
-              </div>
-              <h3>Compañerismo</h3>
-              <p>
-                Un espacio genuino para reencontrarse con hermanos de todo el país, celebrar juntos el fruto del servicio constante y fortalecer los lazos que nos unen como una sola familia ministerial.
-              </p>
-              <p>
-                A lo largo de la conferencia compartiremos testimonios de campo, intercambiaremos buenas prácticas entre campamentos y forjaremos relaciones duraderas de apoyo mutuo para superar juntos cada desafío.
-              </p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag">Conexión nacional</span>
-                <span class="gid28-tag">Intercambio de experiencias</span>
-                <span class="gid28-tag">Hermandad</span>
-              </div>
-            </div>
-
-            <div class="gid28-pillar-visual gid28-reveal">
-              <div class="gid28-visual-card">
-                <!-- Reemplazar por <img> de WordPress -->
-                <div class="gid28-visual-frame" aria-label="Ilustración editorial de Compañerismo">
-                  <div class="gid28-visual-svg-wrap" aria-hidden="true">
-                    <svg viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <circle cx="80" cy="65" r="36" stroke="#ffcf67" stroke-width="1.6" fill="rgba(248,153,32,0.12)"/>
-                      <circle cx="120" cy="65" r="36" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.6" fill="rgba(20,106,125,0.28)"/>
-                      <circle cx="160" cy="65" r="36" stroke="#ffcf67" stroke-width="1.6" fill="rgba(248,153,32,0.12)"/>
-                      <circle cx="120" cy="65" r="6.5" fill="#f89920"/>
-                      <line x1="28" y1="65" x2="212" y2="65" stroke="#ffcf67" stroke-opacity="0.32" stroke-dasharray="4 5"/>
-                    </svg>
-                  </div>
-                  <div class="gid28-visual-footer">
-                    <span>Pilar 01</span>
-                    <span class="gid28-warm-txt">Hermandad Nacional</span>
-                  </div>
-                </div>
-              </div>
+    <section class="gid28-section" id="pilares">
+      <div class="gid28-container">
+        <article class="gid28-pillar-row pillar-item" data-pcat="companerismo">
+          <div class="gid28-pillar-media">
+            <!-- Reemplazar por <img> real en assets/img/ -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g_comp" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#003946"/><stop offset="100%" stop-color="#146a7d"/></linearGradient></defs>
+      <rect width="800" height="500" fill="url(#g_comp)"/>
+      <circle cx="650" cy="120" r="140" fill="#ffcf67" opacity="0.14"/>
+      <circle cx="140" cy="390" r="120" fill="#FFFFFF" opacity="0.08"/>
+      <rect x="64" y="320" width="90" height="6" rx="3" fill="#f89920"/>
+      <text x="64" y="376" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="38" font-weight="800">Compañerismo</text>
+      <text x="64" y="418" fill="#ffcf67" font-family="Saira, sans-serif" font-size="20" font-weight="600" letter-spacing="2">HERMANDAD EN TODA VENEZUELA</text>
+    </svg>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Pilar 01</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Compañerismo que renueva fuerzas</h2>
+            <p style="color: var(--gid-muted);">El reencuentro entre Gedeones, Auxiliares y familias de cada región del país es el corazón de nuestra conferencia. Comparte mesas, historias de fe y alianzas de servicio entre campamentos.</p>
+            <div class="gid28-tag-row">
+              <span class="gid28-tag">Banquete Nacional</span>
+              <span class="gid28-tag">Almuerzo de Auxiliares</span>
+              <span class="gid28-tag">Encuentro de Campamentos</span>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <!-- 02. INSPIRACIÓN (Fondo #F5F7F8 | Visual Izquierda / Texto Derecha) -->
-      <section class="gid28-pillar-band is-alt is-reversed" data-pillar="inspiracion">
-        <div class="gid28-container">
-          <div class="gid28-pillar-grid">
-            <div class="gid28-pillar-content gid28-reveal">
-              <div class="gid28-pillar-num-row">
-                <span class="gid28-pillar-num">02</span>
-                <span class="gid28-eyebrow">Palabra y Testimonio</span>
-              </div>
-              <h3>Inspiración</h3>
-              <p>
-                Escucharemos historias reales de vidas transformadas al recibir las Escrituras en momentos decisivos, recordándonos por qué cada ejemplar entregado tiene un valor eterno.
-              </p>
-              <p>
-                Nuestras sesiones plenarias contarán con mensajes centrales llenos de sabiduría bíblica que renuevan el entusiasmo, fortalecen la fe y avivan el llamado a servir con propósito en cada comunidad.
-              </p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag">Testimonios reales</span>
-                <span class="gid28-tag">Mensajes centrales</span>
-                <span class="gid28-tag">Renovación espiritual</span>
-              </div>
-            </div>
-
-            <div class="gid28-pillar-visual gid28-reveal">
-              <div class="gid28-visual-card">
-                <!-- Reemplazar por <img> de WordPress -->
-                <div class="gid28-visual-frame" aria-label="Ilustración editorial de Inspiración">
-                  <div class="gid28-visual-svg-wrap" aria-hidden="true">
-                    <svg viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M120 22C127 33 131 41 127 51C124 56 116 56 113 51C109 41 113 33 120 22Z" fill="#f89920"/>
-                      <path d="M56 76C78 67 100 69 120 82C140 69 162 67 184 76V106C162 97 140 99 120 112C100 99 78 97 56 106V76Z" stroke="#FFFFFF" stroke-width="1.6" fill="rgba(20,106,125,0.32)"/>
-                      <line x1="120" y1="82" x2="120" y2="112" stroke="#ffcf67" stroke-width="1.8"/>
-                      <line x1="120" y1="8" x2="120" y2="16" stroke="#ffcf67" stroke-width="1.5" stroke-linecap="round"/>
-                      <line x1="92" y1="24" x2="98" y2="30" stroke="#ffcf67" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
-                      <line x1="148" y1="24" x2="142" y2="30" stroke="#ffcf67" stroke-opacity="0.7" stroke-width="1.5" stroke-linecap="round"/>
-                    </svg>
-                  </div>
-                  <div class="gid28-visual-footer">
-                    <span>Pilar 02</span>
-                    <span class="gid28-warm-txt">Palabra y Testimonio</span>
-                  </div>
-                </div>
-              </div>
+        <article class="gid28-pillar-row reverse pillar-item" data-pcat="inspiracion">
+          <div class="gid28-pillar-media">
+            <!-- Reemplazar por <img> real -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g_insp" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#59042a"/><stop offset="100%" stop-color="#003946"/></linearGradient></defs>
+      <rect width="800" height="500" fill="url(#g_insp)"/>
+      <circle cx="650" cy="120" r="140" fill="#ffcf67" opacity="0.14"/>
+      <circle cx="140" cy="390" r="120" fill="#FFFFFF" opacity="0.08"/>
+      <rect x="64" y="320" width="90" height="6" rx="3" fill="#f89920"/>
+      <text x="64" y="376" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="38" font-weight="800">Inspiración</text>
+      <text x="64" y="418" fill="#ffcf67" font-family="Saira, sans-serif" font-size="20" font-weight="600" letter-spacing="2">TESTIMONIOS Y PALABRA VIVA</text>
+    </svg>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Pilar 02</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Inspiración y testimonios de impacto</h2>
+            <p style="color: var(--gid-muted);">Escucha predicaciones centradas en las Escrituras y testimonios reales de vidas alcanzadas por un Nuevo Testamento entregado en el momento oportuno.</p>
+            <div class="gid28-tag-row">
+              <span class="gid28-tag">Plenarias Nocturnas</span>
+              <span class="gid28-tag">Invitados Internacionales</span>
+              <span class="gid28-tag">Testimonios de Fe</span>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <!-- 03. CAPACITACIÓN (Fondo #FFFFFF | Texto Izquierda / Visual Derecha) -->
-      <section class="gid28-pillar-band" data-pillar="capacitacion">
-        <div class="gid28-container">
-          <div class="gid28-pillar-grid">
-            <div class="gid28-pillar-content gid28-reveal">
-              <div class="gid28-pillar-num-row">
-                <span class="gid28-pillar-num">03</span>
-                <span class="gid28-eyebrow">Excelencia Ministerial</span>
-              </div>
-              <h3>Capacitación</h3>
-              <p>
-                Sesiones prácticas y talleres enfocados en fortalecer el liderazgo local, perfeccionar la planificación de distribuciones y potenciar el trabajo colaborativo con las iglesias de cada ciudad.
-              </p>
-              <p>
-                Cada participante recibirá herramientas actualizadas, orientación ministerial y recursos prácticos que impulsan el crecimiento personal y la efectividad de su campamento durante todo el año.
-              </p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag">Talleres prácticos</span>
-                <span class="gid28-tag">Liderazgo</span>
-                <span class="gid28-tag">Crecimiento ministerial</span>
-              </div>
-            </div>
-
-            <div class="gid28-pillar-visual gid28-reveal">
-              <div class="gid28-visual-card">
-                <!-- Reemplazar por <img> de WordPress -->
-                <div class="gid28-visual-frame" aria-label="Ilustración editorial de Capacitación">
-                  <div class="gid28-visual-svg-wrap" aria-hidden="true">
-                    <svg viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <rect x="46" y="24" width="148" height="82" rx="10" stroke="#FFFFFF" stroke-opacity="0.7" stroke-width="1.6" fill="rgba(255,255,255,0.05)"/>
-                      <path d="M72 82L100 58L124 72L166 40" stroke="#f89920" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                      <polyline points="152 40 166 40 166 54" stroke="#f89920" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
-                      <circle cx="72" cy="82" r="4" fill="#ffcf67"/>
-                      <circle cx="100" cy="58" r="4" fill="#ffcf67"/>
-                      <circle cx="124" cy="72" r="4" fill="#ffcf67"/>
-                    </svg>
-                  </div>
-                  <div class="gid28-visual-footer">
-                    <span>Pilar 03</span>
-                    <span class="gid28-warm-txt">Formación Práctica</span>
-                  </div>
-                </div>
-              </div>
+        <article class="gid28-pillar-row pillar-item" data-pcat="capacitacion">
+          <div class="gid28-pillar-media">
+            <!-- Reemplazar por <img> real -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g_cap" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#146a7d"/><stop offset="100%" stop-color="#003946"/></linearGradient></defs>
+      <rect width="800" height="500" fill="url(#g_cap)"/>
+      <circle cx="650" cy="120" r="140" fill="#ffcf67" opacity="0.14"/>
+      <circle cx="140" cy="390" r="120" fill="#FFFFFF" opacity="0.08"/>
+      <rect x="64" y="320" width="90" height="6" rx="3" fill="#f89920"/>
+      <text x="64" y="376" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="38" font-weight="800">Capacitación</text>
+      <text x="64" y="418" fill="#ffcf67" font-family="Saira, sans-serif" font-size="20" font-weight="600" letter-spacing="2">EXCELENCIA EN EL SERVICIO</text>
+    </svg>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Pilar 03</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Capacitación práctica para campamentos</h2>
+            <p style="color: var(--gid-muted);">Sesiones prácticas para presidentes, secretarios, tesoreros y miembros activos enfocadas en distribución estratégica de Escrituras, membresía y relación con iglesias.</p>
+            <div class="gid28-tag-row">
+              <span class="gid28-tag">Liderazgo Local</span>
+              <span class="gid28-tag">Distribución Efectiva</span>
+              <span class="gid28-tag">Testimonio Personal</span>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <!-- 04. MÚSICA ESPECIAL (Fondo #F5F7F8 | Visual Izquierda / Texto Derecha) -->
-      <section class="gid28-pillar-band is-alt is-reversed" data-pillar="musica">
-        <div class="gid28-container">
-          <div class="gid28-pillar-grid">
-            <div class="gid28-pillar-content gid28-reveal">
-              <div class="gid28-pillar-num-row">
-                <span class="gid28-pillar-num">04</span>
-                <span class="gid28-eyebrow">Alabanza Congregacional</span>
-              </div>
-              <h3>Música Especial</h3>
-              <p>
-                Momentos especialmente preparados para la alabanza y adoración que elevan el espíritu, disponen el corazón para la Palabra y nos unen en una misma expresión de gratitud hacia Dios.
-              </p>
-              <p>
-                Integraremos himnos tradicionales y arreglos contemporáneos junto a coros e invitados especiales, creando una atmósfera de reverencia, gozo y celebración congregacional en cada jornada.
-              </p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag">Himnos y adoración</span>
-                <span class="gid28-tag">Coros e invitados</span>
-                <span class="gid28-tag">Ambiente de gratitud</span>
-              </div>
-            </div>
-
-            <div class="gid28-pillar-visual gid28-reveal">
-              <div class="gid28-visual-card">
-                <!-- Reemplazar por <img> de WordPress -->
-                <div class="gid28-visual-frame" aria-label="Ilustración editorial de Música Especial">
-                  <div class="gid28-visual-svg-wrap" aria-hidden="true">
-                    <svg viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <path d="M36 74C60 48 88 100 120 65C152 30 180 82 204 56" stroke="#ffcf67" stroke-width="1.8" stroke-linecap="round"/>
-                      <path d="M36 86C62 60 90 108 120 76C150 44 178 92 204 68" stroke="#FFFFFF" stroke-opacity="0.38" stroke-width="1.3" stroke-linecap="round"/>
-                      <path d="M110 88V44L146 35V79" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-                      <circle cx="104" cy="88" r="6.5" fill="#f89920"/>
-                      <circle cx="140" cy="79" r="6.5" fill="#f89920"/>
-                    </svg>
-                  </div>
-                  <div class="gid28-visual-footer">
-                    <span>Pilar 04</span>
-                    <span class="gid28-warm-txt">Alabanza y Adoración</span>
-                  </div>
-                </div>
-              </div>
+        <article class="gid28-pillar-row reverse pillar-item" data-pcat="musica">
+          <div class="gid28-pillar-media">
+            <!-- Reemplazar por <img> real -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g_mus" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#002730"/><stop offset="100%" stop-color="#59042a"/></linearGradient></defs>
+      <rect width="800" height="500" fill="url(#g_mus)"/>
+      <circle cx="650" cy="120" r="140" fill="#ffcf67" opacity="0.14"/>
+      <circle cx="140" cy="390" r="120" fill="#FFFFFF" opacity="0.08"/>
+      <rect x="64" y="320" width="90" height="6" rx="3" fill="#f89920"/>
+      <text x="64" y="376" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="38" font-weight="800">Música Especial</text>
+      <text x="64" y="418" fill="#ffcf67" font-family="Saira, sans-serif" font-size="20" font-weight="600" letter-spacing="2">ADORACIÓN CONGREGACIONAL</text>
+    </svg>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Pilar 04</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Música especial y alabanza en unidad</h2>
+            <p style="color: var(--gid-muted);">Coros invitados, himnos emblemáticos y participaciones musicales preparadas para dirigir a toda la asamblea en un espíritu de reverencia y gratitud.</p>
+            <div class="gid28-tag-row">
+              <span class="gid28-tag">Himnos Clásicos</span>
+              <span class="gid28-tag">Participación Coral</span>
+              <span class="gid28-tag">Noche de Gala</span>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
 
-      <!-- 05. ORACIÓN (Fondo #FFFFFF | Texto Izquierda / Visual Derecha) -->
-      <section class="gid28-pillar-band" data-pillar="oracion">
-        <div class="gid28-container">
-          <div class="gid28-pillar-grid">
-            <div class="gid28-pillar-content gid28-reveal">
-              <div class="gid28-pillar-num-row">
-                <span class="gid28-pillar-num">05</span>
-                <span class="gid28-eyebrow">Fundamento Espiritual</span>
-              </div>
-              <h3>Oración</h3>
-              <p>
-                La oración es el fundamento de toda la conferencia y la fuerza que sostiene cada paso del ministerio. Reservaremos tiempos dedicados a la intercesión individual y colectiva en completa dependencia de Dios.
-              </p>
-              <p>
-                Uniremos nuestras voces en un solo clamor por las familias, las iglesias colaboradoras, los campamentos en todo el territorio y la obra de The Gideons International en Venezuela y el mundo.
-              </p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag">Clamor unido</span>
-                <span class="gid28-tag">Intercesión por campamentos</span>
-                <span class="gid28-tag">Dirección divina</span>
-              </div>
-            </div>
-
-            <div class="gid28-pillar-visual gid28-reveal">
-              <div class="gid28-visual-card">
-                <!-- Reemplazar por <img> de WordPress -->
-                <div class="gid28-visual-frame" aria-label="Ilustración editorial de Oración">
-                  <div class="gid28-visual-svg-wrap" aria-hidden="true">
-                    <svg viewBox="0 0 240 130" fill="none" xmlns="http://www.w3.org/2000/svg">
-                      <circle cx="120" cy="65" r="46" stroke="#ffcf67" stroke-opacity="0.35" stroke-width="1.3" stroke-dasharray="4 6"/>
-                      <circle cx="120" cy="65" r="30" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.5"/>
-                      <circle cx="120" cy="65" r="15" fill="rgba(248,153,32,0.22)" stroke="#f89920" stroke-width="1.8"/>
-                      <line x1="120" y1="12" x2="120" y2="118" stroke="#ffcf67" stroke-opacity="0.45" stroke-width="1.2"/>
-                      <line x1="66" y1="65" x2="174" y2="65" stroke="#ffcf67" stroke-opacity="0.45" stroke-width="1.2"/>
-                      <circle cx="120" cy="65" r="4.5" fill="#FFFFFF"/>
-                    </svg>
-                  </div>
-                  <div class="gid28-visual-footer">
-                    <span>Pilar 05</span>
-                    <span class="gid28-warm-txt">Intercesión Unida</span>
-                  </div>
-                </div>
-              </div>
+        <article class="gid28-pillar-row pillar-item" data-pcat="oracion">
+          <div class="gid28-pillar-media">
+            <!-- Reemplazar por <img> real -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+      <defs><linearGradient id="g_ora" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#003946"/><stop offset="100%" stop-color="#0b5060"/></linearGradient></defs>
+      <rect width="800" height="500" fill="url(#g_ora)"/>
+      <circle cx="650" cy="120" r="140" fill="#ffcf67" opacity="0.14"/>
+      <circle cx="140" cy="390" r="120" fill="#FFFFFF" opacity="0.08"/>
+      <rect x="64" y="320" width="90" height="6" rx="3" fill="#f89920"/>
+      <text x="64" y="376" fill="#FFFFFF" font-family="Montserrat, sans-serif" font-size="38" font-weight="800">Oración</text>
+      <text x="64" y="418" fill="#ffcf67" font-family="Saira, sans-serif" font-size="20" font-weight="600" letter-spacing="2">CLAMOR POR VENEZUELA</text>
+    </svg>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Pilar 05</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Oración constante y devocionales</h2>
+            <p style="color: var(--gid-muted);">Cada jornada comienza y cierra delante de Dios, intercediendo por nuestra nación, por los pastores aliados y por cada ejemplar de la Palabra que llegará a nuevas manos.</p>
+            <div class="gid28-tag-row">
+              <span class="gid28-tag">Desayunos de Oración</span>
+              <span class="gid28-tag">Sala de Intercesión</span>
+              <span class="gid28-tag">Clausura Nacional</span>
             </div>
           </div>
-        </div>
-      </section>
+        </article>
+      </div>
+    </section>
 
+    <section class="gid28-quote-band">
+      <div class="gid28-quote-inner">
+        <p class="gid28-quote-text">“Así será mi palabra que sale de mi boca; no volverá a mí vacía, sino que hará lo que yo quiero, y será prosperada en aquello para que la envié.”</p>
+        <div class="gid28-quote-ref">Isaías 55:11 · Visión que nos impulsa</div>
+      </div>
+    </section>
+
+    <section class="gid28-section gid28-section-alt">
+      <div class="gid28-container">
+        <div class="gid28-section-head centered">
+          <div class="gid28-eyebrow">Estructura del Evento</div>
+          <h2>Tres días con propósito</h2>
+          <p>Una agenda equilibrada para aprovechar al máximo cada mañana, tarde y noche en Caracas.</p>
+        </div>
+        <div class="gid28-grid-3">
+          <article class="gid28-card">
+            <span class="gid28-badge">Día 1</span>
+            <h3>Bienvenida y Apertura</h3>
+            <p>Acreditación oficial, encuentro de delegaciones, apertura solemne y primera sesión plenaria de inspiración.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-orange">Día 2</span>
+            <h3>Capacitación y Banquete</h3>
+            <p>Talleres simultáneos, almuerzo de Auxiliares, salidas juveniles y noche especial de testimonios y banquete.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-burgundy">Día 3</span>
+            <h3>Comisión y Clausura</h3>
+            <p>Oración nacional por Venezuela, reconocimiento a campamentos y envío renovado para el nuevo año ministerial.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gid28-cta-band">
+      <div class="gid28-cta-inner">
+        <h2>Forma parte de cada momento especial</h2>
+        <p>Asegura tu inscripción hoy y comparte esta experiencia junto a tu campamento y familia.</p>
+        <div class="gid28-hero-actions">
+          <a href="registro.html" class="gid28-btn-cta">Registrarme Ahora</a>
+          <a href="jovenes.html" class="gid28-btn-outline-light">Conocer Programa Juvenil</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="gid28-footer">
+    <div class="gid28-footer-inner">
+      <a href="index.html" class="gid28-footer-logo-wrap" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <ul class="gid28-footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+        <li><a href="jovenes.html">Jóvenes</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="registro.html">Registro y Pagos</a></li>
+      </ul>
     </div>
+    <div class="gid28-footer-bottom">
+      <span>© 2028 The Gideons International — Venezuela. Todos los derechos reservados.</span>
+      <span>Caracas, Venezuela · Conferencia Nacional</span>
+    </div>
+  </footer>
 
-    <!-- ======================================================================
-         5. BANDA EDITORIAL DE REFLEXIÓN (#003946 + CRIMSON PRO ITÁLICA)
-         ====================================================================== -->
-    <section class="gid28-reflection" aria-label="Reflexión institucional">
-      <div class="gid28-container gid28-reflection-inner gid28-reveal">
-        <div class="gid28-warm-rule" aria-hidden="true"></div>
-        <blockquote class="gid28-reflection-quote">
-          “Un espacio para agradecer a Dios por Su fidelidad, fortalecer nuestra unidad como campamentos y prepararnos juntos para los desafíos que vienen.”
-        </blockquote>
-        <div class="gid28-warm-rule" aria-hidden="true"></div>
-        <div class="gid28-reflection-caption">The Gideons International Venezuela</div>
-      </div>
-    </section>
+  <div class="gid28-toast" id="gidToast" role="status" aria-live="polite"></div>
 
-    <!-- ======================================================================
-         6. SECCIÓN "TRES DÍAS CON PROPÓSITO" (SOBRE #F5F7F8)
-         ====================================================================== -->
-    <section class="gid28-days-sec" id="tres-dias">
-      <div class="gid28-container">
-        <div class="gid28-days-header gid28-reveal">
-          <span class="gid28-eyebrow gid28-eyebrow-teal">Estructura del Encuentro</span>
-          <h2 class="gid28-h2">Tres días con propósito</h2>
-          <p>
-            Cada jornada integra armoniosamente nuestros cinco pilares para ofrecer una experiencia transformadora de principio a fin.
-          </p>
-        </div>
-
-        <div class="gid28-days-grid">
-          <article class="gid28-day-card gid28-reveal">
-            <div>
-              <span class="gid28-day-badge">Día 1</span>
-              <h3>Apertura y Compañerismo</h3>
-              <p>
-                Recepción de delegaciones nacionales, acreditación, tiempos iniciales de reencuentro entre campamentos y sesión inaugural con alabanza especial y mensaje de apertura.
-              </p>
-            </div>
-            <div class="gid28-day-pillars">Compañerismo · Música Especial · Inspiración</div>
-          </article>
-
-          <article class="gid28-day-card gid28-reveal">
-            <div>
-              <span class="gid28-day-badge">Día 2</span>
-              <h3>Capacitación y Visión</h3>
-              <p>
-                Talleres prácticos de liderazgo y distribución, paneles de testimonios reales del campo ministerial y nuestra tradicional cena de confraternidad nacional.
-              </p>
-            </div>
-            <div class="gid28-day-pillars">Capacitación · Inspiración · Compañerismo</div>
-          </article>
-
-          <article class="gid28-day-card gid28-reveal">
-            <div>
-              <span class="gid28-day-badge">Día 3</span>
-              <h3>Envío y Celebración</h3>
-              <p>
-                Jornada de clausura centrada en la intercesión unida por Venezuela, adoración congregacional y envío renovado de cada campamento a su labor local.
-              </p>
-            </div>
-            <div class="gid28-day-pillars">Oración · Música Especial · Misión</div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         7. CTA FINAL LIMPIO SOBRE #FFFFFF (SIN FECHAS ESPECÍFICAS)
-         ====================================================================== -->
-    <section class="gid28-cta-sec">
-      <div class="gid28-container">
-        <div class="gid28-cta-box gid28-reveal">
-          <h2>¿Listo para ser parte de esta experiencia?</h2>
-          <p>
-            Asegura tu participación y acompáñanos en este encuentro de fe, capacitación y compañerismo junto a tu campamento.
-          </p>
-          <div class="gid28-cta-actions">
-            <a href="/registro/" class="gid28-btn gid28-btn-cta">Completar Registro</a>
-            <a href="/ubicacion/" class="gid28-btn gid28-btn-petrol">Ver Ubicación y Hoteles</a>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         8. FOOTER INSTITUCIONAL (#003946) CON LOGO EN CONTENEDOR BLANCO REDONDEADO
-         ====================================================================== -->
-    <footer class="gid28-footer">
-      <div class="gid28-container">
-        <div class="gid28-footer-grid">
-          <div>
-            <a href="/index.html" class="gid28-footer-logo-box" aria-label="The Gideons International Venezuela">
-              <!-- Reemplazar SVG por <img src="URL/Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-              <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-                <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-                <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-                <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-                <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-                <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-                <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-                <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-                <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-              </svg>
-            </a>
-            <p style="margin-top:16px;max-width:310px;color:rgba(255,255,255,0.84);">
-              Unidos en compañerismo, capacitación y servicio para seguir compartiendo la Palabra de Dios en toda Venezuela.
-            </p>
-          </div>
-
-          <div>
-            <h4>Navegación</h4>
-            <ul class="gid28-footer-links">
-              <li><a href="/index.html">Inicio</a></li>
-              <li><a href="/ubicacion/">Ubicación y Hospedaje</a></li>
-              <li><a href="#pilares">Aspectos Destacados</a></li>
-              <li><a href="/jovenes/">Programa Juvenil</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4>Participación</h4>
-            <ul class="gid28-footer-links">
-              <li><a href="/registro/">Registro Nacional</a></li>
-              <li><a href="/reservaciones/">Reservaciones</a></li>
-              <li><a href="/pagos-aportes/">Pagos y Aportes</a></li>
-              <li><a href="/recursos/">Centro de Recursos</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="gid28-footer-bottom">
-          <span>© The Gideons International Venezuela. Todos los derechos reservados.</span>
-          <span>Aspectos Destacados · Conferencia Nacional</span>
-        </div>
-      </div>
-    </footer>
-
-  </div>
-
-  <!-- ========================================================================
-       JAVASCRIPT VANILLA EN IIFE (SIN MÓDULOS ES, AISLAMIENTO CON TRY/CATCH)
-       ======================================================================== -->
   <script>
-    (function () {
-      'use strict';
-
-      /**
-       * Ejecuta cada módulo aislado para evitar errores en cascada dentro de WordPress.
-       */
-      function safe(fn, name) {
-        try {
-          fn();
-        } catch (err) {
-          if (window.console && console.warn) {
-            console.warn('[GID28 Aspectos] Error en ' + name + ':', err);
-          }
-        }
+    (function() {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
       }
-
-      /* 1. Header sticky con sombra en scroll y menú hamburguesa móvil */
-      function initHeader() {
-        var header = document.getElementById('gid28Header');
-        var burger = document.getElementById('gid28Burger');
-        var drawer = document.getElementById('gid28MobileDrawer');
-
-        if (header) {
-          window.addEventListener('scroll', function () {
-            header.classList.toggle('is-scrolled', window.scrollY > 18);
-          }, { passive: true });
-        }
-
-        if (burger && drawer) {
-          burger.addEventListener('click', function () {
-            var isOpen = drawer.classList.toggle('is-open');
-            burger.classList.toggle('is-open', isOpen);
-            burger.setAttribute('aria-expanded', String(isOpen));
-            drawer.setAttribute('aria-hidden', String(!isOpen));
-          });
-
-          var links = drawer.querySelectorAll('a');
-          for (var i = 0; i < links.length; i++) {
-            links[i].addEventListener('click', function () {
-              drawer.classList.remove('is-open');
-              burger.classList.remove('is-open');
-              burger.setAttribute('aria-expanded', 'false');
-              drawer.setAttribute('aria-hidden', 'true');
-            });
-          }
-        }
-      }
-
-      /* 2. Scroll suave para anclas internas */
-      function initSmoothScroll() {
-        var anchors = document.querySelectorAll('.gid28-app a[href^="#"]');
-        for (var i = 0; i < anchors.length; i++) {
-          anchors[i].addEventListener('click', function (e) {
-            var href = this.getAttribute('href');
-            if (!href || href.length < 2) return;
-            var target = document.querySelector(href);
-            if (!target) return;
-            e.preventDefault();
-            var top = target.getBoundingClientRect().top + window.pageYOffset - 80;
-            window.scrollTo({ top: top, behavior: 'smooth' });
-          });
-        }
-      }
-
-      /* 3. Filtro interactivo de los 5 pilares editoriales */
-      function initPillarFilters() {
-        var buttons = document.querySelectorAll('.gid28-filter-btn');
-        var bands = document.querySelectorAll('#gid28PillarsContainer .gid28-pillar-band');
-        if (!buttons.length || !bands.length) return;
-
-        for (var i = 0; i < buttons.length; i++) {
-          buttons[i].addEventListener('click', function () {
-            var target = this.getAttribute('data-filter');
-
-            for (var j = 0; j < buttons.length; j++) {
-              buttons[j].classList.remove('is-active');
-              buttons[j].setAttribute('aria-selected', 'false');
-            }
-            this.classList.add('is-active');
-            this.setAttribute('aria-selected', 'true');
-
-            for (var k = 0; k < bands.length; k++) {
-              var band = bands[k];
-              var match = target === 'all' || band.getAttribute('data-pillar') === target;
-              band.classList.remove('is-entering');
-
-              if (match) {
-                band.classList.remove('is-hidden');
-                var reveals = band.querySelectorAll('.gid28-reveal');
-                for (var r = 0; r < reveals.length; r++) {
-                  reveals[r].classList.add('is-visible');
-                }
-                void band.offsetWidth;
-                band.classList.add('is-entering');
-              } else {
-                band.classList.add('is-hidden');
-              }
-            }
-          });
-        }
-      }
-
-      /* 4. Animaciones de entrada con IntersectionObserver (0.05) + fallback de 4s */
-      function initReveals() {
-        var root = document.getElementById('gid28App');
-        var items = document.querySelectorAll('.gid28-reveal');
-        if (!root || !items.length) return;
-
-        if ('IntersectionObserver' in window) {
-          root.classList.add('gid28-js-ready');
-          var observer = new IntersectionObserver(function (entries) {
-            for (var i = 0; i < entries.length; i++) {
-              if (entries[i].isIntersecting) {
-                entries[i].target.classList.add('is-visible');
-                observer.unobserve(entries[i].target);
-              }
-            }
-          }, { threshold: 0.05 });
-
-          for (var j = 0; j < items.length; j++) {
-            observer.observe(items[j]);
-          }
-        }
-
-        // Timeout de seguridad obligatorio de 4 segundos
-        setTimeout(function () {
-          for (var k = 0; k < items.length; k++) {
-            items[k].classList.add('is-visible');
-          }
-        }, 4000);
-      }
-
-      function boot() {
-        safe(initHeader, 'initHeader');
-        safe(initSmoothScroll, 'initSmoothScroll');
-        safe(initPillarFilters, 'initPillarFilters');
-        safe(initReveals, 'initReveals');
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
+      window.showToast = function(msg) {
+        const t = document.getElementById('gidToast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(window._gidToastTimer);
+        window._gidToastTimer = setTimeout(() => t.classList.remove('show'), 3600);
+      };
     })();
   </script>
+  
+  <script>
+    (function() {
+      const btns = document.querySelectorAll('[data-pfilter]');
+      const items = document.querySelectorAll('.pillar-item');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.pfilter;
+          items.forEach(item => {
+            item.style.display = (f === 'all' || item.dataset.pcat === f) ? 'grid' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+
 </body>
 </html>

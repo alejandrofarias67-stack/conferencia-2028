@@ -3,1908 +3,333 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Ubicación y Hospedaje en Caracas — The Gideons International Venezuela</title>
-
-  <!-- Google Fonts Oficiales: Montserrat (Gotham), Saira (Stratum 1) y Crimson Pro (Minion Pro) -->
+  <title>Ubicación y Hospedaje — Conferencia Nacional 2028 | The Gideons International Venezuela</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
   <style>
-    /* ==========================================================================
-       SISTEMA DE DISEÑO ENCAPSULADO (.gid28-app) — ELEMENTOR READY
-       Paleta institucional oficial sobre fondo blanco limpio, tipografía oficial
-       y logo de The Gideons International.
-       ========================================================================== */
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app {
-      /* Paleta Institucional Oficial */
-      --gid28-bg: #FFFFFF;
-      --gid28-bg-alt: #F5F7F8;
-      --gid28-primary: #003946;        /* Pantone 547 */
-      --gid28-primary-deep: #002730;
-      --gid28-teal: #146a7d;           /* Pantone 7713 */
-      --gid28-burgundy: #59042a;       /* Pantone 505 */
-      --gid28-cta: #f89920;            /* Pantone 2012 */
-      --gid28-cta-hover: #e08614;
-      --gid28-warm: #ffcf67;           /* Amarillo cálido */
-      --gid28-ink: #2c3e45;            /* Cuerpo de texto */
-      --gid28-muted: #82919c;          /* Textos secundarios */
-      --gid28-border: #c0cad0;         /* Divisores y bordes */
-      --gid28-border-soft: rgba(192, 202, 208, 0.6);
-      --gid28-border-dark: rgba(255, 255, 255, 0.12);
-
-      /* Tipografía Oficial */
-      --gid28-font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-      --gid28-font-display: 'Saira', 'Montserrat', sans-serif;
-      --gid28-font-serif: 'Crimson Pro', Georgia, serif;
-      --gid28-ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      color: var(--gid28-ink);
-      background-color: var(--gid28-bg);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      width: 100%;
-      overflow-x: hidden;
-    }
-
-    .gid28-app *,
-    .gid28-app *::before,
-    .gid28-app *::after {
-      box-sizing: border-box;
-    }
-
-    /* Tipografía base encapsulada con baja especificidad en márgenes */
-    .gid28-app :where(h1, h2) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      margin: 0;
-      letter-spacing: -0.025em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(h3, h4) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      margin: 0;
-      letter-spacing: -0.015em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app :where(p) {
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      line-height: 1.65;
-      margin: 0;
-      color: var(--gid28-ink);
-    }
-
-    .gid28-app :where(a) {
-      text-decoration: none;
-      color: inherit;
-    }
-
-    .gid28-app :where(button) {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      cursor: pointer;
-      border: none;
-      background: none;
-    }
-
-    .gid28-app :where(svg) {
-      display: block;
-      max-width: 100%;
-    }
-
-    .gid28-app .gid28-container {
-      width: 100%;
-      max-width: 1200px;
-      margin-inline: auto;
-      padding-inline: 24px;
-    }
-
-    /* Encabezados de sección */
-    .gid28-app .gid28-section-header {
-      text-align: center;
-      max-width: 700px;
-      margin: 0 auto 48px auto;
-    }
-
-    .gid28-app .gid28-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      font-family: var(--gid28-font-display);
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gid28-burgundy);
-      margin-bottom: 12px;
-    }
-
-    .gid28-app .gid28-eyebrow::before {
-      content: "";
-      width: 24px;
-      height: 2px;
-      background-color: currentColor;
-    }
-
-    .gid28-app .gid28-section-header .gid28-eyebrow::after {
-      content: "";
-      width: 24px;
-      height: 2px;
-      background-color: currentColor;
-    }
-
-    .gid28-app .gid28-eyebrow-teal {
-      color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-h2 {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      font-size: clamp(1.85rem, 3.2vw, 2.55rem);
-      line-height: 1.15;
-      color: var(--gid28-primary);
-      margin-bottom: 14px;
-    }
-
-    .gid28-app .gid28-editorial-sub {
-      font-family: var(--gid28-font-serif);
-      font-style: italic;
-      font-size: 19px;
-      line-height: 1.5;
-      color: var(--gid28-teal);
-      margin-bottom: 14px;
-    }
-
-    /* Animaciones de entrada seguras (respaldo garantizado) */
-    .gid28-app .gid28-reveal {
-      opacity: 1;
-      transform: translateY(0);
-      transition: opacity 0.65s var(--gid28-ease), transform 0.65s var(--gid28-ease);
-    }
-
-    .gid28-app.gid28-js-ready .gid28-reveal:not(.is-visible) {
-      opacity: 0;
-      transform: translateY(18px);
-    }
-
-    /* ==========================================================================
-       SISTEMA DE BOTONES CON CONTRASTE BLINDADO
-       ========================================================================== */
-    .gid28-app .gid28-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 13px 26px;
-      border-radius: 999px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      line-height: 1.2;
-      transition: transform 0.25s var(--gid28-ease), background-color 0.25s ease, border-color 0.25s ease, color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    /* Botón CTA Principal (#f89920 con texto #003946 en negrita) */
-    .gid28-app a.gid28-btn-cta,
-    .gid28-app a.gid28-btn-cta:visited,
-    .gid28-app .gid28-btn-cta {
-      background-color: var(--gid28-cta);
-      color: #003946 !important;
-      box-shadow: 0 10px 24px -10px rgba(248, 153, 32, 0.52);
-    }
-
-    .gid28-app a.gid28-btn-cta:hover,
-    .gid28-app .gid28-btn-cta:hover {
-      background-color: var(--gid28-cta-hover);
-      color: #003946 !important;
-      transform: translateY(-2px);
-      box-shadow: 0 14px 28px -10px rgba(224, 134, 20, 0.62);
-    }
-
-    /* Botón Outline Blanco (sobre fondos oscuros) */
-    .gid28-app a.gid28-btn-outline-light,
-    .gid28-app a.gid28-btn-outline-light:visited,
-    .gid28-app .gid28-btn-outline-light {
-      background-color: transparent;
-      color: #FFFFFF !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.65);
-    }
-
-    .gid28-app a.gid28-btn-outline-light:hover,
-    .gid28-app .gid28-btn-outline-light:hover {
-      background-color: rgba(20, 106, 125, 0.35);
-      border-color: var(--gid28-warm);
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    /* Botón Google Maps (#003946 -> #146a7d) — Texto e ícono ESTRICTAMENTE #FFFFFF !important */
-    .gid28-app a.gid28-btn-maps,
-    .gid28-app a.gid28-btn-maps:visited {
-      background-color: #003946;
-      color: #FFFFFF !important;
-      border: 1.5px solid #003946;
-      box-shadow: 0 10px 24px -12px rgba(0, 57, 70, 0.48);
-    }
-
-    .gid28-app a.gid28-btn-maps:hover,
-    .gid28-app a.gid28-btn-maps:focus {
-      background-color: #146a7d;
-      border-color: #146a7d;
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    .gid28-app a.gid28-btn-maps svg,
-    .gid28-app a.gid28-btn-maps:hover svg,
-    .gid28-app a.gid28-btn-maps:focus svg {
-      color: #FFFFFF !important;
-      stroke: #FFFFFF !important;
-      fill: none;
-    }
-
-    /* ==========================================================================
-       1. HEADER STICKY BLANCO (#FFFFFF) CON LOGO OFICIAL
-       ========================================================================== */
-    .gid28-app .gid28-header {
-      position: sticky;
-      top: 0;
-      z-index: 900;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid #c0cad0;
-      transition: box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-header.is-scrolled {
-      box-shadow: 0 10px 28px -14px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      min-height: 78px;
-    }
-
-    .gid28-app .gid28-brand {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-logo-svg {
-      height: 44px;
-      width: auto;
-      display: block;
-    }
-
-    .gid28-app .gid28-nav-links {
-      display: flex;
-      align-items: center;
-      gap: 22px;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link,
-    .gid28-app .gid28-header a.gid28-nav-link:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: #003946 !important;
-      padding: 6px 0;
-      position: relative;
-      transition: color 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 2.5px;
-      background-color: #f89920;
-      transform: scaleX(0);
-      transform-origin: right;
-      transition: transform 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active {
-      color: #146a7d !important;
-      font-weight: 700;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover::after,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active::after {
-      transform: scaleX(1);
-      transform-origin: left;
-    }
-
-    .gid28-app .gid28-nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-nav-cta {
-      padding: 10px 22px;
-    }
-
-    .gid28-app .gid28-burger {
-      display: none;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #c0cad0;
-      background-color: #F5F7F8;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .gid28-app .gid28-burger span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background-color: #003946;
-      transition: transform 0.25s ease;
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(1) {
-      transform: translateY(3.5px) rotate(45deg);
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(2) {
-      transform: translateY(-3.5px) rotate(-45deg);
-    }
-
-    .gid28-app .gid28-mobile-drawer {
-      display: none;
-      background-color: #FFFFFF;
-      border-top: 1px solid #c0cad0;
-      padding: 18px 24px 24px;
-      box-shadow: 0 18px 34px -16px rgba(0, 57, 70, 0.2);
-    }
-
-    .gid28-app .gid28-mobile-drawer.is-open {
-      display: block;
-    }
-
-    .gid28-app .gid28-mobile-list {
-      list-style: none;
-      margin: 0 0 18px;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-mobile-list a {
-      display: block;
-      padding: 12px 0;
-      font-family: var(--gid28-font-sans);
-      font-size: 14px;
-      font-weight: 700;
-      color: #003946 !important;
-      border-bottom: 1px solid rgba(192, 202, 208, 0.55);
-    }
-
-    .gid28-app .gid28-mobile-list a.is-active {
-      color: #146a7d !important;
-    }
-
-    /* ==========================================================================
-       2. HERO DE UBICACIÓN (.gid28-hero) — SIN ETIQUETA SUPERIOR
-       ========================================================================== */
-    .gid28-app .gid28-hero {
-      position: relative;
-      background: linear-gradient(155deg, #003946 0%, #002730 100%);
-      color: #FFFFFF;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hero-bg {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background-image:
-        radial-gradient(circle at 22% 24%, rgba(20, 106, 125, 0.45) 0%, transparent 50%),
-        radial-gradient(circle at 80% 24%, rgba(20, 106, 125, 0.3) 0%, transparent 46%),
-        radial-gradient(circle at 50% 96%, rgba(248, 153, 32, 0.12) 0%, transparent 48%),
-        linear-gradient(rgba(255, 255, 255, 0.035) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.035) 1px, transparent 1px);
-      background-size: auto, auto, auto, 48px 48px, 48px 48px;
-    }
-
-    .gid28-app .gid28-hero-inner {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      text-align: center;
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 120px 24px 96px;
-    }
-
-    .gid28-app h1.gid28-hero-title {
-      font-family: var(--gid28-font-sans);
-      font-weight: 900;
-      font-size: clamp(2.35rem, 5.2vw, 3.85rem);
-      line-height: 1.12;
-      color: #FFFFFF;
-      text-align: center;
-      margin: 0 !important;
-    }
-
-    .gid28-app h1.gid28-hero-title span {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app p.gid28-hero-sub {
-      text-align: center !important;
-      max-width: 680px;
-      width: 100%;
-      color: rgba(255, 255, 255, 0.9);
-      margin: 32px auto 44px auto !important;
-    }
-
-    .gid28-app .gid28-hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 16px;
-    }
-
-    /* ==========================================================================
-       3. SECCIÓN 1 — HOTEL SEDE OFICIAL (#hotel-sede — FONDO #FFFFFF)
-       ========================================================================== */
-    .gid28-app .gid28-sec-white {
-      background-color: #FFFFFF;
-      padding: 88px 0;
-    }
-
-    .gid28-app .gid28-sec-alt {
-      background-color: #F5F7F8;
-      padding: 84px 0;
-      border-top: 1px solid var(--gid28-border-soft);
-      border-bottom: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-featured-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 20px;
-      overflow: hidden;
-      box-shadow: 0 20px 50px -18px rgba(0, 57, 70, 0.12);
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-    }
-
-    .gid28-app .gid28-featured-visual {
-      position: relative;
-      background: linear-gradient(155deg, #002730 0%, #003946 52%, #146a7d 100%);
-      padding: 28px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-featured-visual::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 80% 18%, rgba(255, 207, 103, 0.22) 0%, transparent 56%);
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-float-badge {
-      position: relative;
-      z-index: 2;
-      align-self: flex-start;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 7px 16px;
-      border-radius: 999px;
-      background-color: var(--gid28-burgundy);
-      border: 1px solid rgba(255, 207, 103, 0.45);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-    }
-
-    .gid28-app .gid28-featured-svg-wrap {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      aspect-ratio: 16 / 10;
-      display: grid;
-      place-items: center;
-      margin: 18px auto;
-    }
-
-    .gid28-app .gid28-featured-svg-wrap svg {
-      width: 100%;
-      height: 100%;
-    }
-
-    .gid28-app .gid28-visual-footer {
-      position: relative;
-      z-index: 2;
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 14px;
-      border-top: 1px solid rgba(255, 255, 255, 0.16);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      color: rgba(255, 255, 255, 0.88);
-    }
-
-    .gid28-app .gid28-featured-content {
-      padding: 40px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-
-    .gid28-app .gid28-location-tag {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      font-family: var(--gid28-font-display);
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--gid28-teal);
-      margin-bottom: 10px;
-    }
-
-    .gid28-app .gid28-featured-title {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      font-size: clamp(1.65rem, 2.6vw, 2.15rem);
-      line-height: 1.15;
-      color: var(--gid28-primary);
-      margin-bottom: 14px;
-    }
-
-    .gid28-app .gid28-featured-desc {
-      color: var(--gid28-ink);
-      margin-bottom: 24px;
-    }
-
-    .gid28-app .gid28-amenities-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-      margin-bottom: 28px;
-    }
-
-    .gid28-app .gid28-amenity-box {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      padding: 12px 14px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 10px;
-    }
-
-    .gid28-app .gid28-amenity-icon {
-      width: 34px;
-      height: 34px;
-      border-radius: 8px;
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      color: var(--gid28-teal);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-amenity-label {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 700;
-      color: var(--gid28-primary);
-      line-height: 1.25;
-    }
-
-    .gid28-app .gid28-featured-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    /* ==========================================================================
-       4. SECCIÓN 2 — SALÓN PRINCIPAL DEL EVENTO (#salon-evento — FONDO #F5F7F8)
-       ========================================================================== */
-    .gid28-app .gid28-hall-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.95fr);
-      gap: 48px;
-      align-items: center;
-    }
-
-    .gid28-app .gid28-hall-desc {
-      margin-bottom: 24px;
-    }
-
-    .gid28-app .gid28-specs-badges {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 12px;
-    }
-
-    .gid28-app .gid28-spec-badge-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-left: 4px solid var(--gid28-teal);
-      border-radius: 10px;
-      padding: 14px 16px;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      transition: transform 0.25s var(--gid28-ease), border-left-color 0.25s ease, box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-spec-badge-card:hover {
-      transform: translateY(-2px);
-      border-left-color: var(--gid28-cta);
-      box-shadow: 0 10px 24px -14px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-spec-dot {
-      width: 10px;
-      height: 10px;
-      border-radius: 50%;
-      background-color: var(--gid28-cta);
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-spec-badge-text {
-      font-family: var(--gid28-font-display);
-      font-size: 14.5px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-hall-visual {
-      position: relative;
-      background: linear-gradient(145deg, #003946 0%, #002730 100%);
-      border-radius: 20px;
-      padding: 36px 28px 28px;
-      box-shadow: 0 22px 46px -20px rgba(0, 57, 70, 0.35);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: space-between;
-      min-height: 360px;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hall-visual::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background: radial-gradient(circle at 50% 18%, rgba(20, 106, 125, 0.42) 0%, transparent 58%);
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-hall-svg {
-      position: relative;
-      z-index: 2;
-      width: 100%;
-      max-width: 360px;
-      margin: auto 0;
-    }
-
-    .gid28-app .gid28-hall-badge {
-      position: relative;
-      z-index: 2;
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      margin-top: 20px;
-      padding: 7px 18px;
-      border-radius: 999px;
-      background-color: var(--gid28-burgundy);
-      border: 1px solid rgba(255, 207, 103, 0.45);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.1em;
-      text-transform: uppercase;
-    }
-
-    /* ==========================================================================
-       5. SECCIÓN 3 — HOTELES ECONÓMICOS CERCANOS (#hoteles-cercanos — #FFFFFF)
-       ========================================================================== */
-    .gid28-app .gid28-filter-bar {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 10px;
-      margin-bottom: 36px;
-    }
-
-    .gid28-app .gid28-filter-btn {
-      padding: 10px 20px;
-      border-radius: 999px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border);
-      color: var(--gid28-primary);
-      font-family: var(--gid28-font-display);
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: 0.04em;
-      transition: all 0.22s ease;
-    }
-
-    .gid28-app .gid28-filter-btn:hover {
-      border-color: var(--gid28-teal);
-      color: var(--gid28-teal);
-      transform: translateY(-1px);
-    }
-
-    .gid28-app .gid28-filter-btn.is-active {
-      background-color: #003946;
-      border-color: #146a7d;
-      color: #FFFFFF !important;
-      box-shadow: 0 10px 22px -10px rgba(0, 57, 70, 0.48);
-    }
-
-    .gid28-app .gid28-hotels-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 28px;
-    }
-
-    .gid28-app .gid28-hotel-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 16px;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      box-shadow: 0 10px 28px -18px rgba(0, 57, 70, 0.12);
-      transition: transform 0.28s var(--gid28-ease), box-shadow 0.28s var(--gid28-ease), border-color 0.25s ease, opacity 0.3s ease;
-    }
-
-    .gid28-app .gid28-hotel-card:hover {
-      transform: translateY(-5px);
-      border-color: var(--gid28-teal);
-      box-shadow: 0 22px 44px -20px rgba(0, 57, 70, 0.22);
-    }
-
-    .gid28-app .gid28-hotel-card.is-hidden {
-      display: none;
-    }
-
-    .gid28-app .gid28-hotel-banner {
-      position: relative;
-      height: 124px;
-      background: linear-gradient(135deg, #003946 0%, #146a7d 100%);
-      padding: 16px 20px;
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 8px;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hotel-banner-svg {
-      position: absolute;
-      right: 14px;
-      bottom: -6px;
-      width: 155px;
-      opacity: 0.26;
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-price-badge {
-      position: relative;
-      z-index: 2;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background-color: var(--gid28-burgundy);
-      border: 1px solid rgba(255, 207, 103, 0.4);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 700;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-    }
-
-    .gid28-app .gid28-price-badge.is-teal {
-      background-color: #146a7d;
-      border-color: rgba(255, 255, 255, 0.35);
-      color: #FFFFFF;
-    }
-
-    .gid28-app .gid28-dist-badge {
-      position: relative;
-      z-index: 2;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 5px 12px;
-      border-radius: 999px;
-      background-color: rgba(0, 39, 48, 0.8);
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      color: #FFFFFF;
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 600;
-      letter-spacing: 0.04em;
-    }
-
-    .gid28-app .gid28-hotel-body {
-      padding: 24px;
-      display: flex;
-      flex-direction: column;
-      flex: 1;
-    }
-
-    .gid28-app .gid28-hotel-card h3 {
-      font-size: 20px;
-      color: var(--gid28-primary);
-      margin-bottom: 10px;
-    }
-
-    .gid28-app .gid28-hotel-desc {
-      margin-bottom: 18px;
-    }
-
-    .gid28-app .gid28-tags-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      margin-bottom: 20px;
-    }
-
-    .gid28-app .gid28-tag-chip {
-      padding: 5px 11px;
-      border-radius: 6px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px solid var(--gid28-border-soft);
-      font-family: var(--gid28-font-display);
-      font-size: 11.5px;
-      font-weight: 600;
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-hotel-footer {
-      margin-top: auto;
-      padding-top: 16px;
-      border-top: 1px solid var(--gid28-border-soft);
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .gid28-app a.gid28-maps-link,
-    .gid28-app a.gid28-maps-link:visited {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      color: var(--gid28-teal) !important;
-      transition: color 0.2s ease, gap 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app a.gid28-maps-link:hover {
-      color: var(--gid28-primary) !important;
-      gap: 9px;
-    }
-
-    .gid28-app .gid28-empty-state {
-      display: none;
-      text-align: center;
-      padding: 40px 24px;
-      background-color: var(--gid28-bg-alt);
-      border: 1px dashed var(--gid28-border);
-      border-radius: 16px;
-      margin-top: 16px;
-    }
-
-    .gid28-app .gid28-empty-state.is-visible {
-      display: block;
-    }
-
-    /* ==========================================================================
-       6. SECCIÓN 4 — MAPA INTERACTIVO Y GUÍA DE ACCESO (#mapa-acceso — #F5F7F8)
-       ========================================================================== */
-    .gid28-app .gid28-map-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
-      gap: 32px;
-      align-items: stretch;
-    }
-
-    .gid28-app .gid28-map-box {
-      border-radius: 18px;
-      overflow: hidden;
-      border: 1px solid var(--gid28-border-soft);
-      box-shadow: 0 16px 38px -18px rgba(0, 57, 70, 0.16);
-      background-color: #FFFFFF;
-      min-height: 440px;
-    }
-
-    .gid28-app .gid28-map-box iframe {
-      display: block;
-      width: 100%;
-      height: 440px;
-      border: 0;
-    }
-
-    .gid28-app .gid28-guide-list {
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 18px;
-    }
-
-    .gid28-app .gid28-guide-card {
-      background-color: #FFFFFF;
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 14px;
-      padding: 20px 22px;
-      display: flex;
-      align-items: flex-start;
-      gap: 16px;
-      transition: border-color 0.25s ease, transform 0.25s var(--gid28-ease), box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-guide-card:hover {
-      border-color: var(--gid28-teal);
-      transform: translateX(4px);
-      box-shadow: 0 12px 28px -18px rgba(0, 57, 70, 0.18);
-    }
-
-    .gid28-app .gid28-guide-icon {
-      width: 44px;
-      height: 44px;
-      border-radius: 50%;
-      background-color: var(--gid28-primary);
-      border: 2px solid var(--gid28-teal);
-      color: var(--gid28-warm);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-guide-card h3 {
-      font-size: 16px;
-      color: var(--gid28-primary);
-      margin-bottom: 6px;
-    }
-
-    /* ==========================================================================
-       7. SECCIÓN 5 — CTA FINAL (#003946 — SIN FECHAS NI AÑOS)
-       ========================================================================== */
-    .gid28-app .gid28-cta-band {
-      position: relative;
-      background-color: #003946;
-      padding: 80px 24px;
-      text-align: center;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-cta-band::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      background:
-        radial-gradient(circle at 20% 50%, rgba(20, 106, 125, 0.45) 0%, transparent 48%),
-        radial-gradient(circle at 82% 50%, rgba(248, 153, 32, 0.14) 0%, transparent 45%);
-      pointer-events: none;
-    }
-
-    .gid28-app .gid28-cta-inner {
-      position: relative;
-      z-index: 2;
-      max-width: 720px;
-      margin: 0 auto;
-    }
-
-    .gid28-app .gid28-cta-title {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      font-size: clamp(1.8rem, 3.4vw, 2.5rem);
-      line-height: 1.15;
-      color: #FFFFFF;
-      margin-bottom: 16px;
-    }
-
-    .gid28-app p.gid28-cta-desc {
-      color: rgba(255, 255, 255, 0.9);
-      max-width: 580px;
-      margin: 0 auto 32px auto !important;
-      text-align: center;
-    }
-
-    .gid28-app .gid28-cta-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 14px;
-    }
-
-    /* ==========================================================================
-       8. FOOTER INSTITUCIONAL (#003946) CON LOGO EN CONTENEDOR BLANCO REDONDEADO
-       ========================================================================== */
-    .gid28-app .gid28-footer {
-      background-color: #003946;
-      color: rgba(255, 255, 255, 0.84);
-      padding: 52px 0 28px;
-      border-top: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .gid28-app .gid28-footer-top {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 24px;
-      padding-bottom: 28px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-    }
-
-    .gid28-app .gid28-footer-logo-pill {
-      background-color: #FFFFFF;
-      padding: 10px 18px;
-      border-radius: 10px;
-      display: inline-flex;
-      align-items: center;
-      box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.35);
-    }
-
-    .gid28-app .gid28-footer-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 20px;
-      list-style: none;
-      margin: 0;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-footer-links a,
-    .gid28-app .gid28-footer-links a:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: rgba(255, 255, 255, 0.85) !important;
-      transition: color 0.2s ease;
-    }
-
-    .gid28-app .gid28-footer-links a:hover {
-      color: var(--gid28-warm) !important;
-    }
-
-    .gid28-app .gid28-social-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .gid28-app .gid28-social-btn {
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      background-color: rgba(255, 255, 255, 0.08);
-      border: 1px solid rgba(255, 255, 255, 0.18);
-      color: #FFFFFF !important;
-      display: grid;
-      place-items: center;
-      transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
-    }
-
-    .gid28-app .gid28-social-btn:hover {
-      background-color: var(--gid28-cta);
-      border-color: var(--gid28-cta);
-      color: #003946 !important;
-      transform: translateY(-2px);
-    }
-
-    .gid28-app .gid28-footer-bottom {
-      padding-top: 20px;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 12px;
-      font-size: 12.5px;
-      color: var(--gid28-border);
-    }
-
-    /* ==========================================================================
-       RESPONSIVE BREAKPOINTS
-       ========================================================================== */
-    @media (max-width: 1060px) {
-      .gid28-app .gid28-nav-links,
-      .gid28-app .gid28-nav-cta {
-        display: none;
-      }
-      .gid28-app .gid28-burger {
-        display: inline-flex;
-      }
-      .gid28-app .gid28-featured-card,
-      .gid28-app .gid28-hall-grid,
-      .gid28-app .gid28-map-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-featured-content {
-        padding: 32px 24px;
-      }
-    }
-
-    @media (max-width: 780px) {
-      .gid28-app .gid28-hotels-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-hero-inner {
-        padding: 96px 20px 80px;
-      }
-      .gid28-app .gid28-sec-white,
-      .gid28-app .gid28-sec-alt {
-        padding: 64px 0;
-      }
-    }
-
-    @media (max-width: 560px) {
-      .gid28-app .gid28-amenities-grid,
-      .gid28-app .gid28-specs-badges {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-hero-actions .gid28-btn,
-      .gid28-app .gid28-featured-actions .gid28-btn,
-      .gid28-app .gid28-cta-actions .gid28-btn {
-        width: 100%;
-      }
-      .gid28-app .gid28-logo-svg {
-        height: 38px;
-      }
-    }
-  </style>
+.gid28-venue-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 32px;
+  align-items: center;
+}
+.gid28-artwork-box {
+  aspect-ratio: 16 / 10;
+  border-radius: 16px;
+  overflow: hidden;
+  border: 1px solid var(--gid-border);
+  background: var(--gid-dark);
+}
+.gid28-amenity-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 18px;
+  list-style: none;
+  margin: 18px 0 24px;
+}
+.gid28-amenity-list li {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--gid-dark);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.gid28-amenity-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gid-orange);
+  flex-shrink: 0;
+}
+.gid28-hotel-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 12px;
+  border-top: 1px solid #E5ECEF;
+  margin-top: auto;
+  font-family: var(--gid-font-display);
+}
+.gid28-price {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--gid-dark);
+}
+.gid28-dist {
+  font-size: 13px;
+  color: var(--gid-teal);
+  font-weight: 600;
+}
+@media (max-width: 860px) {
+  .gid28-venue-grid { grid-template-columns: 1fr; }
+  .gid28-amenity-list { grid-template-columns: 1fr; }
+}
+</style>
 </head>
-<body>
-
-  <div class="gid28-app" id="gid28App">
-
-    <!-- ======================================================================
-         1. HEADER STICKY BLANCO (.gid28-header) CON LOGO OFICIAL
-         NOTA ELEMENTOR: Si conservas el menú nativo de WordPress, elimina
-         este bloque <header>...</header> al pegar el código en Elementor.
-         ====================================================================== -->
-    <header class="gid28-header" id="gid28Header">
-      <div class="gid28-container gid28-nav-inner">
-        <a href="/" class="gid28-brand" aria-label="The Gideons International Venezuela">
-          <!-- Reemplazar SVG por <img src="/wp-content/uploads/Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-          <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-            <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-            <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-            <!-- Llama naranja-rojo -->
-            <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-            <!-- Cántaro blanco clásico de Gedeón con dos asas -->
-            <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-            <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <!-- Tipografía oficial apilada -->
-            <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-            <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-          </svg>
-        </a>
-
-        <nav class="gid28-nav-links" aria-label="Navegación principal">
-          <a href="/" class="gid28-nav-link">Inicio</a>
-          <a href="/registro/" class="gid28-nav-link">Registro</a>
-          <a href="/reservaciones/" class="gid28-nav-link">Reservaciones</a>
-          <a href="/pagos-aportes/" class="gid28-nav-link">Pagos/Aportes</a>
-          <a href="#hotel-sede" class="gid28-nav-link is-active">Ubicación</a>
-          <a href="/jovenes/" class="gid28-nav-link">Jóvenes</a>
-          <a href="/recursos/" class="gid28-nav-link">Recursos</a>
-        </nav>
-
-        <div class="gid28-nav-actions">
-          <a href="/registro/" class="gid28-btn gid28-btn-cta gid28-nav-cta">Inscribirse</a>
-          <button type="button" class="gid28-burger" id="gid28Burger" aria-label="Abrir menú de navegación" aria-expanded="false">
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="gid28-mobile-drawer" id="gid28MobileDrawer" aria-hidden="true">
-        <ul class="gid28-mobile-list">
-          <li><a href="/">Inicio</a></li>
-          <li><a href="/registro/">Registro</a></li>
-          <li><a href="/reservaciones/">Reservaciones</a></li>
-          <li><a href="/pagos-aportes/">Pagos/Aportes</a></li>
-          <li><a href="#hotel-sede" class="is-active">Ubicación</a></li>
-          <li><a href="/jovenes/">Jóvenes</a></li>
-          <li><a href="/recursos/">Recursos</a></li>
+<body>  <header class="gid28-header">
+    <div class="gid28-header-inner">
+      <a href="index.html" class="gid28-logo" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <button class="gid28-menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menú ☰</button>
+      <nav aria-label="Navegación principal">
+        <ul class="gid28-nav" id="mainNav">
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="ubicacion.html" class="active">Ubicación</a></li>
+          <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+          <li><a href="jovenes.html">Jóvenes</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="registro.html" class="gid28-btn-cta">Inscribirse</a></li>
         </ul>
-        <a href="/registro/" class="gid28-btn gid28-btn-cta" style="width:100%;">Inscribirse</a>
-      </div>
-    </header>
-
-    <!-- ======================================================================
-         2. HERO DE UBICACIÓN (.gid28-hero) — SIN ETIQUETA SUPERIOR
-         ====================================================================== -->
+      </nav>
+    </div>
+  </header>
+  <main>
     <section class="gid28-hero">
-      <div class="gid28-hero-bg" aria-hidden="true"></div>
       <div class="gid28-hero-inner">
-        <h1 class="gid28-hero-title gid28-reveal">Ubicación y Hospedaje en <span>Caracas</span></h1>
-        <p class="gid28-hero-sub gid28-reveal">
+        <h1>Ubicación y Hospedaje en <span>Caracas</span></h1>
+        <p class="gid28-hero-desc">
           Conoce el hotel sede de la Conferencia Nacional, los espacios preparados para nuestras sesiones plenarias y las alternativas de hospedaje económico ubicadas a pocos minutos del evento.
         </p>
-        <div class="gid28-hero-actions gid28-reveal">
-          <a href="#hotel-sede" class="gid28-btn gid28-btn-cta">Ver Hotel Sede</a>
-          <a href="#hoteles-cercanos" class="gid28-btn gid28-btn-outline-light">Opciones Económicas</a>
+        <div class="gid28-hero-actions">
+          <a href="#hotel-sede" class="gid28-btn-cta">Ver Hotel Sede</a>
+          <a href="#hoteles-economicos" class="gid28-btn-outline-light">Opciones Económicas</a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         3. SECCIÓN 1 — HOTEL SEDE OFICIAL (#hotel-sede — FONDO #FFFFFF)
-         ====================================================================== -->
-    <section class="gid28-sec-white" id="hotel-sede">
+    <section class="gid28-section" id="hotel-sede">
       <div class="gid28-container">
-        <div class="gid28-section-header gid28-reveal">
-          <span class="gid28-eyebrow">SEDE OFICIAL • 4 ESTRELLAS</span>
-          <h2 class="gid28-h2">Hotel Chacao Cumberland</h2>
-          <p class="gid28-editorial-sub">Comodidad ejecutiva y ubicación estratégica en El Bosque, Chacao.</p>
-          <p>Seleccionado por su accesibilidad en el este de Caracas, seguridad integral y cercanía a los principales corredores viales y estaciones del Metro.</p>
-        </div>
-
-        <article class="gid28-featured-card gid28-reveal">
-          <!-- Columna izquierda: Ilustración arquitectónica SVG 16:10 -->
-          <div class="gid28-featured-visual">
-            <span class="gid28-float-badge">Sede Oficial • 4 Estrellas ★★★★</span>
-
-            <!-- Reemplazar SVG por <img src="/wp-content/uploads/hotel-chacao-cumberland.jpg" alt="Hotel Chacao Cumberland Caracas" style="width:100%;height:100%;object-fit:cover;border-radius:12px;"> en WordPress -->
-            <div class="gid28-featured-svg-wrap" aria-hidden="true">
-              <svg viewBox="0 0 400 250" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <line x1="16" y1="226" x2="384" y2="226" stroke="#ffcf67" stroke-opacity="0.55" stroke-width="1.6"/>
-                <rect x="28" y="130" width="58" height="96" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
-                <rect x="314" y="112" width="58" height="114" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)"/>
-                <rect x="106" y="38" width="188" height="188" rx="8" fill="rgba(0,39,48,0.88)" stroke="#ffcf67" stroke-width="1.8"/>
-                <rect x="136" y="24" width="128" height="14" rx="4" fill="#f89920"/>
-                <g fill="#ffcf67" fill-opacity="0.85">
-                  <rect x="128" y="60" width="28" height="16" rx="2"/>
-                  <rect x="166" y="60" width="28" height="16" rx="2"/>
-                  <rect x="204" y="60" width="28" height="16" rx="2"/>
-                  <rect x="242" y="60" width="28" height="16" rx="2"/>
-
-                  <rect x="128" y="90" width="28" height="16" rx="2" fill-opacity="0.45"/>
-                  <rect x="166" y="90" width="28" height="16" rx="2"/>
-                  <rect x="204" y="90" width="28" height="16" rx="2"/>
-                  <rect x="242" y="90" width="28" height="16" rx="2" fill-opacity="0.5"/>
-
-                  <rect x="128" y="120" width="28" height="16" rx="2"/>
-                  <rect x="166" y="120" width="28" height="16" rx="2" fill-opacity="0.45"/>
-                  <rect x="204" y="120" width="28" height="16" rx="2"/>
-                  <rect x="242" y="120" width="28" height="16" rx="2"/>
-
-                  <rect x="128" y="150" width="28" height="16" rx="2" fill-opacity="0.6"/>
-                  <rect x="166" y="150" width="28" height="16" rx="2"/>
-                  <rect x="204" y="150" width="28" height="16" rx="2" fill-opacity="0.55"/>
-                  <rect x="242" y="150" width="28" height="16" rx="2"/>
-                </g>
-                <rect x="132" y="180" width="136" height="8" rx="3" fill="#f89920"/>
-                <rect x="148" y="188" width="104" height="38" fill="rgba(20,106,125,0.3)" stroke="#ffcf67" stroke-width="1.3"/>
-                <line x1="200" y1="188" x2="200" y2="226" stroke="#ffcf67" stroke-width="1.2"/>
-              </svg>
-            </div>
-
-            <div class="gid28-visual-footer">
-              <span>Av. Santa Lucía, El Bosque</span>
-              <span>Chacao • Caracas</span>
-            </div>
-          </div>
-
-          <!-- Columna derecha: Descripción, 4 amenidades y botones -->
-          <div class="gid28-featured-content">
-            <div class="gid28-location-tag">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#146a7d" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                <circle cx="12" cy="10" r="3"/>
-              </svg>
-              <span>Av. Santa Lucía, El Bosque, Chacao, Caracas</span>
-            </div>
-
-            <h3 class="gid28-featured-title">Hotel Chacao Cumberland</h3>
-
-            <p class="gid28-featured-desc">
-              Hotel ejecutivo de 4 estrellas con habitaciones confortables, atención personalizada y acceso inmediato a las principales avenidas del este caraqueño. Sus salones albergan directamente nuestras sesiones plenarias, talleres y tiempos de confraternidad.
-            </p>
-
-            <!-- 4 Amenidades con íconos en #146a7d -->
-            <div class="gid28-amenities-grid">
-              <div class="gid28-amenity-box">
-                <span class="gid28-amenity-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M1.42 9a16 16 0 0 1 21.16 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><circle cx="12" cy="20" r="1"/></svg>
-                </span>
-                <span class="gid28-amenity-label">Wi-Fi de alta velocidad</span>
-              </div>
-
-              <div class="gid28-amenity-box">
-                <span class="gid28-amenity-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
-                </span>
-                <span class="gid28-amenity-label">Desayuno buffet incluido</span>
-              </div>
-
-              <div class="gid28-amenity-box">
-                <span class="gid28-amenity-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M9 17V7h4a3 3 0 0 1 0 6H9"/></svg>
-                </span>
-                <span class="gid28-amenity-label">Estacionamiento privado</span>
-              </div>
-
-              <div class="gid28-amenity-box">
-                <span class="gid28-amenity-icon" aria-hidden="true">
-                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
-                </span>
-                <span class="gid28-amenity-label">Seguridad 24/7</span>
-              </div>
-            </div>
-
-            <!-- Botones -->
-            <div class="gid28-featured-actions">
-              <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Chacao+Cumberland+Av+Santa+Lucia+El+Bosque+Caracas" target="_blank" rel="noopener noreferrer" class="gid28-btn gid28-btn-maps">
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/>
-                  <circle cx="12" cy="10" r="3"/>
-                </svg>
-                <span>Ver en Google Maps</span>
-              </a>
-              <a href="/reservaciones/" class="gid28-btn gid28-btn-cta">Solicitar Reservación</a>
-            </div>
-          </div>
-        </article>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         4. SECCIÓN 2 — SALÓN PRINCIPAL DEL EVENTO (#salon-evento — #F5F7F8)
-         ====================================================================== -->
-    <section class="gid28-sec-alt" id="salon-evento">
-      <div class="gid28-container">
-        <div class="gid28-hall-grid">
-          <div class="gid28-reveal">
-            <span class="gid28-eyebrow gid28-eyebrow-teal">ESPACIO DE PLENARIAS</span>
-            <h2 class="gid28-h2">Gran Salón Ejecutivo</h2>
-            <p class="gid28-editorial-sub">Un auditorio diseñado para la comunión, la enseñanza y la alabanza unida.</p>
-            <p class="gid28-hall-desc">
-              Preparado para albergar nuestras sesiones plenarias, talleres de capacitación ministerial, tiempos de música especial y cenas de confraternidad, con excelente visibilidad y confort acústico para todas las delegaciones.
-            </p>
-
-            <!-- Specs badges en Saira -->
-            <div class="gid28-specs-badges">
-              <div class="gid28-spec-badge-card">
-                <span class="gid28-spec-dot" aria-hidden="true"></span>
-                <span class="gid28-spec-badge-text">Capacidad 450+ personas</span>
-              </div>
-              <div class="gid28-spec-badge-card">
-                <span class="gid28-spec-dot" aria-hidden="true"></span>
-                <span class="gid28-spec-badge-text">Audio y proyección HD</span>
-              </div>
-              <div class="gid28-spec-badge-card">
-                <span class="gid28-spec-dot" aria-hidden="true"></span>
-                <span class="gid28-spec-badge-text">Climatización integral</span>
-              </div>
-              <div class="gid28-spec-badge-card">
-                <span class="gid28-spec-dot" aria-hidden="true"></span>
-                <span class="gid28-spec-badge-text">Acceso directo a lobbies</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Columna derecha: Ilustración SVG del salón -->
-          <div class="gid28-hall-visual gid28-reveal">
-            <!-- Reemplazar SVG por <img> del salón en WordPress -->
-            <div class="gid28-hall-svg" aria-hidden="true">
-              <svg viewBox="0 0 360 215" fill="none" xmlns="http://www.w3.org/2000/svg">
-                <path d="M90 12L120 52H60L90 12Z" fill="rgba(255,207,103,0.14)"/>
-                <path d="M180 12L210 52H150L180 12Z" fill="rgba(255,207,103,0.2)"/>
-                <path d="M270 12L300 52H240L270 12Z" fill="rgba(255,207,103,0.14)"/>
-                <rect x="74" y="28" width="212" height="78" rx="6" fill="rgba(255,255,255,0.08)" stroke="#ffcf67" stroke-width="1.6"/>
-                <line x1="112" y1="56" x2="248" y2="56" stroke="#f89920" stroke-width="2.2" stroke-linecap="round"/>
-                <line x1="138" y1="74" x2="222" y2="74" stroke="rgba(255,255,255,0.6)" stroke-width="2" stroke-linecap="round"/>
-                <rect x="48" y="114" width="264" height="14" rx="3" fill="#f89920"/>
-                <rect x="166" y="94" width="28" height="26" rx="3" fill="#003946" stroke="#ffcf67" stroke-width="1.5"/>
-                <g fill="rgba(255,255,255,0.22)" stroke="rgba(255,255,255,0.4)" stroke-width="1">
-                  <rect x="56" y="144" width="32" height="15" rx="3"/>
-                  <rect x="96" y="144" width="32" height="15" rx="3"/>
-                  <rect x="136" y="144" width="32" height="15" rx="3"/>
-                  <rect x="192" y="144" width="32" height="15" rx="3"/>
-                  <rect x="232" y="144" width="32" height="15" rx="3"/>
-                  <rect x="272" y="144" width="32" height="15" rx="3"/>
-
-                  <rect x="44" y="170" width="34" height="15" rx="3"/>
-                  <rect x="86" y="170" width="34" height="15" rx="3"/>
-                  <rect x="128" y="170" width="34" height="15" rx="3"/>
-                  <rect x="198" y="170" width="34" height="15" rx="3"/>
-                  <rect x="240" y="170" width="34" height="15" rx="3"/>
-                  <rect x="282" y="170" width="34" height="15" rx="3"/>
-                </g>
-              </svg>
-            </div>
-            <span class="gid28-hall-badge">Dentro del Hotel Sede</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         5. SECCIÓN 3 — HOTELES ECONÓMICOS CERCANOS (#hoteles-cercanos — #FFFFFF)
-         ====================================================================== -->
-    <section class="gid28-sec-white" id="hoteles-cercanos">
-      <div class="gid28-container">
-        <div class="gid28-section-header gid28-reveal">
-          <span class="gid28-eyebrow">ALTERNATIVAS CERCANAS</span>
-          <h2 class="gid28-h2">Hoteles Económicos Cercanos</h2>
-          <p>Opciones accesibles y confiables ubicadas a pocos minutos de la sede oficial, pensadas para facilitar la participación de todos los miembros y sus familias.</p>
-        </div>
-
-        <!-- Filtros interactivos -->
-        <div class="gid28-filter-bar gid28-reveal" role="tablist" aria-label="Filtrar hoteles cercanos">
-          <button type="button" class="gid28-filter-btn is-active" data-filter="all" role="tab" aria-selected="true">Todos</button>
-          <button type="button" class="gid28-filter-btn" data-filter="economico" role="tab" aria-selected="false">Más Económicos ($)</button>
-          <button type="button" class="gid28-filter-btn" data-filter="cerca" role="tab" aria-selected="false">A menos de 6 min</button>
-          <button type="button" class="gid28-filter-btn" data-filter="desayuno" role="tab" aria-selected="false">Con Desayuno</button>
-        </div>
-
-        <!-- Cuadrícula 2x2 -->
-        <div class="gid28-hotels-grid" id="gid28HotelsGrid">
-
-          <!-- Hotel 1 -->
-          <article class="gid28-hotel-card gid28-reveal" data-tags="cerca desayuno">
-            <div class="gid28-hotel-banner">
-              <span class="gid28-price-badge is-teal">Tarifa $$</span>
-              <span class="gid28-dist-badge">A 4 min caminando</span>
-              <!-- Reemplazar SVG por <img> del hotel en WordPress -->
-              <svg class="gid28-hotel-banner-svg" viewBox="0 0 160 90" fill="none" aria-hidden="true">
-                <rect x="20" y="18" width="54" height="72" rx="3" stroke="#ffcf67" stroke-width="2"/>
-                <rect x="82" y="8" width="60" height="82" rx="3" stroke="#FFFFFF" stroke-width="2"/>
-                <rect x="96" y="24" width="12" height="10" fill="#ffcf67"/>
-                <rect x="116" y="24" width="12" height="10" fill="#ffcf67"/>
-                <rect x="96" y="42" width="12" height="10" fill="#ffcf67"/>
-                <rect x="116" y="42" width="12" height="10" fill="#ffcf67"/>
-              </svg>
-            </div>
-            <div class="gid28-hotel-body">
-              <h3>Hotel Caracas Cumberland</h3>
-              <p class="gid28-hotel-desc">Alternativa cómoda y a pocos pasos de la sede principal en Chacaíto, con habitaciones climatizadas, desayuno incluido y fácil traslado peatonal.</p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag-chip">Con desayuno</span>
-                <span class="gid28-tag-chip">Wi-Fi</span>
-                <span class="gid28-tag-chip">A/C</span>
-              </div>
-              <div class="gid28-hotel-footer">
-                <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Caracas+Cumberland+Chacaito+Caracas" target="_blank" rel="noopener noreferrer" class="gid28-maps-link">
-                  <span>Cómo llegar</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-                <a href="/reservaciones/" class="gid28-btn gid28-btn-cta" style="padding:9px 18px;font-size:12.5px;">Reservar</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Hotel 2 -->
-          <article class="gid28-hotel-card gid28-reveal" data-tags="economico cerca desayuno">
-            <div class="gid28-hotel-banner">
-              <span class="gid28-price-badge">Tarifa $</span>
-              <span class="gid28-dist-badge">A 5 min en vehículo</span>
-              <!-- Reemplazar SVG por <img> del hotel en WordPress -->
-              <svg class="gid28-hotel-banner-svg" viewBox="0 0 160 90" fill="none" aria-hidden="true">
-                <rect x="28" y="14" width="104" height="76" rx="4" stroke="#FFFFFF" stroke-width="2"/>
-                <rect x="44" y="30" width="16" height="12" fill="#ffcf67"/>
-                <rect x="72" y="30" width="16" height="12" fill="#ffcf67"/>
-                <rect x="100" y="30" width="16" height="12" fill="#ffcf67"/>
-                <rect x="44" y="52" width="16" height="12" fill="#ffcf67"/>
-                <rect x="72" y="52" width="16" height="12" fill="#ffcf67"/>
-                <rect x="100" y="52" width="16" height="12" fill="#ffcf67"/>
-              </svg>
-            </div>
-            <div class="gid28-hotel-body">
-              <h3>Hotel Las Américas</h3>
-              <p class="gid28-hotel-desc">Opción práctica y económica en Sabana Grande, ideal para delegaciones que buscan tarifa accesible con desayuno incluido y rápido acceso a El Bosque.</p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag-chip">Económico</span>
-                <span class="gid28-tag-chip">Con desayuno</span>
-                <span class="gid28-tag-chip">Wi-Fi</span>
-              </div>
-              <div class="gid28-hotel-footer">
-                <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Las+Americas+Sabana+Grande+Caracas" target="_blank" rel="noopener noreferrer" class="gid28-maps-link">
-                  <span>Cómo llegar</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-                <a href="/reservaciones/" class="gid28-btn gid28-btn-cta" style="padding:9px 18px;font-size:12.5px;">Reservar</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Hotel 3 -->
-          <article class="gid28-hotel-card gid28-reveal" data-tags="economico cerca">
-            <div class="gid28-hotel-banner">
-              <span class="gid28-price-badge">Tarifa $</span>
-              <span class="gid28-dist-badge">A 6 min en vehículo</span>
-              <!-- Reemplazar SVG por <img> del hotel en WordPress -->
-              <svg class="gid28-hotel-banner-svg" viewBox="0 0 160 90" fill="none" aria-hidden="true">
-                <rect x="34" y="10" width="92" height="80" rx="4" stroke="#ffcf67" stroke-width="2"/>
-                <line x1="34" y1="34" x2="126" y2="34" stroke="#FFFFFF" stroke-width="1.5"/>
-                <line x1="34" y1="56" x2="126" y2="56" stroke="#FFFFFF" stroke-width="1.5"/>
-                <rect x="68" y="66" width="24" height="24" fill="#ffcf67"/>
-              </svg>
-            </div>
-            <div class="gid28-hotel-body">
-              <h3>Hotel Savoy Caracas</h3>
-              <p class="gid28-hotel-desc">Ubicado en el eje comercial de la Av. Francisco Solano y cerca del Metro, brinda alojamiento sencillo, funcional y de tarifa económica.</p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag-chip">Tarifa económica</span>
-                <span class="gid28-tag-chip">Cerca del Metro</span>
-                <span class="gid28-tag-chip">Wi-Fi</span>
-              </div>
-              <div class="gid28-hotel-footer">
-                <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Savoy+Caracas+Francisco+Solano" target="_blank" rel="noopener noreferrer" class="gid28-maps-link">
-                  <span>Cómo llegar</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-                <a href="/reservaciones/" class="gid28-btn gid28-btn-cta" style="padding:9px 18px;font-size:12.5px;">Reservar</a>
-              </div>
-            </div>
-          </article>
-
-          <!-- Hotel 4 -->
-          <article class="gid28-hotel-card gid28-reveal" data-tags="economico desayuno">
-            <div class="gid28-hotel-banner">
-              <span class="gid28-price-badge">Tarifa $</span>
-              <span class="gid28-dist-badge">A 8 min en vehículo</span>
-              <!-- Reemplazar SVG por <img> del hotel en WordPress -->
-              <svg class="gid28-hotel-banner-svg" viewBox="0 0 160 90" fill="none" aria-hidden="true">
-                <rect x="18" y="24" width="52" height="66" rx="3" stroke="#FFFFFF" stroke-width="2"/>
-                <rect x="78" y="14" width="64" height="76" rx="3" stroke="#ffcf67" stroke-width="2"/>
-                <rect x="92" y="30" width="36" height="10" fill="#ffcf67"/>
-                <rect x="92" y="48" width="36" height="10" fill="#ffcf67"/>
-              </svg>
-            </div>
-            <div class="gid28-hotel-body">
-              <h3>Hotel Plaza Venezuela</h3>
-              <p class="gid28-hotel-desc">Excelente conectividad hacia las principales arterias viales de la ciudad, con tarifas accesibles y desayuno incluido para viajeros.</p>
-              <div class="gid28-tags-row">
-                <span class="gid28-tag-chip">Económico</span>
-                <span class="gid28-tag-chip">Con desayuno</span>
-                <span class="gid28-tag-chip">Fácil Acceso</span>
-              </div>
-              <div class="gid28-hotel-footer">
-                <a href="https://www.google.com/maps/search/?api=1&query=Hotel+Plaza+Venezuela+Av+Las+Acacias+Caracas" target="_blank" rel="noopener noreferrer" class="gid28-maps-link">
-                  <span>Cómo llegar</span>
-                  <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-                </a>
-                <a href="/reservaciones/" class="gid28-btn gid28-btn-cta" style="padding:9px 18px;font-size:12.5px;">Reservar</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-
-        <div class="gid28-empty-state" id="gid28EmptyState" role="status" aria-live="polite">
-          <p>No se encontraron hoteles con el filtro seleccionado. Prueba con otra categoría.</p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         6. SECCIÓN 4 — MAPA INTERACTIVO Y GUÍA DE ACCESO (#mapa-acceso — #F5F7F8)
-         ====================================================================== -->
-    <section class="gid28-sec-alt" id="mapa-acceso">
-      <div class="gid28-container">
-        <div class="gid28-section-header gid28-reveal">
-          <span class="gid28-eyebrow gid28-eyebrow-teal">CÓMO LLEGAR</span>
-          <h2 class="gid28-h2">Mapa Interactivo y Guía de Acceso</h2>
-          <p>Consulta la ubicación exacta en El Bosque, Chacao y las principales rutas de acceso desde cualquier región del país.</p>
-        </div>
-
-        <div class="gid28-map-grid">
-          <div class="gid28-map-box gid28-reveal">
-            <iframe
-              title="Mapa de Hotel Chacao Cumberland, El Bosque, Chacao, Caracas"
-              src="https://maps.google.com/maps?q=Hotel+Chacao+Cumberland,+El+Bosque,+Chacao,+Caracas,+Venezuela&t=&z=15&ie=UTF8&iwloc=&output=embed"
-              width="100%"
-              height="440"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              allowfullscreen>
-            </iframe>
-          </div>
-
-          <div class="gid28-guide-list">
-            <article class="gid28-guide-card gid28-reveal">
-              <div class="gid28-guide-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
-              </div>
-              <div>
-                <h3>Desde el Aeropuerto (Maiquetía)</h3>
-                <p>Traslado vía Autopista Caracas–La Guaira y Cota Mil hacia el este de la ciudad, con tiempo estimado de 40 a 50 minutos.</p>
-              </div>
-            </article>
-
-            <article class="gid28-guide-card gid28-reveal">
-              <div class="gid28-guide-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="16" rx="2"/><path d="M4 11h16"/><path d="M12 3v8"/><path d="m8 19-2 3"/><path d="m18 22-2-3"/><circle cx="8" cy="15" r="1"/><circle cx="16" cy="15" r="1"/></svg>
-              </div>
-              <div>
-                <h3>En Metro de Caracas (Est. Chacaíto)</h3>
-                <p>Estación Chacaíto (Línea 1), ubicada a pocos minutos caminando de El Bosque y del Hotel Chacao Cumberland.</p>
-              </div>
-            </article>
-
-            <article class="gid28-guide-card gid28-reveal">
-              <div class="gid28-guide-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></svg>
-              </div>
-              <div>
-                <h3>Vehículo Particular y Estacionamiento</h3>
-                <p>Acceso directo por la Av. Libertador o Autopista Francisco Fajardo, con estacionamiento privado disponible en el hotel sede.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         7. SECCIÓN 5 — CTA FINAL (#003946 — SIN FECHAS NI AÑOS)
-         ====================================================================== -->
-    <section class="gid28-cta-band">
-      <div class="gid28-cta-inner gid28-reveal">
-        <h2 class="gid28-cta-title">¿Ya tienes definido tu hospedaje para la Conferencia?</h2>
-        <p class="gid28-cta-desc">
-          Coordina tu alojamiento con anticipación y completa tu inscripción para compartir junto a tu campamento en Caracas.
-        </p>
-        <div class="gid28-cta-actions">
-          <a href="/reservaciones/" class="gid28-btn gid28-btn-cta">Ir a Reservaciones</a>
-          <a href="/registro/" class="gid28-btn gid28-btn-outline-light">Ir al Registro</a>
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         8. FOOTER INSTITUCIONAL (#003946) CON LOGO EN PILL BLANCO REDONDEADO
-         ====================================================================== -->
-    <footer class="gid28-footer">
-      <div class="gid28-container">
-        <div class="gid28-footer-top">
-          <a href="/" class="gid28-footer-logo-pill" aria-label="The Gideons International Venezuela">
-            <!-- Reemplazar SVG por <img src="/wp-content/uploads/Recurso-1@4x.png" alt="The Gideons International"> en WordPress -->
-            <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-              <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-              <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-              <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-              <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-              <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-              <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-              <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
+        <div class="gid28-venue-grid">
+          <div class="gid28-artwork-box">
+            <!-- Reemplazar por <img src="assets/img/hotel-sede.jpg" alt="Hotel Sede Oficial Caracas"> -->
+            <svg viewBox="0 0 800 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="skySede" x1="0" y1="0" x2="1" y2="1">
+                  <stop offset="0%" stop-color="#003946"/>
+                  <stop offset="100%" stop-color="#146a7d"/>
+                </linearGradient>
+              </defs>
+              <rect width="800" height="500" fill="url(#skySede)"/>
+              <path d="M0 360 Q220 210 430 290 T800 240 L800 500 L0 500 Z" fill="#002730" opacity="0.65"/>
+              <rect x="230" y="130" width="340" height="270" rx="10" fill="#FFFFFF" opacity="0.95"/>
+              <rect x="260" y="160" width="280" height="24" rx="4" fill="#146a7d" opacity="0.22"/>
+              <rect x="260" y="200" width="280" height="24" rx="4" fill="#146a7d" opacity="0.22"/>
+              <rect x="260" y="240" width="280" height="24" rx="4" fill="#146a7d" opacity="0.22"/>
+              <rect x="350" y="310" width="100" height="90" rx="6" fill="#003946"/>
+              <circle cx="670" cy="110" r="46" fill="#ffcf67" opacity="0.9"/>
+              <text x="400" y="455" text-anchor="middle" fill="#ffcf67" font-family="Saira, sans-serif" font-size="22" font-weight="700" letter-spacing="3">HOTEL SEDE OFICIAL · CARACAS</text>
             </svg>
-          </a>
-
-          <ul class="gid28-footer-links">
-            <li><a href="/">Inicio</a></li>
-            <li><a href="/registro/">Registro</a></li>
-            <li><a href="/reservaciones/">Reservaciones</a></li>
-            <li><a href="/pagos-aportes/">Pagos/Aportes</a></li>
-            <li><a href="#hotel-sede">Ubicación</a></li>
-            <li><a href="/jovenes/">Jóvenes</a></li>
-            <li><a href="/recursos/">Recursos</a></li>
-          </ul>
-
-          <div class="gid28-social-row" aria-label="Redes sociales">
-            <a href="#" class="gid28-social-btn" aria-label="Facebook">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 13.5h2.5l1-4H14v-2c0-1.03 0-2 2-2h1.5V2.14c-.326-.043-1.557-.14-2.857-.14C11.928 2 10 3.657 10 6.7v2.8H7v4h3V22h4v-8.5Z"/></svg>
-            </a>
-            <a href="#" class="gid28-social-btn" aria-label="Instagram">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-            </a>
-            <a href="#" class="gid28-social-btn" aria-label="YouTube">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.5 12 3.5 12 3.5s-7.5 0-9.4.6A3 3 0 0 0 .5 6.2 31.4 31.4 0 0 0 0 12a31.4 31.4 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.6 9.4.6 9.4.6s7.5 0 9.4-.6a3 3 0 0 0 2.1-2.1A31.4 31.4 0 0 0 24 12a31.4 31.4 0 0 0-.5-5.8ZM9.6 15.6V8.4l6.3 3.6-6.3 3.6Z"/></svg>
-            </a>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Sede Principal</div>
+            <h2 style="font-size: clamp(26px, 3.2vw, 34px); font-weight: 800; color: var(--gid-dark); margin-bottom: 14px;">Hotel Sede Oficial — Zona Este de Caracas</h2>
+            <p style="color: var(--gid-muted);">
+              Un espacio estratégico, seguro y de fácil acceso que concentrará nuestras sesiones plenarias, banquetes oficiales, reuniones de Auxiliares y la logística del Programa Juvenil bajo un mismo techo.
+            </p>
+            <ul class="gid28-amenity-list">
+              <li><span class="gid28-amenity-dot"></span>Gran Salón Ejecutivo climatizado</li>
+              <li><span class="gid28-amenity-dot"></span>Tarifas preferenciales para delegados</li>
+              <li><span class="gid28-amenity-dot"></span>Estacionamiento privado y vigilancia 24/7</li>
+              <li><span class="gid28-amenity-dot"></span>Wi-Fi de alta velocidad y desayuno buffet</li>
+              <li><span class="gid28-amenity-dot"></span>Salones anexos para talleres y Auxiliares</li>
+              <li><span class="gid28-amenity-dot"></span>Área recreativa y piscina para familias</li>
+            </ul>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <a href="https://maps.google.com/?q=Caracas,Venezuela" target="_blank" rel="noopener noreferrer" class="gid28-btn-dark">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                <span>Abrir en Google Maps</span>
+              </a>
+              <a href="registro.html" class="gid28-btn-cta">Reservar con Registro</a>
+            </div>
           </div>
         </div>
+      </div>
+    </section>
 
-        <div class="gid28-footer-bottom">
-          <span>© The Gideons International Venezuela. Todos los derechos reservados.</span>
-          <span>Ubicación y Hospedaje · Caracas, Venezuela</span>
+    <section class="gid28-section gid28-section-alt">
+      <div class="gid28-container">
+        <div class="gid28-section-head centered">
+          <div class="gid28-eyebrow">Espacios de Reunión</div>
+          <h2>Gran Salón Ejecutivo y Salones de Apoyo</h2>
+          <p>Infraestructura audiovisual profesional pensada para recibir cómodamente a delegados de todos los campamentos del país.</p>
+        </div>
+        <div class="gid28-grid-3">
+          <article class="gid28-card">
+            <span class="gid28-badge">Plenarias</span>
+            <h3>Gran Salón Principal</h3>
+            <p>Capacidad para más de 600 asistentes, sonido envolvente, pantallas LED de alta definición y accesibilidad para adultos mayores.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-burgundy">Auxiliares y Talleres</span>
+            <h3>Salones Modulares</h3>
+            <p>Espacios independientes preparados para las sesiones especiales de las Auxiliares, capacitación de oficiales y oración.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-orange">Compañerismo</span>
+            <h3>Foyer y Zona de Exhibición</h3>
+            <p>Área central de acreditación, mesa de recursos, atención a campamentos y punto de encuentro entre sesiones.</p>
+          </article>
         </div>
       </div>
-    </footer>
+    </section>
 
-  </div>
+    <section class="gid28-section" id="hoteles-economicos">
+      <div class="gid28-container">
+        <div class="gid28-section-head">
+          <div class="gid28-eyebrow">Alternativas Cercanas</div>
+          <h2>Hoteles Económicos Cercanos</h2>
+          <p>Filtra opciones recomendadas a pocos minutos del hotel sede para delegaciones grupales y presupuestos ajustados.</p>
+        </div>
 
-  <!-- ========================================================================
-       JAVASCRIPT VANILLA EN IIFE (AISLAMIENTO CON TRY/CATCH + FALLBACK 4S)
-       ======================================================================== -->
+        <div class="gid28-filters" style="margin-bottom: 26px;">
+          <button class="gid28-filter-btn active" data-hfilter="all" type="button">Todos (4)</button>
+          <button class="gid28-filter-btn" data-hfilter="cercano" type="button">A menos de 10 min</button>
+          <button class="gid28-filter-btn" data-hfilter="economico" type="button">Más Económicos</button>
+          <button class="gid28-filter-btn" data-hfilter="desayuno" type="button">Incluye Desayuno</button>
+        </div>
+
+        <div class="gid28-grid-4" id="hotelGrid">
+          <article class="gid28-card hotel-card" data-tags="cercano desayuno">
+            <span class="gid28-badge">Cercano · Desayuno</span>
+            <h3>Hotel Plaza Altamira</h3>
+            <p>Habitaciones dobles y triples cómodas con acceso directo al transporte hacia el hotel sede y desayuno incluido.</p>
+            <div class="gid28-hotel-meta">
+              <span class="gid28-price">$55 / noche</span>
+              <span class="gid28-dist">6 min en auto</span>
+            </div>
+          </article>
+          <article class="gid28-card hotel-card" data-tags="economico cercano">
+            <span class="gid28-badge gid28-badge-orange">Económico</span>
+            <h3>Posada Residencial Los Palos Grandes</h3>
+            <p>Ambiente familiar tranquilo, ideal para grupos de campamento que buscan excelente relación precio-ubicación.</p>
+            <div class="gid28-hotel-meta">
+              <span class="gid28-price">$38 / noche</span>
+              <span class="gid28-dist">8 min en auto</span>
+            </div>
+          </article>
+          <article class="gid28-card hotel-card" data-tags="economico desayuno">
+            <span class="gid28-badge gid28-badge-burgundy">Grupos</span>
+            <h3>Hotel Ejecutivo Sabana Grande</h3>
+            <p>Tarifas especiales para habitaciones compartidas, cerca de estaciones de Metro y restaurantes.</p>
+            <div class="gid28-hotel-meta">
+              <span class="gid28-price">$42 / noche</span>
+              <span class="gid28-dist">12 min en auto</span>
+            </div>
+          </article>
+          <article class="gid28-card hotel-card" data-tags="cercano desayuno">
+            <span class="gid28-badge">Confort</span>
+            <h3>Hotel Suite Chacao</h3>
+            <p>Suites espaciosas ideales para matrimonios y familias con niños que asisten al programa juvenil.</p>
+            <div class="gid28-hotel-meta">
+              <span class="gid28-price">$64 / noche</span>
+              <span class="gid28-dist">7 min en auto</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gid28-section gid28-section-alt">
+      <div class="gid28-container">
+        <div class="gid28-section-head">
+          <div class="gid28-eyebrow">Logística de Viaje</div>
+          <h2>Guía Rápida de Acceso a Caracas</h2>
+        </div>
+        <div class="gid28-grid-3">
+          <article class="gid28-card">
+            <span class="gid28-badge">Vía Aérea</span>
+            <h3>Aeropuerto de Maiquetía (CCS)</h3>
+            <p>Ubicado a 40–50 minutos de la zona hotelera. Se coordinarán horarios sugeridos de traslado grupal para delegaciones del interior.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge">Vía Terrestre</span>
+            <h3>Acceso por Autopista</h3>
+            <p>Llegada directa desde Oriente, Centro y Occidente con acceso expedito a la zona este y estacionamiento disponible en el hotel sede.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-orange">Movilidad Local</span>
+            <h3>Traslados Internos</h3>
+            <p>Todos los hoteles sugeridos están ubicados en un radio cercano con fácil conexión mediante transporte privado o líneas recomendadas.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="gid28-cta-band">
+      <div class="gid28-cta-inner">
+        <h2>¿Ya tienes listo tu plan de viaje y hospedaje?</h2>
+        <p>Completa tu inscripción y coordina tus reservaciones junto a tu modalidad de pago preferida desde nuestro portal oficial.</p>
+        <div class="gid28-hero-actions">
+          <a href="registro.html" class="gid28-btn-cta">Ir a Registro y Reservaciones</a>
+          <a href="recursos.html" class="gid28-btn-outline-light">Ver Recursos de Viaje</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="gid28-footer">
+    <div class="gid28-footer-inner">
+      <a href="index.html" class="gid28-footer-logo-wrap" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <ul class="gid28-footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+        <li><a href="jovenes.html">Jóvenes</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="registro.html">Registro y Pagos</a></li>
+      </ul>
+    </div>
+    <div class="gid28-footer-bottom">
+      <span>© 2028 The Gideons International — Venezuela. Todos los derechos reservados.</span>
+      <span>Caracas, Venezuela · Conferencia Nacional</span>
+    </div>
+  </footer>
+
+  <div class="gid28-toast" id="gidToast" role="status" aria-live="polite"></div>
+
   <script>
-    (function () {
-      'use strict';
-
-      /**
-       * Ejecuta cada módulo aislado para evitar errores en cascada dentro de WordPress.
-       */
-      function safe(fn, name) {
-        try {
-          fn();
-        } catch (err) {
-          if (window.console && console.warn) {
-            console.warn('[GID28 Ubicacion] Error en ' + name + ':', err);
-          }
-        }
+    (function() {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
+        });
       }
-
-      /* 1. Header sticky con sombra en scroll y menú hamburguesa móvil */
-      function initHeader() {
-        var header = document.getElementById('gid28Header');
-        var burger = document.getElementById('gid28Burger');
-        var drawer = document.getElementById('gid28MobileDrawer');
-
-        if (header) {
-          window.addEventListener('scroll', function () {
-            header.classList.toggle('is-scrolled', window.scrollY > 16);
-          }, { passive: true });
-        }
-
-        if (burger && drawer) {
-          burger.addEventListener('click', function () {
-            var isOpen = drawer.classList.toggle('is-open');
-            burger.classList.toggle('is-open', isOpen);
-            burger.setAttribute('aria-expanded', String(isOpen));
-            drawer.setAttribute('aria-hidden', String(!isOpen));
-          });
-
-          var mobileLinks = drawer.querySelectorAll('a');
-          for (var i = 0; i < mobileLinks.length; i++) {
-            mobileLinks[i].addEventListener('click', function () {
-              drawer.classList.remove('is-open');
-              burger.classList.remove('is-open');
-              burger.setAttribute('aria-expanded', 'false');
-              drawer.setAttribute('aria-hidden', 'true');
-            });
-          }
-        }
-      }
-
-      /* 2. Scroll suave para anclas internas */
-      function initSmoothScroll() {
-        var anchors = document.querySelectorAll('.gid28-app a[href^="#"]');
-        for (var i = 0; i < anchors.length; i++) {
-          anchors[i].addEventListener('click', function (e) {
-            var href = this.getAttribute('href');
-            if (!href || href.length < 2) return;
-            var target = document.querySelector(href);
-            if (!target) return;
-            e.preventDefault();
-            var headerOffset = 82;
-            var top = target.getBoundingClientRect().top + window.pageYOffset - headerOffset;
-            window.scrollTo({ top: top, behavior: 'smooth' });
-          });
-        }
-      }
-
-      /* 3. Filtrado interactivo de hoteles cercanos */
-      function initHotelFilters() {
-        var buttons = document.querySelectorAll('.gid28-filter-btn');
-        var cards = document.querySelectorAll('#gid28HotelsGrid .gid28-hotel-card');
-        var emptyState = document.getElementById('gid28EmptyState');
-        if (!buttons.length || !cards.length) return;
-
-        for (var i = 0; i < buttons.length; i++) {
-          buttons[i].addEventListener('click', function () {
-            var filter = this.getAttribute('data-filter');
-
-            for (var j = 0; j < buttons.length; j++) {
-              buttons[j].classList.remove('is-active');
-              buttons[j].setAttribute('aria-selected', 'false');
-            }
-            this.classList.add('is-active');
-            this.setAttribute('aria-selected', 'true');
-
-            var visibleCount = 0;
-            for (var k = 0; k < cards.length; k++) {
-              var tags = (cards[k].getAttribute('data-tags') || '').split(' ');
-              var show = filter === 'all' || tags.indexOf(filter) !== -1;
-              cards[k].classList.toggle('is-hidden', !show);
-              if (show) {
-                cards[k].classList.add('is-visible');
-                visibleCount++;
-              }
-            }
-
-            if (emptyState) {
-              emptyState.classList.toggle('is-visible', visibleCount === 0);
-            }
-          });
-        }
-      }
-
-      /* 4. Animaciones de entrada con IntersectionObserver (0.05) + fallback de 4s */
-      function initReveals() {
-        var root = document.getElementById('gid28App');
-        var items = document.querySelectorAll('.gid28-reveal');
-        if (!root || !items.length) return;
-
-        if ('IntersectionObserver' in window) {
-          root.classList.add('gid28-js-ready');
-          var observer = new IntersectionObserver(function (entries) {
-            for (var i = 0; i < entries.length; i++) {
-              if (entries[i].isIntersecting) {
-                entries[i].target.classList.add('is-visible');
-                observer.unobserve(entries[i].target);
-              }
-            }
-          }, { threshold: 0.05 });
-
-          for (var j = 0; j < items.length; j++) {
-            observer.observe(items[j]);
-          }
-        }
-
-        // Timeout de seguridad obligatorio de 4 segundos
-        setTimeout(function () {
-          for (var k = 0; k < items.length; k++) {
-            items[k].classList.add('is-visible');
-          }
-        }, 4000);
-      }
-
-      function boot() {
-        safe(initHeader, 'initHeader');
-        safe(initSmoothScroll, 'initSmoothScroll');
-        safe(initHotelFilters, 'initHotelFilters');
-        safe(initReveals, 'initReveals');
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
+      window.showToast = function(msg) {
+        const t = document.getElementById('gidToast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(window._gidToastTimer);
+        window._gidToastTimer = setTimeout(() => t.classList.remove('show'), 3600);
+      };
     })();
   </script>
+  
+  <script>
+    (function() {
+      const btns = document.querySelectorAll('[data-hfilter]');
+      const cards = document.querySelectorAll('.hotel-card');
+      btns.forEach(btn => {
+        btn.addEventListener('click', () => {
+          btns.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          const f = btn.dataset.hfilter;
+          cards.forEach(card => {
+            const tags = card.dataset.tags || '';
+            card.style.display = (f === 'all' || tags.includes(f)) ? 'flex' : 'none';
+          });
+        });
+      });
+    })();
+  </script>
+
 </body>
 </html>

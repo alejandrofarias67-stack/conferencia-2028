@@ -3,1591 +3,329 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Conferencia Nacional 2028 — The Gideons International Venezuela</title>
-
-  <!-- Google Fonts Oficiales: Montserrat (títulos y cuerpo), Saira (cuenta regresiva, badges y métricas) y Crimson Pro (cita bíblica) -->
+  <title>Inicio — Conferencia Nacional 2028 | The Gideons International Venezuela</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400&family=Montserrat:wght@400;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@400;500;600;700;800;900&family=Saira:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
   <style>
-    /* ==========================================================================
-       SISTEMA DE DISEÑO ENCAPSULADO (.gid28-app) — ELEMENTOR READY
-       Paleta y tipografía oficial de The Gideons International Venezuela.
-       ========================================================================== */
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      margin: 0;
-      padding: 0;
-      background-color: #FFFFFF;
-    }
-
-    .gid28-app {
-      /* Paleta Institucional Oficial */
-      --gid28-primary: #003946;        /* Dark Teal Principal */
-      --gid28-primary-deep: #002731;   /* Profundidad */
-      --gid28-teal: #146a7d;           /* Secondary Teal */
-      --gid28-burgundy: #59042a;       /* Burgundy Accent */
-      --gid28-cta: #f89920;            /* CTA Orange */
-      --gid28-cta-hover: #e08614;      /* CTA Hover */
-      --gid28-cta-soft: rgba(248, 153, 32, 0.14);
-      --gid28-warm: #ffcf67;           /* Warm Yellow */
-
-      /* Neutros y Superficies */
-      --gid28-white: #FFFFFF;
-      --gid28-surface-alt: #F5F7F8;
-      --gid28-ink: #1C2E35;
-      --gid28-muted: #52636E;
-      --gid28-slate: #82919c;
-      --gid28-border: #c0cad0;
-      --gid28-border-soft: rgba(192, 202, 208, 0.7);
-      --gid28-border-dark: rgba(255, 255, 255, 0.14);
-      --gid28-on-dark: rgba(255, 255, 255, 0.88);
-
-      /* Tipografía Oficial */
-      --gid28-font-sans: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
-      --gid28-font-display: 'Saira', 'Montserrat', sans-serif;
-      --gid28-font-serif: 'Crimson Pro', Georgia, serif;
-      --gid28-ease: cubic-bezier(0.22, 1, 0.36, 1);
-
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      font-weight: 400;
-      line-height: 1.65;
-      color: var(--gid28-ink);
-      background-color: var(--gid28-white);
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-      width: 100%;
-      overflow-x: hidden;
-    }
-
-    .gid28-app *,
-    .gid28-app *::before,
-    .gid28-app *::after {
-      box-sizing: border-box;
-    }
-
-    .gid28-app h1,
-    .gid28-app h2 {
-      font-family: var(--gid28-font-sans);
-      font-weight: 800;
-      margin: 0;
-      letter-spacing: -0.025em;
-    }
-
-    .gid28-app h3,
-    .gid28-app h4 {
-      font-family: var(--gid28-font-sans);
-      font-weight: 700;
-      margin: 0;
-      letter-spacing: -0.015em;
-    }
-
-    .gid28-app p {
-      font-family: var(--gid28-font-sans);
-      font-size: 15px;
-      font-weight: 400;
-      line-height: 1.65;
-      margin: 0;
-    }
-
-    .gid28-app a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    .gid28-app button {
-      font-family: var(--gid28-font-sans);
-      cursor: pointer;
-      border: none;
-      background: none;
-    }
-
-    .gid28-app svg {
-      display: block;
-      max-width: 100%;
-    }
-
-    .gid28-app .gid28-container {
-      width: 100%;
-      max-width: 1200px;
-      margin-inline: auto;
-      padding-inline: clamp(1.25rem, 4vw, 2.5rem);
-    }
-
-    /* Etiqueta de sección y títulos */
-    .gid28-app .gid28-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.6rem;
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gid28-teal);
-      margin-bottom: 0.65rem;
-    }
-
-    .gid28-app .gid28-eyebrow::before {
-      content: "";
-      width: 24px;
-      height: 2px;
-      background-color: var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-h2 {
-      font-size: clamp(1.8rem, 3.2vw, 2.55rem);
-      font-weight: 800;
-      line-height: 1.15;
-      color: var(--gid28-primary);
-      margin-bottom: 1rem;
-    }
-
-    /* Animación de entrada segura (nunca atrapa elementos en opacity: 0) */
-    .gid28-app .gid28-reveal {
-      opacity: 1;
-      transform: translateY(0);
-      transition: opacity 0.65s var(--gid28-ease), transform 0.65s var(--gid28-ease);
-    }
-
-    .gid28-app.gid28-js-ready .gid28-reveal:not(.is-visible) {
-      opacity: 0;
-      transform: translateY(18px);
-    }
-
-    /* Botones */
-    .gid28-app .gid28-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 0.55rem;
-      padding: 0.88rem 1.75rem;
-      border-radius: 999px;
-      font-family: var(--gid28-font-sans);
-      font-size: 13.5px;
-      font-weight: 700;
-      letter-spacing: 0.02em;
-      transition: transform 0.25s var(--gid28-ease), background-color 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease, color 0.25s ease;
-    }
-
-    .gid28-app .gid28-btn-cta,
-    .gid28-app a.gid28-btn-cta:visited {
-      background-color: var(--gid28-cta);
-      color: #003946 !important;
-      box-shadow: 0 10px 24px -10px rgba(248, 153, 32, 0.52);
-    }
-
-    .gid28-app .gid28-btn-cta:hover {
-      background-color: var(--gid28-cta-hover);
-      color: #003946 !important;
-      box-shadow: 0 14px 28px -10px rgba(224, 134, 20, 0.62);
-      transform: translateY(-2px);
-    }
-
-    .gid28-app .gid28-btn-outline,
-    .gid28-app a.gid28-btn-outline:visited {
-      background-color: rgba(255, 255, 255, 0.08);
-      color: #FFFFFF !important;
-      border: 1.5px solid rgba(255, 255, 255, 0.42);
-    }
-
-    .gid28-app .gid28-btn-outline:hover {
-      background-color: var(--gid28-teal);
-      border-color: var(--gid28-warm);
-      color: #FFFFFF !important;
-      transform: translateY(-2px);
-    }
-
-    /* ==========================================================================
-       1. HEADER STICKY BLANCO (.gid28-header) CON LOGO OFICIAL
-       ========================================================================== */
-    .gid28-app .gid28-header {
-      position: sticky;
-      top: 0;
-      z-index: 900;
-      background-color: #FFFFFF;
-      border-bottom: 1px solid #c0cad0;
-      transition: box-shadow 0.25s ease;
-    }
-
-    .gid28-app .gid28-header.is-scrolled {
-      box-shadow: 0 10px 28px -14px rgba(0, 57, 70, 0.16);
-    }
-
-    .gid28-app .gid28-nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 1.25rem;
-      min-height: 78px;
-    }
-
-    .gid28-app .gid28-brand {
-      display: inline-flex;
-      align-items: center;
-      flex-shrink: 0;
-    }
-
-    .gid28-app .gid28-logo-svg {
-      height: 44px;
-      width: auto;
-      display: block;
-    }
-
-    .gid28-app .gid28-nav-links {
-      display: flex;
-      align-items: center;
-      gap: 1.45rem;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link,
-    .gid28-app .gid28-header a.gid28-nav-link:visited {
-      font-family: var(--gid28-font-sans);
-      font-size: 13px;
-      font-weight: 600;
-      color: #003946 !important;
-      padding: 0.4rem 0;
-      position: relative;
-      transition: color 0.2s ease;
-      white-space: nowrap;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: 0;
-      width: 100%;
-      height: 2.5px;
-      background-color: #f89920;
-      transform: scaleX(0);
-      transform-origin: right;
-      transition: transform 0.25s var(--gid28-ease);
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active {
-      color: #146a7d !important;
-      font-weight: 700;
-    }
-
-    .gid28-app .gid28-header a.gid28-nav-link:hover::after,
-    .gid28-app .gid28-header a.gid28-nav-link.is-active::after {
-      transform: scaleX(1);
-      transform-origin: left;
-    }
-
-    .gid28-app .gid28-nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-    }
-
-    .gid28-app .gid28-nav-cta {
-      padding: 0.65rem 1.35rem;
-    }
-
-    .gid28-app .gid28-burger {
-      display: none;
-      width: 42px;
-      height: 42px;
-      border-radius: 50%;
-      border: 1px solid #c0cad0;
-      background-color: #F5F7F8;
-      align-items: center;
-      justify-content: center;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .gid28-app .gid28-burger span {
-      display: block;
-      width: 18px;
-      height: 2px;
-      background-color: #003946;
-      transition: transform 0.25s ease;
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(1) {
-      transform: translateY(3.5px) rotate(45deg);
-    }
-
-    .gid28-app .gid28-burger.is-open span:nth-child(2) {
-      transform: translateY(-3.5px) rotate(-45deg);
-    }
-
-    .gid28-app .gid28-mobile-drawer {
-      display: none;
-      background-color: #FFFFFF;
-      border-top: 1px solid #c0cad0;
-      padding: 1.25rem clamp(1.25rem, 4vw, 2.5rem) 1.75rem;
-      box-shadow: 0 18px 34px -16px rgba(0, 57, 70, 0.2);
-    }
-
-    .gid28-app .gid28-mobile-drawer.is-open {
-      display: block;
-    }
-
-    .gid28-app .gid28-mobile-list {
-      list-style: none;
-      margin: 0 0 1.25rem;
-      padding: 0;
-    }
-
-    .gid28-app .gid28-mobile-list a {
-      display: block;
-      padding: 0.75rem 0;
-      font-family: var(--gid28-font-sans);
-      font-size: 14px;
-      font-weight: 700;
-      color: #003946 !important;
-      border-bottom: 1px solid rgba(192, 202, 208, 0.55);
-    }
-
-    .gid28-app .gid28-mobile-list a.is-active {
-      color: #146a7d !important;
-    }
-
-    /* ==========================================================================
-       2. HERO + CUENTA REGRESIVA (.gid28-hero)
-       ========================================================================== */
-    .gid28-app .gid28-hero {
-      position: relative;
-      background: linear-gradient(155deg, #002731 0%, #003946 52%, #0d4f5f 100%);
-      color: var(--gid28-white);
-      padding: clamp(3.75rem, 7vw, 5.75rem) 0 clamp(6rem, 9vw, 8rem);
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-hero-mesh {
-      position: absolute;
-      inset: 0;
-      pointer-events: none;
-      background:
-        radial-gradient(circle at 18% 22%, rgba(20, 106, 125, 0.48) 0%, transparent 50%),
-        radial-gradient(circle at 82% 20%, rgba(248, 153, 32, 0.16) 0%, transparent 46%),
-        radial-gradient(circle at 50% 96%, rgba(89, 4, 42, 0.25) 0%, transparent 48%);
-    }
-
-    .gid28-app .gid28-hero-content {
-      position: relative;
-      z-index: 2;
-      max-width: 840px;
-      margin-inline: auto;
-      text-align: center;
-    }
-
-    .gid28-app .gid28-hero-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      padding: 0.44rem 1.1rem;
-      border-radius: 999px;
-      background-color: var(--gid28-burgundy);
-      border: 1px solid rgba(255, 207, 103, 0.45);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      margin-bottom: 1.35rem;
-    }
-
-    .gid28-app .gid28-hero-title {
-      font-size: clamp(2.45rem, 5.6vw, 4.3rem);
-      font-weight: 900;
-      line-height: 1.08;
-      color: var(--gid28-white);
-      margin-bottom: 1rem;
-    }
-
-    .gid28-app .gid28-hero-title span {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app .gid28-hero-sub {
-      max-width: 640px;
-      margin: 0 auto 2.1rem;
-      color: var(--gid28-on-dark);
-      font-size: 15.5px;
-    }
-
-    /* Cuenta regresiva (Saira) */
-    .gid28-app .gid28-countdown {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: clamp(0.75rem, 2vw, 1.15rem);
-      max-width: 640px;
-      margin: 0 auto 2.35rem;
-    }
-
-    .gid28-app .gid28-cd-box {
-      background-color: rgba(0, 39, 49, 0.74);
-      border: 1px solid rgba(192, 202, 208, 0.24);
-      border-top: 3px solid var(--gid28-cta);
-      border-radius: 12px;
-      padding: 1.15rem 0.65rem;
-      backdrop-filter: blur(10px);
-    }
-
-    .gid28-app .gid28-cd-num {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: clamp(2rem, 4vw, 2.9rem);
-      font-weight: 700;
-      line-height: 1.02;
-      color: var(--gid28-white);
-      font-variant-numeric: tabular-nums;
-      margin-bottom: 0.25rem;
-    }
-
-    .gid28-app .gid28-cd-label {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 11px;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app .gid28-hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.9rem;
-    }
-
-    /* ==========================================================================
-       3. ACCESOS RÁPIDOS SUPERPUESTOS (4 TARJETAS)
-       ========================================================================== */
-    .gid28-app .gid28-quick-wrap {
-      position: relative;
-      z-index: 10;
-      margin-top: -48px;
-      padding-bottom: clamp(2.5rem, 5vw, 3.75rem);
-    }
-
-    .gid28-app .gid28-quick-grid {
-      display: grid;
-      grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: 1.2rem;
-    }
-
-    .gid28-app .gid28-qcard {
-      background-color: var(--gid28-white);
-      border: 1px solid var(--gid28-border-soft);
-      border-top: 3px solid var(--gid28-teal);
-      border-radius: 12px;
-      padding: 1.5rem 1.35rem;
-      box-shadow: 0 14px 32px -16px rgba(0, 57, 70, 0.16);
-      transition: transform 0.28s var(--gid28-ease), box-shadow 0.28s var(--gid28-ease), border-top-color 0.25s ease;
-    }
-
-    .gid28-app .gid28-qcard:hover {
-      transform: translateY(-5px);
-      border-top-color: var(--gid28-cta);
-      box-shadow: 0 22px 40px -16px rgba(0, 57, 70, 0.24);
-    }
-
-    .gid28-app .gid28-qcard-head {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      margin-bottom: 0.95rem;
-    }
-
-    .gid28-app .gid28-qcard-icon {
-      width: 42px;
-      height: 42px;
-      border-radius: 10px;
-      background-color: rgba(20, 106, 125, 0.1);
-      color: var(--gid28-teal);
-      display: grid;
-      place-items: center;
-      transition: background-color 0.25s ease, color 0.25s ease;
-    }
-
-    .gid28-app .gid28-qcard:hover .gid28-qcard-icon {
-      background-color: var(--gid28-cta-soft);
-      color: var(--gid28-cta-hover);
-    }
-
-    .gid28-app .gid28-qcard h3 {
-      font-size: 16px;
-      color: var(--gid28-primary);
-      margin-bottom: 0.45rem;
-    }
-
-    .gid28-app .gid28-qcard p {
-      font-size: 14px;
-      color: var(--gid28-muted);
-    }
-
-    /* ==========================================================================
-       4. ACERCA DE LA CONVENCIÓN (2 COLUMNAS ASIMÉTRICAS)
-       ========================================================================== */
-    .gid28-app .gid28-section {
-      padding: clamp(3.5rem, 6vw, 5.25rem) 0;
-      background-color: var(--gid28-white);
-    }
-
-    .gid28-app .gid28-about-grid {
-      display: grid;
-      grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
-      gap: clamp(2rem, 5vw, 4rem);
-      align-items: center;
-    }
-
-    .gid28-app .gid28-about-copy p + p {
-      margin-top: 1rem;
-    }
-
-    .gid28-app .gid28-about-copy p {
-      color: var(--gid28-muted);
-    }
-
-    .gid28-app .gid28-stats {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1rem;
-      margin-top: 1.85rem;
-      padding-top: 1.5rem;
-      border-top: 1px solid var(--gid28-border);
-    }
-
-    .gid28-app .gid28-stat strong {
-      display: block;
-      font-family: var(--gid28-font-display);
-      font-size: 25px;
-      font-weight: 700;
-      color: var(--gid28-teal);
-      line-height: 1.1;
-    }
-
-    .gid28-app .gid28-stat span {
-      display: block;
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--gid28-slate);
-      margin-top: 0.25rem;
-    }
-
-    /* Tarjeta de cita bíblica con Crimson Pro */
-    .gid28-app .gid28-quote-card {
-      position: relative;
-      background: linear-gradient(155deg, var(--gid28-primary) 0%, var(--gid28-primary-deep) 100%);
-      color: var(--gid28-white);
-      border-radius: 16px;
-      padding: clamp(2rem, 3.5vw, 2.65rem);
-      box-shadow: 0 22px 44px -18px rgba(0, 57, 70, 0.42);
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-quote-card::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 4px;
-      background: linear-gradient(180deg, var(--gid28-cta) 0%, var(--gid28-warm) 100%);
-    }
-
-    .gid28-app .gid28-quote-title {
-      font-family: var(--gid28-font-serif);
-      font-weight: 600;
-      font-size: 24px;
-      line-height: 1.28;
-      color: var(--gid28-warm);
-      margin-bottom: 1rem;
-    }
-
-    .gid28-app .gid28-quote-card p {
-      font-family: var(--gid28-font-serif);
-      font-style: italic;
-      font-size: 18px;
-      line-height: 1.6;
-      color: var(--gid28-on-dark);
-      margin-bottom: 1.45rem;
-    }
-
-    .gid28-app .gid28-quote-tag {
-      display: inline-block;
-      padding: 0.38rem 0.85rem;
-      border-radius: 6px;
-      background-color: var(--gid28-burgundy);
-      border: 1px solid rgba(255, 207, 103, 0.4);
-      font-family: var(--gid28-font-display);
-      font-size: 11px;
-      font-weight: 700;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--gid28-warm);
-    }
-
-    /* ==========================================================================
-       5. PILARES DE LA CONFERENCIA (6 TARJETAS — SECCIÓN ALTERNA #F5F7F8)
-       ========================================================================== */
-    .gid28-app .gid28-pillars {
-      background-color: var(--gid28-surface-alt);
-      border-top: 1px solid var(--gid28-border-soft);
-      border-bottom: 1px solid var(--gid28-border-soft);
-    }
-
-    .gid28-app .gid28-section-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: flex-end;
-      gap: 1.25rem;
-      margin-bottom: 2.5rem;
-    }
-
-    .gid28-app .gid28-section-head p {
-      max-width: 440px;
-      color: var(--gid28-muted);
-    }
-
-    .gid28-app .gid28-pillars-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 1.35rem;
-    }
-
-    .gid28-app .gid28-pillar-card {
-      background-color: var(--gid28-white);
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 14px;
-      padding: 1.85rem 1.55rem;
-      transition: transform 0.28s var(--gid28-ease), border-color 0.25s ease, box-shadow 0.28s ease;
-    }
-
-    .gid28-app .gid28-pillar-card:hover {
-      border-color: var(--gid28-teal);
-      transform: translateY(-4px);
-      box-shadow: 0 18px 34px -18px rgba(0, 57, 70, 0.18);
-    }
-
-    .gid28-app .gid28-pillar-icon {
-      width: 46px;
-      height: 46px;
-      border-radius: 12px;
-      background-color: rgba(20, 106, 125, 0.1);
-      color: var(--gid28-teal);
-      display: grid;
-      place-items: center;
-      margin-bottom: 1.15rem;
-      transition: background-color 0.25s ease, color 0.25s ease;
-    }
-
-    .gid28-app .gid28-pillar-card:hover .gid28-pillar-icon {
-      background-color: var(--gid28-primary);
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app .gid28-pillar-card h3 {
-      font-size: 17px;
-      color: var(--gid28-primary);
-      margin-bottom: 0.55rem;
-    }
-
-    .gid28-app .gid28-pillar-card p {
-      font-size: 14.5px;
-      color: var(--gid28-muted);
-    }
-
-    /* ==========================================================================
-       6. VIDEOS PROMOCIONALES (2 TARJETAS + MODAL)
-       ========================================================================== */
-    .gid28-app .gid28-videos-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 1.75rem;
-    }
-
-    .gid28-app .gid28-video-card {
-      background-color: var(--gid28-white);
-      border: 1px solid var(--gid28-border-soft);
-      border-radius: 16px;
-      overflow: hidden;
-      box-shadow: 0 14px 32px -18px rgba(0, 57, 70, 0.16);
-      transition: transform 0.28s var(--gid28-ease), border-color 0.25s ease;
-    }
-
-    .gid28-app .gid28-video-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--gid28-teal);
-    }
-
-    .gid28-app .gid28-poster {
-      position: relative;
-      aspect-ratio: 16 / 9;
-      background: linear-gradient(135deg, var(--gid28-primary-deep) 0%, var(--gid28-teal) 60%, var(--gid28-primary) 100%);
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      padding: 1.15rem;
-      cursor: pointer;
-    }
-
-    .gid28-app .gid28-poster-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-    }
-
-    .gid28-app .gid28-poster-tag {
-      padding: 0.3rem 0.78rem;
-      border-radius: 999px;
-      background-color: rgba(89, 4, 42, 0.88);
-      border: 1px solid rgba(255, 207, 103, 0.5);
-      color: var(--gid28-warm);
-      font-family: var(--gid28-font-display);
-      font-size: 10.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-    }
-
-    .gid28-app .gid28-play-btn {
-      margin: auto;
-      width: 64px;
-      height: 64px;
-      border-radius: 50%;
-      background-color: var(--gid28-cta);
-      color: var(--gid28-primary);
-      display: grid;
-      place-items: center;
-      box-shadow: 0 0 0 10px rgba(248, 153, 32, 0.26);
-      transition: transform 0.25s var(--gid28-ease), background-color 0.25s ease, color 0.25s ease;
-    }
-
-    .gid28-app .gid28-poster:hover .gid28-play-btn {
-      transform: scale(1.08);
-      background-color: var(--gid28-warm);
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-video-body {
-      padding: 1.4rem 1.55rem;
-    }
-
-    .gid28-app .gid28-video-body h3 {
-      font-size: 18px;
-      color: var(--gid28-primary);
-      margin-bottom: 0.45rem;
-    }
-
-    .gid28-app .gid28-video-body p {
-      font-size: 14.5px;
-      color: var(--gid28-muted);
-    }
-
-    /* ==========================================================================
-       7. CTA BANNER & FOOTER INSTITUCIONAL (#003946) CON LOGO EN BADGE BLANCO
-       ========================================================================== */
-    .gid28-app .gid28-cta-banner {
-      background: linear-gradient(135deg, var(--gid28-primary) 0%, var(--gid28-teal) 100%);
-      color: var(--gid28-white);
-      border-radius: 18px;
-      padding: clamp(2.5rem, 4.5vw, 3.75rem) clamp(1.5rem, 4vw, 3rem);
-      text-align: center;
-      border: 1px solid rgba(255, 207, 103, 0.3);
-      box-shadow: 0 22px 44px -20px rgba(0, 57, 70, 0.35);
-    }
-
-    .gid28-app .gid28-cta-banner .gid28-eyebrow {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app .gid28-cta-banner h2 {
-      font-size: clamp(1.7rem, 3.2vw, 2.45rem);
-      font-weight: 800;
-      color: var(--gid28-white);
-      margin-bottom: 0.85rem;
-    }
-
-    .gid28-app .gid28-cta-banner p {
-      max-width: 590px;
-      margin: 0 auto 1.75rem;
-      color: var(--gid28-on-dark);
-    }
-
-    .gid28-app .gid28-footer {
-      background-color: #003946;
-      color: var(--gid28-on-dark);
-      padding: 3.5rem 0 2rem;
-      border-top: 3px solid var(--gid28-cta);
-    }
-
-    .gid28-app .gid28-footer-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 2rem;
-      padding-bottom: 2.25rem;
-      border-bottom: 1px solid var(--gid28-border-dark);
-    }
-
-    /* Badge blanco redondeado para mostrar el logo oficial con 100% contraste en el footer oscuro */
-    .gid28-app .gid28-footer-logo-badge {
-      background: #FFFFFF;
-      padding: 10px 18px;
-      border-radius: 10px;
-      display: inline-flex;
-      align-items: center;
-      box-shadow: 0 8px 20px -10px rgba(0, 0, 0, 0.35);
-    }
-
-    .gid28-app .gid28-footer h4 {
-      font-family: var(--gid28-font-display);
-      font-size: 12.5px;
-      font-weight: 700;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--gid28-warm);
-      margin-bottom: 0.95rem;
-    }
-
-    .gid28-app .gid28-footer-links {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-
-    .gid28-app .gid28-footer-links a {
-      font-size: 13.5px;
-      color: rgba(255, 255, 255, 0.84);
-      transition: color 0.2s ease;
-    }
-
-    .gid28-app .gid28-footer-links a:hover {
-      color: var(--gid28-warm);
-    }
-
-    .gid28-app .gid28-footer-bottom {
-      padding-top: 1.5rem;
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 12.5px;
-      color: var(--gid28-border);
-    }
-
-    /* ==========================================================================
-       MODAL DE VIDEO
-       ========================================================================== */
-    .gid28-app .gid28-modal {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      background-color: rgba(0, 39, 49, 0.88);
-      backdrop-filter: blur(6px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 1.25rem;
-    }
-
-    .gid28-app .gid28-modal.is-open {
-      display: flex;
-    }
-
-    .gid28-app .gid28-modal-dialog {
-      width: 100%;
-      max-width: 780px;
-      background-color: var(--gid28-primary);
-      border: 1px solid rgba(255, 207, 103, 0.45);
-      border-radius: 16px;
-      overflow: hidden;
-    }
-
-    .gid28-app .gid28-modal-head {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding: 1rem 1.35rem;
-      border-bottom: 1px solid var(--gid28-border-dark);
-      color: var(--gid28-white);
-    }
-
-    .gid28-app .gid28-modal-head h3 {
-      font-size: 16px;
-      color: var(--gid28-white);
-    }
-
-    .gid28-app .gid28-modal-close {
-      width: 34px;
-      height: 34px;
-      border-radius: 50%;
-      background-color: rgba(255, 255, 255, 0.12);
-      color: var(--gid28-white);
-      font-size: 20px;
-      display: grid;
-      place-items: center;
-    }
-
-    .gid28-app .gid28-modal-close:hover {
-      background-color: var(--gid28-cta);
-      color: var(--gid28-primary);
-    }
-
-    .gid28-app .gid28-modal-player {
-      aspect-ratio: 16 / 9;
-      background-color: var(--gid28-primary-deep);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 2rem;
-      color: var(--gid28-on-dark);
-    }
-
-    .gid28-app .gid28-modal-player iframe {
-      width: 100%;
-      height: 100%;
-      border: 0;
-    }
-
-    /* ==========================================================================
-       RESPONSIVE BREAKPOINTS
-       ========================================================================== */
-    @media (max-width: 1080px) {
-      .gid28-app .gid28-nav-links,
-      .gid28-app .gid28-nav-cta {
-        display: none;
-      }
-      .gid28-app .gid28-burger {
-        display: inline-flex;
-      }
-      .gid28-app .gid28-quick-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .gid28-app .gid28-pillars-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
-
-    @media (max-width: 840px) {
-      .gid28-app .gid28-about-grid,
-      .gid28-app .gid28-videos-grid,
-      .gid28-app .gid28-footer-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-quick-wrap {
-        margin-top: -28px;
-      }
-    }
-
-    @media (max-width: 580px) {
-      .gid28-app .gid28-quick-grid,
-      .gid28-app .gid28-pillars-grid {
-        grid-template-columns: 1fr;
-      }
-      .gid28-app .gid28-countdown {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-      .gid28-app .gid28-logo-svg {
-        height: 38px;
-      }
-    }
-  </style>
+.gid28-countdown {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(76px, 108px));
+  gap: 14px;
+  margin: 0 auto 38px;
+}
+.gid28-cd-box {
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 14px 10px;
+}
+.gid28-cd-num {
+  font-family: var(--gid-font-display);
+  font-size: clamp(26px, 4vw, 38px);
+  font-weight: 700;
+  color: var(--gid-yellow);
+  line-height: 1.1;
+}
+.gid28-cd-lbl {
+  font-family: var(--gid-font-display);
+  font-size: 11px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.8);
+  margin-top: 4px;
+}
+.gid28-quick-card {
+  text-decoration: none;
+  border-top: 4px solid var(--gid-teal);
+}
+.gid28-quick-card.accent-orange { border-top-color: var(--gid-orange); }
+.gid28-quick-card.accent-burgundy { border-top-color: var(--gid-burgundy); }
+.gid28-video-banner {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  gap: 32px;
+  align-items: center;
+  background: #FFFFFF;
+  border: 1px solid var(--gid-border);
+  border-radius: 16px;
+  padding: 28px;
+}
+.gid28-video-thumb {
+  aspect-ratio: 16 / 9;
+  border-radius: 12px;
+  background: linear-gradient(135deg, var(--gid-dark), var(--gid-teal));
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  cursor: pointer;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+}
+.gid28-play-circle {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: var(--gid-orange);
+  color: var(--gid-dark);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  font-weight: 900;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  transition: transform 0.2s ease;
+}
+.gid28-video-thumb:hover .gid28-play-circle { transform: scale(1.08); }
+@media (max-width: 860px) {
+  .gid28-countdown { grid-template-columns: repeat(2, minmax(110px, 1fr)); }
+  .gid28-video-banner { grid-template-columns: 1fr; }
+}
+</style>
 </head>
-<body>
-
-  <div class="gid28-app" id="gid28App">
-
-    <!-- ======================================================================
-         1. STICKY WHITE HEADER CON LOGO OFICIAL
-         ====================================================================== -->
-    <header class="gid28-header" id="gid28Header">
-      <div class="gid28-container gid28-nav-inner">
-        <a href="#inicio" class="gid28-brand" aria-label="The Gideons International Venezuela">
-          <!-- En WordPress/Elementor reemplaza este SVG por: <img src="URL_DE_TU_MEDIA/Recurso-1@4x.png" alt="The Gideons International" style="height:44px;width:auto;"> -->
-          <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-            <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-            <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-            <!-- Llama naranja-rojo -->
-            <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-            <!-- Cántaro blanco de Gedeón con dos asas -->
-            <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-            <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-            <!-- Tipografía oficial apilada -->
-            <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-            <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-          </svg>
-        </a>
-
-        <nav class="gid28-nav-links" aria-label="Navegación principal">
-          <a href="#inicio" class="gid28-nav-link is-active">Inicio</a>
-          <a href="/registro/" class="gid28-nav-link">Registro</a>
-          <a href="/reservaciones/" class="gid28-nav-link">Reservaciones</a>
-          <a href="/pagos-aportes/" class="gid28-nav-link">Pagos/Aportes</a>
-          <a href="/ubicacion/" class="gid28-nav-link">Ubicación</a>
-          <a href="/jovenes/" class="gid28-nav-link">Jóvenes</a>
-          <a href="/recursos/" class="gid28-nav-link">Recursos</a>
-        </nav>
-
-        <div class="gid28-nav-actions">
-          <a href="#registro" class="gid28-btn gid28-btn-cta gid28-nav-cta">Inscribirse</a>
-          <button type="button" class="gid28-burger" id="gid28Burger" aria-label="Abrir menú de navegación" aria-expanded="false">
-            <span></span>
-            <span></span>
-          </button>
-        </div>
-      </div>
-
-      <div class="gid28-mobile-drawer" id="gid28MobileDrawer" aria-hidden="true">
-        <ul class="gid28-mobile-list">
-          <li><a href="#inicio" class="is-active">Inicio</a></li>
-          <li><a href="/registro/">Registro</a></li>
-          <li><a href="/reservaciones/">Reservaciones</a></li>
-          <li><a href="/pagos-aportes/">Pagos/Aportes</a></li>
-          <li><a href="/ubicacion/">Ubicación</a></li>
-          <li><a href="/jovenes/">Jóvenes</a></li>
-          <li><a href="/recursos/">Recursos</a></li>
+<body>  <header class="gid28-header">
+    <div class="gid28-header-inner">
+      <a href="index.html" class="gid28-logo" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <button class="gid28-menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">Menú ☰</button>
+      <nav aria-label="Navegación principal">
+        <ul class="gid28-nav" id="mainNav">
+          <li><a href="index.html" class="active">Inicio</a></li>
+          <li><a href="ubicacion.html">Ubicación</a></li>
+          <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+          <li><a href="jovenes.html">Jóvenes</a></li>
+          <li><a href="recursos.html">Recursos</a></li>
+          <li><a href="registro.html" class="gid28-btn-cta">Inscribirse</a></li>
         </ul>
-        <a href="#registro" class="gid28-btn gid28-btn-cta" style="width:100%;">Inscribirse</a>
-      </div>
-    </header>
-
-    <!-- ======================================================================
-         2. HERO SECTION + CUENTA REGRESIVA EN VIVO
-         ====================================================================== -->
-    <section class="gid28-hero" id="inicio">
-      <div class="gid28-hero-mesh" aria-hidden="true"></div>
-      <div class="gid28-container gid28-hero-content">
-        <div class="gid28-hero-badge gid28-reveal">EDICIÓN 2028 • VENEZUELA</div>
-        <h1 class="gid28-hero-title gid28-reveal">Conferencia Nacional <span>2028</span></h1>
-        <p class="gid28-hero-sub gid28-reveal">
-          7, 8 y 9 de Septiembre de 2028 • Un tiempo de compañerismo, capacitación y fe en acción.
+      </nav>
+    </div>
+  </header>
+  <main>
+    <section class="gid28-hero">
+      <div class="gid28-hero-inner">
+        <h1>Conferencia Nacional <span>Venezuela 2028</span></h1>
+        <p class="gid28-hero-desc">
+          Un encuentro nacional de fe, compañerismo, capacitación y visión compartida para Gedeones, Auxiliares y Jóvenes de toda Venezuela en la ciudad de Caracas.
         </p>
 
-        <div class="gid28-countdown gid28-reveal" aria-label="Cuenta regresiva hacia el 7 de septiembre de 2028">
-          <div class="gid28-cd-box">
-            <span class="gid28-cd-num" id="gid28Days">650</span>
-            <span class="gid28-cd-label">Días</span>
-          </div>
-          <div class="gid28-cd-box">
-            <span class="gid28-cd-num" id="gid28Hours">00</span>
-            <span class="gid28-cd-label">Horas</span>
-          </div>
-          <div class="gid28-cd-box">
-            <span class="gid28-cd-num" id="gid28Minutes">00</span>
-            <span class="gid28-cd-label">Minutos</span>
-          </div>
-          <div class="gid28-cd-box">
-            <span class="gid28-cd-num" id="gid28Seconds">00</span>
-            <span class="gid28-cd-label">Segundos</span>
-          </div>
+        <div class="gid28-countdown" aria-label="Cuenta regresiva a la conferencia">
+          <div class="gid28-cd-box"><div class="gid28-cd-num" id="cdDays">000</div><div class="gid28-cd-lbl">Días</div></div>
+          <div class="gid28-cd-box"><div class="gid28-cd-num" id="cdHours">00</div><div class="gid28-cd-lbl">Horas</div></div>
+          <div class="gid28-cd-box"><div class="gid28-cd-num" id="cdMins">00</div><div class="gid28-cd-lbl">Min</div></div>
+          <div class="gid28-cd-box"><div class="gid28-cd-num" id="cdSecs">00</div><div class="gid28-cd-lbl">Seg</div></div>
         </div>
 
-        <div class="gid28-hero-actions gid28-reveal">
-          <a href="#registro" class="gid28-btn gid28-btn-cta">Inscribirse Ahora</a>
-          <a href="#acerca" class="gid28-btn gid28-btn-outline">Ver Detalles</a>
+        <div class="gid28-hero-actions">
+          <a href="registro.html" class="gid28-btn-cta">Inscribirme y Ver Cuotas</a>
+          <a href="ubicacion.html" class="gid28-btn-outline-light">Ver Sede y Hospedaje</a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         3. OVERLAPPING 4-CARD QUICK ACCESS STRIP
-         ====================================================================== -->
-    <section class="gid28-quick-wrap" id="registro" aria-label="Accesos rápidos">
+    <section class="gid28-section">
       <div class="gid28-container">
-        <div class="gid28-quick-grid">
-          <a href="/registro/" class="gid28-qcard gid28-reveal" onclick="if(location.protocol==='about:'||location.hostname===''){event.preventDefault();document.getElementById('cta-final').scrollIntoView({behavior:'smooth'});}">
-            <div class="gid28-qcard-head">
-              <span class="gid28-qcard-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M19 8v6M22 11h-6"/></svg>
-              </span>
-            </div>
-            <h3>Registro Nacional</h3>
-            <p>Inscripción oficial de miembros y delegaciones.</p>
-          </a>
-
-          <a href="/reservaciones/" class="gid28-qcard gid28-reveal" onclick="if(location.protocol==='about:'||location.hostname===''){event.preventDefault();document.getElementById('cta-final').scrollIntoView({behavior:'smooth'});}">
-            <div class="gid28-qcard-head">
-              <span class="gid28-qcard-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18"/><path d="M5 21V7l8-4v18"/><path d="M19 21V11l-6-4"/></svg>
-              </span>
-            </div>
-            <h3>Reservaciones</h3>
-            <p>Hospedaje, traslados y alimentación.</p>
-          </a>
-
-          <a href="/pagos-aportes/" class="gid28-qcard gid28-reveal" onclick="if(location.protocol==='about:'||location.hostname===''){event.preventDefault();document.getElementById('cta-final').scrollIntoView({behavior:'smooth'});}">
-            <div class="gid28-qcard-head">
-              <span class="gid28-qcard-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg>
-              </span>
-            </div>
-            <h3>Pagos y Aportes</h3>
-            <p>Registro de transferencias y comprobantes.</p>
-          </a>
-
-          <a href="/ubicacion/" class="gid28-qcard gid28-reveal" onclick="if(location.protocol==='about:'||location.hostname===''){event.preventDefault();document.getElementById('cta-final').scrollIntoView({behavior:'smooth'});}">
-            <div class="gid28-qcard-head">
-              <span class="gid28-qcard-icon" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
-              </span>
-            </div>
-            <h3>Ubicación y Sedes</h3>
-            <p>Hotel sede y opciones de alojamiento.</p>
-          </a>
+        <div class="gid28-section-head centered">
+          <div class="gid28-eyebrow">Accesos Directos</div>
+          <h2>Todo lo que necesitas para planificar tu asistencia</h2>
+          <p>Explora las secciones oficiales de la Conferencia Nacional y organiza tu viaje junto a tu campamento.</p>
         </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         4. ACERCA DE LA CONVENCIÓN (2 COLUMNAS ASIMÉTRICAS)
-         ====================================================================== -->
-    <section class="gid28-section" id="acerca">
-      <div class="gid28-container gid28-about-grid">
-        <div class="gid28-about-copy gid28-reveal">
-          <span class="gid28-eyebrow">Propósito</span>
-          <h2 class="gid28-h2">Acerca de la Convención</h2>
-          <p>
-            La Conferencia Nacional 2028 de The Gideons International en Venezuela reúne a miembros, auxiliares y jóvenes de todo el país en tres jornadas dedicadas a la comunión fraternal, la edificación espiritual y la proyección ministerial.
-          </p>
-          <p>
-            Será una oportunidad clave para compartir testimonios, fortalecer el trabajo conjunto con las iglesias locales y equipar a cada campamento con herramientas renovadas para continuar llevando la Palabra de Dios a toda Venezuela.
-          </p>
-
-          <div class="gid28-stats">
-            <div class="gid28-stat">
-              <strong>3 Días</strong>
-              <span>de Conferencia</span>
-            </div>
-            <div class="gid28-stat">
-              <strong>6 Áreas</strong>
-              <span>de Impacto</span>
-            </div>
-            <div class="gid28-stat">
-              <strong>100%</strong>
-              <span>Enfoque Ministerial</span>
-            </div>
-          </div>
-        </div>
-
-        <aside class="gid28-quote-card gid28-reveal" aria-label="Lema referencial">
-          <h3 class="gid28-quote-title">Servir con excelencia, entrega genuina y propósito eterno</h3>
-          <p>
-            “Inspirados en el llamado bíblico de Colosenses 3:23-24 a realizar cada labor de todo corazón como para el Señor, caminamos unidos hacia la Conferencia Nacional 2028.”
-          </p>
-          <span class="gid28-quote-tag">Lema Referencial • Editable para 2028</span>
-        </aside>
-      </div>
-    </section>
-
-    <!-- ======================================================================
-         5. PILARES DE LA CONFERENCIA (6-CARD BENTO GRID)
-         ====================================================================== -->
-    <section class="gid28-section gid28-pillars" id="pilares">
-      <div class="gid28-container">
-        <div class="gid28-section-head gid28-reveal">
-          <div>
-            <span class="gid28-eyebrow">Áreas Clave</span>
-            <h2 class="gid28-h2" style="margin-bottom:0;">Pilares de la Conferencia</h2>
-          </div>
-          <p>
-            Seis ejes diseñados para ofrecer una experiencia equilibrada de unidad, aprendizaje y renovación espiritual para toda la familia.
-          </p>
-        </div>
-
-        <div class="gid28-pillars-grid">
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-            </div>
-            <h3>Compañerismo</h3>
-            <p>Encuentros fraternales para estrechar lazos entre campamentos, intercambiar experiencias y celebrar juntos el servicio.</p>
-          </article>
-
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-            </div>
-            <h3>Inspiración</h3>
-            <p>Plenarias y testimonios reales que muestran el impacto transformador de las Escrituras en comunidades de todo el país.</p>
-          </article>
-
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-            </div>
-            <h3>Capacitación</h3>
-            <p>Talleres prácticos enfocados en liderazgo local, distribuciones estratégicas y presentaciones efectivas en iglesias.</p>
-          </article>
-
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></svg>
-            </div>
-            <h3>Música Especial</h3>
-            <p>Tiempos de alabanza congregacional y participaciones musicales preparadas para elevar el espíritu en cada sesión.</p>
-          </article>
-
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M12 22c4.97 0 9-4.03 9-9-4.97 0-9 4.03-9 9Z"/><path d="M12 22c-4.97 0-9-4.03-9-9 4.97 0 9 4.03 9 9Z"/><path d="M12 13V3"/></svg>
-            </div>
-            <h3>Oración</h3>
-            <p>Espacios dedicados a la intercesión unida por Venezuela, las iglesias colaboradoras y el alcance global del ministerio.</p>
-          </article>
-
-          <article class="gid28-pillar-card gid28-reveal">
-            <div class="gid28-pillar-icon" aria-hidden="true">
-              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><path d="m10 8 6 4-6 4V8Z"/></svg>
-            </div>
+        <div class="gid28-grid-4">
+          <a href="registro.html" class="gid28-card gid28-quick-card accent-orange">
+            <span class="gid28-badge gid28-badge-orange">Paso 1</span>
+            <h3>Registro y Pagos por Cuotas</h3>
+            <p>Inscríbete en línea, calcula cuotas mensuales o quincenales y consulta tu estado de cuenta.</p>
+          </a>
+          <a href="ubicacion.html" class="gid28-card gid28-quick-card">
+            <span class="gid28-badge">Caracas</span>
+            <h3>Sede y Hospedaje</h3>
+            <p>Conoce el Hotel Sede Oficial, el Gran Salón Ejecutivo y opciones económicas cercanas.</p>
+          </a>
+          <a href="jovenes.html" class="gid28-card gid28-quick-card accent-burgundy">
+            <span class="gid28-badge gid28-badge-burgundy">12 a 17 años</span>
             <h3>Programa Juvenil</h3>
-            <p>Actividades formativas, dinámicas y salidas programadas diseñadas especialmente para los jóvenes participantes.</p>
-          </article>
+            <p>Actividades, salidas guiadas en Caracas y supervisión dedicada para la nueva generación.</p>
+          </a>
+          <a href="recursos.html" class="gid28-card gid28-quick-card">
+            <span class="gid28-badge">Campamentos</span>
+            <h3>Centro de Recursos</h3>
+            <p>Descarga folletos, videos promocionales, pack de logos y calendario de oración.</p>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         6. VIDEOS PROMOCIONALES (2 TARJETAS + MODAL INTERACTIVO)
-         ====================================================================== -->
-    <section class="gid28-section" id="videos">
+    <section class="gid28-quote-band">
+      <div class="gid28-quote-inner">
+        <p class="gid28-quote-text">“Por tanto, id, y haced discípulos a todas las naciones… y he aquí yo estoy con vosotros todos los días, hasta el fin del mundo.”</p>
+        <div class="gid28-quote-ref">Mateo 28:19–20 · Unidos en la Gran Comisión</div>
+      </div>
+    </section>
+
+    <section class="gid28-section gid28-section-alt">
       <div class="gid28-container">
-        <div class="gid28-section-head gid28-reveal">
-          <div>
-            <span class="gid28-eyebrow">Multimedia</span>
-            <h2 class="gid28-h2" style="margin-bottom:0;">Videos Promocionales</h2>
-          </div>
-          <p>
-            Haz clic en cualquiera de las tarjetas para abrir el reproductor y compartir el avance oficial en tu campamento.
-          </p>
+        <div class="gid28-section-head centered">
+          <div class="gid28-eyebrow">Experiencia Nacional</div>
+          <h2>Seis pilares que transforman nuestra conferencia</h2>
+          <p>Tres jornadas diseñadas para fortalecer nuestra vocación de servicio y el compañerismo entre todos los campamentos del país.</p>
         </div>
-
-        <div class="gid28-videos-grid">
-          <article class="gid28-video-card gid28-reveal">
-            <div class="gid28-poster" role="button" tabindex="0" data-video-title="Conferencia Nacional 2028 — Video Promocional" data-video-embed="" aria-label="Reproducir Video Promocional de la Conferencia Nacional">
-              <div class="gid28-poster-top">
-                <span class="gid28-poster-tag">Avance Oficial</span>
-              </div>
-              <div class="gid28-play-btn" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-              </div>
-              <div></div>
-            </div>
-            <div class="gid28-video-body">
-              <h3>Conferencia Nacional 2028</h3>
-              <p>Invitación oficial a la Conferencia Nacional del 7 al 9 de septiembre de 2028 en Venezuela.</p>
-            </div>
+        <div class="gid28-grid-3">
+          <article class="gid28-card">
+            <span class="gid28-badge">01 · Compañerismo</span>
+            <h3>Reencuentro Nacional</h3>
+            <p>Espacios de comunión fraternal entre Gedeones, Auxiliares y familias llegadas de cada estado de Venezuela.</p>
           </article>
-
-          <article class="gid28-video-card gid28-reveal">
-            <div class="gid28-poster" role="button" tabindex="0" data-video-title="Promoción Juvenil 2028" data-video-embed="" aria-label="Reproducir Promoción Juvenil">
-              <div class="gid28-poster-top">
-                <span class="gid28-poster-tag">Juventud</span>
-              </div>
-              <div class="gid28-play-btn" aria-hidden="true">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
-              </div>
-              <div></div>
-            </div>
-            <div class="gid28-video-body">
-              <h3>Promoción Juvenil</h3>
-              <p>Conoce las actividades, talleres y salidas recreativas preparadas para los jóvenes.</p>
-            </div>
+          <article class="gid28-card">
+            <span class="gid28-badge">02 · Inspiración</span>
+            <h3>Sesiones Plenarias</h3>
+            <p>Mensajes bíblicos desafiantes y testimonios reales del impacto de la Palabra de Dios en vidas transformadas.</p>
           </article>
+          <article class="gid28-card">
+            <span class="gid28-badge">03 · Capacitación</span>
+            <h3>Talleres Prácticos</h3>
+            <p>Herramientas actualizadas para fortalecer la distribución de Escrituras, membresía y servicio en campamentos.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge">04 · Adoración</span>
+            <h3>Música Especial</h3>
+            <p>Tiempos de alabanza congregacional e himnos clásicos que elevan el corazón en unidad.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge">05 · Intercesión</span>
+            <h3>Cadenas de Oración</h3>
+            <p>Momentos dedicados a clamar por Venezuela, las iglesias locales y cada distribución futura.</p>
+          </article>
+          <article class="gid28-card">
+            <span class="gid28-badge gid28-badge-burgundy">06 · Generaciones</span>
+            <h3>Juventud con Propósito</h3>
+            <p>Una agenda paralela dinámica y segura para que los hijos de miembros vivan su propia experiencia.</p>
+          </article>
+        </div>
+        <div style="text-align: center; margin-top: 32px;">
+          <a href="aspectos-destacados.html" class="gid28-btn-dark">Explorar Aspectos Destacados</a>
         </div>
       </div>
     </section>
 
-    <!-- ======================================================================
-         7. CTA BAND & FOOTER INSTITUCIONAL (#003946) CON LOGO EN BADGE BLANCO
-         ====================================================================== -->
-    <section class="gid28-section" id="cta-final" style="padding-top:0;">
+    <section class="gid28-section">
       <div class="gid28-container">
-        <div class="gid28-cta-banner gid28-reveal">
-          <span class="gid28-eyebrow" style="justify-content:center;">7, 8 y 9 de Septiembre de 2028</span>
-          <h2>Prepárese junto a su campamento</h2>
-          <p>
-            Invitamos a los presidentes de campamento y miembros en todo el país a coordinar su participación con anticipación y mantenerse atentos a los próximos anuncios oficiales.
-          </p>
-          <a href="#registro" class="gid28-btn gid28-btn-cta">Ir a Inscripciones</a>
+        <div class="gid28-video-banner">
+          <div class="gid28-video-thumb" id="openPromoVideo" role="button" tabindex="0" aria-label="Reproducir video promocional">
+            <div class="gid28-play-circle">▶</div>
+            <span style="font-family: var(--gid-font-display); letter-spacing: 0.08em; text-transform: uppercase; font-size: 13px;">Ver Video Oficial (1:45)</span>
+          </div>
+          <div>
+            <div class="gid28-eyebrow">Video Promocional</div>
+            <h2 style="font-size: 28px; font-weight: 800; color: var(--gid-dark); margin-bottom: 12px;">Comparte la visión con tu campamento</h2>
+            <p style="color: var(--gid-muted); margin-bottom: 22px;">Presenta el video oficial en tu próxima reunión mensual y motiva a cada miembro y auxiliar a iniciar su plan de ahorro con tiempo.</p>
+            <div style="display: flex; flex-wrap: wrap; gap: 12px;">
+              <button type="button" class="gid28-btn-dark" id="openPromoVideoBtn">Reproducir Vista Previa</button>
+              <a href="recursos.html" class="gid28-btn-outline">Ir a Recursos Descargables</a>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <footer class="gid28-footer">
-      <div class="gid28-container">
-        <div class="gid28-footer-grid">
-          <div>
-            <a href="#inicio" class="gid28-footer-logo-badge" aria-label="The Gideons International Venezuela">
-              <!-- En WordPress/Elementor reemplaza este SVG por: <img src="URL_DE_TU_MEDIA/Recurso-1@4x.png" alt="The Gideons International" style="height:44px;width:auto;"> -->
-              <svg class="gid28-logo-svg" viewBox="0 0 260 66" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="The Gideons International">
-                <circle cx="33" cy="33" r="30" fill="#FFFFFF" stroke="#b49f63" stroke-width="4"/>
-                <circle cx="33" cy="33" r="25.5" fill="#003946"/>
-                <path d="M33.8 10.5c1.8 2.4 3.3 5.1 3 8.3-.2 1.8-.9 3.1-1.9 3.8h-4.1c-1.1-.8-1.8-2.2-1.7-4 .1-2.5 1.8-4.5 2.7-6.3.5-1 1-1.5 2-1.8z" fill="#d94e14"/>
-                <path d="M27.2 24.5h11.6c.6 0 1 .4 1 1v2.2c0 .6-.4 1.1-.8 1.5l-1 1c2.5 2.2 4 5.4 3.6 9.3-.4 3.8-2.2 6.8-3.8 9.9-.8 1.6-1.2 3.2-1.2 4.6h-7.2c0-1.4-.4-3-1.2-4.6-1.6-3.1-3.4-6.1-3.8-9.9-.4-3.9 1.1-7.1 3.6-9.3l-1-1c-.4-.4-.8-.9-.8-1.5v-2.2c0-.6.4-1 1-1z" fill="#FFFFFF"/>
-                <path d="M26.8 30.2c-4.4-.5-6.6 2.5-6.2 6.5.3 3.4 2.3 5.8 5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-                <path d="M39.2 30.2c4.4-.5 6.6 2.5 6.2 6.5-.3 3.4-2.3 5.8-5.4 6.5" fill="none" stroke="#FFFFFF" stroke-width="2.6" stroke-linecap="round"/>
-                <text x="74" y="30" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">The Gideons</text>
-                <text x="74" y="54" fill="#003946" font-family="Montserrat, 'Helvetica Neue', Arial, sans-serif" font-size="22.5" font-weight="600" letter-spacing="-0.3">International</text>
-              </svg>
-            </a>
-            <p style="margin-top:1rem;max-width:310px;color:rgba(255,255,255,0.84);">
-              Portal oficial de la Conferencia Nacional 2028. Unidos para compartir la Palabra de Dios en toda Venezuela.
-            </p>
-          </div>
-
-          <div>
-            <h4>Navegación</h4>
-            <ul class="gid28-footer-links">
-              <li><a href="#inicio">Inicio</a></li>
-              <li><a href="#acerca">Acerca de la Convención</a></li>
-              <li><a href="#pilares">Pilares</a></li>
-              <li><a href="#videos">Videos Promocionales</a></li>
-            </ul>
-          </div>
-
-          <div>
-            <h4>Accesos</h4>
-            <ul class="gid28-footer-links">
-              <li><a href="/registro/">Registro Nacional</a></li>
-              <li><a href="/reservaciones/">Reservaciones</a></li>
-              <li><a href="/pagos-aportes/">Pagos y Aportes</a></li>
-              <li><a href="/ubicacion/">Ubicación y Sedes</a></li>
-              <li><a href="/recursos/">Recursos</a></li>
-            </ul>
-          </div>
-        </div>
-
-        <div class="gid28-footer-bottom">
-          <span>© 2028 The Gideons International Venezuela. Todos los derechos reservados.</span>
-          <span>Conferencia Nacional · 7, 8 y 9 de Septiembre de 2028</span>
+    <section class="gid28-cta-band">
+      <div class="gid28-cta-inner">
+        <h2>¿Listo para asegurar tu lugar en Caracas?</h2>
+        <p>Regístrate hoy y elige la modalidad de abonos que mejor se adapte a tu presupuesto: contado, mensual, quincenal o abonos libres.</p>
+        <div class="gid28-hero-actions">
+          <a href="registro.html" class="gid28-btn-cta">Iniciar Registro Ahora</a>
+          <a href="ubicacion.html" class="gid28-btn-outline-light">Consultar Hospedaje</a>
         </div>
       </div>
-    </footer>
+    </section>
+  </main>
 
-    <!-- MODAL INTERACTIVO DE VIDEO -->
-    <div class="gid28-modal" id="gid28VideoModal" role="dialog" aria-modal="true" aria-labelledby="gid28ModalTitle" aria-hidden="true">
-      <div class="gid28-modal-dialog">
-        <div class="gid28-modal-head">
-          <h3 id="gid28ModalTitle">Video Promocional 2028</h3>
-          <button type="button" class="gid28-modal-close" id="gid28ModalClose" aria-label="Cerrar">×</button>
-        </div>
-        <div class="gid28-modal-player" id="gid28ModalPlayer">
-          <h3 style="color:#FFFFFF;font-size:18px;margin-bottom:0.5rem;">Espacio listo para video oficial 2028</h3>
-          <p style="max-width:440px;color:rgba(255,255,255,0.82);">
-            Agrega la URL embebida de YouTube o Vimeo en el atributo <code style="color:#ffcf67;">data-video-embed</code> de la tarjeta para reproducirlo aquí.
-          </p>
-        </div>
+  <div class="gid28-modal" id="videoModal" role="dialog" aria-modal="true" aria-labelledby="videoModalTitle">
+    <div class="gid28-modal-box">
+      <button class="gid28-modal-close" id="closeVideoModal" type="button" aria-label="Cerrar">✕</button>
+      <div class="gid28-eyebrow">Vista Previa Audiovisual</div>
+      <h3 id="videoModalTitle" style="color: var(--gid-dark); margin-bottom: 16px;">Video Promocional — Conferencia Nacional Venezuela 2028</h3>
+      <div style="aspect-ratio: 16/9; border-radius: 12px; background: var(--gid-dark); color: #FFFFFF; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 24px; text-align: center;">
+        <p style="font-family: var(--gid-font-display); color: var(--gid-yellow); font-size: 14px; letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 8px;">Espacio listo para iframe de YouTube / Vimeo</p>
+        <p style="max-width: 460px; font-size: 14px; color: rgba(255,255,255,0.84);">Inserta aquí el enlace embebido del video oficial de la Conferencia Nacional cuando esté publicado en el canal institucional.</p>
       </div>
     </div>
-
   </div>
+  <footer class="gid28-footer">
+    <div class="gid28-footer-inner">
+      <a href="index.html" class="gid28-footer-logo-wrap" aria-label="The Gideons International Venezuela">
+        <img src="assets/logo-gideons.png" alt="The Gideons International" class="gid28-logo-img">
+      </a>
+      <ul class="gid28-footer-links">
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="ubicacion.html">Ubicación</a></li>
+        <li><a href="aspectos-destacados.html">Aspectos Destacados</a></li>
+        <li><a href="jovenes.html">Jóvenes</a></li>
+        <li><a href="recursos.html">Recursos</a></li>
+        <li><a href="registro.html">Registro y Pagos</a></li>
+      </ul>
+    </div>
+    <div class="gid28-footer-bottom">
+      <span>© 2028 The Gideons International — Venezuela. Todos los derechos reservados.</span>
+      <span>Caracas, Venezuela · Conferencia Nacional</span>
+    </div>
+  </footer>
 
-  <!-- ========================================================================
-       JAVASCRIPT VANILLA EN IIFE (AISLAMIENTO CON TRY/CATCH + FALLBACK 4S)
-       ======================================================================== -->
+  <div class="gid28-toast" id="gidToast" role="status" aria-live="polite"></div>
+
   <script>
-    (function () {
-      'use strict';
-
-      /**
-       * Ejecuta cada módulo aislado para evitar errores en cascada dentro de WordPress.
-       */
-      function safe(fn, label) {
-        try {
-          fn();
-        } catch (err) {
-          if (window.console && console.warn) {
-            console.warn('[GID28 Inicio] ' + label + ':', err);
-          }
-        }
-      }
-
-      /* 1. Header sticky y menú móvil */
-      function initHeader() {
-        var header = document.getElementById('gid28Header');
-        var burger = document.getElementById('gid28Burger');
-        var drawer = document.getElementById('gid28MobileDrawer');
-
-        if (header) {
-          window.addEventListener('scroll', function () {
-            header.classList.toggle('is-scrolled', window.scrollY > 20);
-          }, { passive: true });
-        }
-
-        if (burger && drawer) {
-          burger.addEventListener('click', function () {
-            var open = drawer.classList.toggle('is-open');
-            burger.classList.toggle('is-open', open);
-            burger.setAttribute('aria-expanded', String(open));
-            drawer.setAttribute('aria-hidden', String(!open));
-          });
-
-          var links = drawer.querySelectorAll('a');
-          for (var i = 0; i < links.length; i++) {
-            links[i].addEventListener('click', function () {
-              drawer.classList.remove('is-open');
-              burger.classList.remove('is-open');
-              burger.setAttribute('aria-expanded', 'false');
-              drawer.setAttribute('aria-hidden', 'true');
-            });
-          }
-        }
-      }
-
-      /* 2. Scroll suave para anclas internas */
-      function initSmoothScroll() {
-        var anchors = document.querySelectorAll('.gid28-app a[href^="#"]');
-        for (var i = 0; i < anchors.length; i++) {
-          anchors[i].addEventListener('click', function (e) {
-            var href = this.getAttribute('href');
-            if (!href || href.length < 2) return;
-            var target = document.querySelector(href);
-            if (!target) return;
-            e.preventDefault();
-            var top = target.getBoundingClientRect().top + window.pageYOffset - 82;
-            window.scrollTo({ top: top, behavior: 'smooth' });
-          });
-        }
-      }
-
-      /* 3. Cuenta regresiva en vivo hacia el 7 de septiembre de 2028 (8:00 AM VE) */
-      function initCountdown() {
-        var target = new Date('2028-09-07T08:00:00-04:00').getTime();
-        var dEl = document.getElementById('gid28Days');
-        var hEl = document.getElementById('gid28Hours');
-        var mEl = document.getElementById('gid28Minutes');
-        var sEl = document.getElementById('gid28Seconds');
-        if (!dEl || !hEl || !mEl || !sEl) return;
-
-        function pad(v) {
-          return v < 10 ? '0' + v : String(v);
-        }
-
-        function tick() {
-          var diff = target - Date.now();
-          if (diff <= 0) {
-            dEl.textContent = '00';
-            hEl.textContent = '00';
-            mEl.textContent = '00';
-            sEl.textContent = '00';
-            return;
-          }
-          dEl.textContent = String(Math.floor(diff / 86400000));
-          hEl.textContent = pad(Math.floor((diff / 3600000) % 24));
-          mEl.textContent = pad(Math.floor((diff / 60000) % 60));
-          sEl.textContent = pad(Math.floor((diff / 1000) % 60));
-        }
-
-        tick();
-        setInterval(tick, 1000);
-      }
-
-      /* 4. IntersectionObserver con respaldo obligatorio de 4 segundos */
-      function initReveals() {
-        var root = document.getElementById('gid28App');
-        var items = document.querySelectorAll('.gid28-reveal');
-        if (!root || !items.length) return;
-
-        if ('IntersectionObserver' in window) {
-          root.classList.add('gid28-js-ready');
-          var observer = new IntersectionObserver(function (entries) {
-            for (var i = 0; i < entries.length; i++) {
-              if (entries[i].isIntersecting) {
-                entries[i].target.classList.add('is-visible');
-                observer.unobserve(entries[i].target);
-              }
-            }
-          }, { threshold: 0.05 });
-
-          for (var j = 0; j < items.length; j++) {
-            observer.observe(items[j]);
-          }
-        }
-
-        setTimeout(function () {
-          for (var k = 0; k < items.length; k++) {
-            items[k].classList.add('is-visible');
-          }
-        }, 4000);
-      }
-
-      /* 5. Modal interactivo de Videos */
-      function initVideoModal() {
-        var modal = document.getElementById('gid28VideoModal');
-        var titleEl = document.getElementById('gid28ModalTitle');
-        var playerEl = document.getElementById('gid28ModalPlayer');
-        var closeBtn = document.getElementById('gid28ModalClose');
-        var posters = document.querySelectorAll('.gid28-poster');
-        if (!modal || !titleEl || !playerEl || !posters.length) return;
-
-        var fallbackHTML = playerEl.innerHTML;
-
-        function open(title, url) {
-          titleEl.textContent = title || 'Video Promocional 2028';
-          if (url && url.trim() !== '') {
-            playerEl.innerHTML = '<iframe src="' + url + '" title="' + title + '" allow="autoplay; fullscreen" allowfullscreen></iframe>';
-          } else {
-            playerEl.innerHTML = fallbackHTML;
-          }
-          modal.classList.add('is-open');
-          modal.setAttribute('aria-hidden', 'false');
-        }
-
-        function close() {
-          modal.classList.remove('is-open');
-          modal.setAttribute('aria-hidden', 'true');
-          playerEl.innerHTML = fallbackHTML;
-        }
-
-        for (var i = 0; i < posters.length; i++) {
-          (function (el) {
-            el.addEventListener('click', function () {
-              open(el.getAttribute('data-video-title'), el.getAttribute('data-video-embed'));
-            });
-            el.addEventListener('keydown', function (e) {
-              if (e.key === 'Enter' || e.key === ' ') {
-                e.preventDefault();
-                open(el.getAttribute('data-video-title'), el.getAttribute('data-video-embed'));
-              }
-            });
-          })(posters[i]);
-        }
-
-        if (closeBtn) closeBtn.addEventListener('click', close);
-        modal.addEventListener('click', function (e) {
-          if (e.target === modal) close();
-        });
-        document.addEventListener('keydown', function (e) {
-          if (e.key === 'Escape' && modal.classList.contains('is-open')) close();
+    (function() {
+      const toggle = document.getElementById('menuToggle');
+      const nav = document.getElementById('mainNav');
+      if (toggle && nav) {
+        toggle.addEventListener('click', () => {
+          const open = nav.classList.toggle('open');
+          toggle.setAttribute('aria-expanded', String(open));
         });
       }
-
-      function boot() {
-        safe(initHeader, 'initHeader');
-        safe(initSmoothScroll, 'initSmoothScroll');
-        safe(initCountdown, 'initCountdown');
-        safe(initReveals, 'initReveals');
-        safe(initVideoModal, 'initVideoModal');
-      }
-
-      if (document.readyState === 'loading') {
-        document.addEventListener('DOMContentLoaded', boot);
-      } else {
-        boot();
-      }
+      window.showToast = function(msg) {
+        const t = document.getElementById('gidToast');
+        if (!t) return;
+        t.textContent = msg;
+        t.classList.add('show');
+        clearTimeout(window._gidToastTimer);
+        window._gidToastTimer = setTimeout(() => t.classList.remove('show'), 3600);
+      };
     })();
   </script>
+  
+  <script>
+    (function() {
+      const target = new Date('2028-09-07T08:00:00-04:00').getTime();
+      function tick() {
+        const diff = Math.max(0, target - Date.now());
+        const d = Math.floor(diff / 86400000);
+        const h = Math.floor((diff % 86400000) / 3600000);
+        const m = Math.floor((diff % 3600000) / 60000);
+        const s = Math.floor((diff % 60000) / 1000);
+        document.getElementById('cdDays').textContent = String(d).padStart(3, '0');
+        document.getElementById('cdHours').textContent = String(h).padStart(2, '0');
+        document.getElementById('cdMins').textContent = String(m).padStart(2, '0');
+        document.getElementById('cdSecs').textContent = String(s).padStart(2, '0');
+      }
+      tick();
+      setInterval(tick, 1000);
+
+      const modal = document.getElementById('videoModal');
+      const open1 = document.getElementById('openPromoVideo');
+      const open2 = document.getElementById('openPromoVideoBtn');
+      const closeBtn = document.getElementById('closeVideoModal');
+      const openFn = () => modal.classList.add('open');
+      const closeFn = () => modal.classList.remove('open');
+      open1.addEventListener('click', openFn);
+      open2.addEventListener('click', openFn);
+      closeBtn.addEventListener('click', closeFn);
+      modal.addEventListener('click', (e) => { if (e.target === modal) closeFn(); });
+    })();
+  </script>
+
 </body>
 </html>
